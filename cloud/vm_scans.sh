@@ -28,7 +28,11 @@ mkdir -p /w/lic /w/models && cd /w
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq && apt-get install -y -qq docker.io unzip python3-venv 2>&1 | tail -1
 systemctl start docker
-fallocate -l 8G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile || true
+# Swap on its own standard disk (device-name swap, launch_study.sh) since 2026-11-30: with 8 GB on the boot disk WMH-SynthSeg was
+# killed for lack of memory in 138 of 300 scans of run main-1; a standard disk does not count in the regional SSD quota.
+if [ -e /dev/disk/by-id/google-swap ]; then mkswap /dev/disk/by-id/google-swap && swapon /dev/disk/by-id/google-swap || exit 1
+else fallocate -l 16G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile || exit 1; fi
+[ "$(free -g | awk '/Swap/ {print $2}')" -ge 15 ] || exit 1          # never run the chain with less than 16 GB of swap
 for img in "$FS" "$LST" "$MG"; do for a in 1 2 3; do docker pull "$img" && break; sleep 30; done; docker image inspect "$img" > /dev/null || exit 1; done
 set +x
 gcloud storage cp "$BK/secrets/freesurfer/license.txt" /w/lic/license.txt --quiet && chmod 600 /w/lic/license.txt
@@ -55,7 +59,8 @@ fs(){ docker run --rm --network=none -v /w/s:/work -v /w/lic/license.txt:/fs/lic
 # full). A step that runs out of time is a failure of that tool (no mask), never a negative; its container is stopped.
 export -f fs; export FS TH                     # timeout runs a new bash, which needs the fs function and its variables
 step(){ local s=$(date +%s); timeout --kill-after=60 7200 bash -c '"$@"' step "$@"; local rc=$?
-        [ $rc -eq 124 ] || [ $rc -eq 137 ] && { echo "STEP TIMEOUT $SCAN $1"; docker ps -q | xargs -r docker kill; }
+        [ $rc -eq 124 ] && { echo "STEP TIMEOUT $SCAN $1"; docker ps -q | xargs -r docker kill; }
+        [ $rc -eq 137 ] && echo "STEP KILLED $SCAN $1 (out of memory, or out of time after the kill delay)"
         echo "STEP $SCAN $1 rc=$rc seconds=$(( $(date +%s) - s ))"; return $rc; }
 # checksum promised by the pinned version ("sha256:<hex>" or "md5:<hex>")
 checked(){ local want=${2#*:}; [ -n "$want" ] || return 1; local got; got=$("${2%%:*}sum" "$1" | cut -c1-${#want}); [ "$got" = "$want" ]; }

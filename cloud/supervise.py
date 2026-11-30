@@ -30,14 +30,18 @@ def gcloud(*args):
     return out.stdout
 
 
+DONE_DIR = os.environ.get("P1_DONE_DIR", "rows")                     # wmh_rerun_done for cloud/vm_wmh_rerun.sh
+LIST_GS = os.environ.get("P1_LIST_GS")                                # cloud copy of the local list given as argument
+
+
 def done_scans(run, token):
     names, page = set(), ""
     while True:
-        url = (f"https://storage.googleapis.com/storage/v1/b/{BUCKET}/o?prefix=p1run/{run}/rows/"
+        url = (f"https://storage.googleapis.com/storage/v1/b/{BUCKET}/o?prefix=p1run/{run}/{DONE_DIR}/"
                f"&fields=items(name),nextPageToken&maxResults=1000" + (f"&pageToken={page}" if page else ""))
         req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
         data = json.load(urllib.request.urlopen(req, timeout=60))
-        names |= {i["name"].rsplit("/", 1)[1][:-len(".jsonl")] for i in data.get("items", [])}
+        names |= {i["name"].rsplit("/", 1)[1].removesuffix(".jsonl") for i in data.get("items", [])}
         page = data.get("nextPageToken")
         if not page:
             return names
@@ -78,7 +82,9 @@ def main(run, list_path, machines, hours, budget, per_scan, extra=""):
                 launches[i] += 1
                 spent_worst += h * PRICE
                 print(f"launching shard {i} (launch {launches[i]}, {h} h, worst case so far {spent_worst:.2f} USD)", flush=True)
-                launched = subprocess.run([BASH, os.path.join(HERE, "launch_study.sh"), run, f"gs://{BUCKET}/p1run/{run}/list.tsv",
+                # The machines read the cloud copy of THIS list (P1_LIST_GS), never a fixed name: on 2026-11-30 the WMH-SynthSeg
+                # rerun of 138 scans was launched with the 300-scan list.tsv and its first machine was deleted before it started.
+                launched = subprocess.run([BASH, os.path.join(HERE, "launch_study.sh"), run, LIST_GS or f"gs://{BUCKET}/p1run/{run}/list.tsv",
                                            str(machines), str(h), "--go", "--only", str(i)],
                                           env={**ENV, "EXTRA_METADATA": extra}, shell=False)
                 if launched.returncode:                               # never count on a machine that was not created

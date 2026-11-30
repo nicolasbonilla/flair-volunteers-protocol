@@ -172,6 +172,23 @@ because 9 of 30 scans failed the registration check. What was seen, and what cha
   (peak swap use seen 0.1 GB; 3 x 83 GB fits the regional quota of 250 GB, which refused 120 GB disks), and every step of
   `cloud/vm_scans.sh` now has a limit of 2 h (slowest step of 116 scans: 23 min); a step that runs out of time is a failure of that tool,
   never a negative (section 6). The 57 finished scans were kept; the scans in progress are processed again from the start.
+- 2026-11-30, end of step 1 (300 of 300 scans, before any estimate): WMH-SynthSeg had been killed for lack of memory (exit 137 after
+  5-7 min; logged as "timeout" by a wrong label) in 138 scans run after the swap was cut to 8 GB (NIMH 86 of 86, Leipzig 49, GRAND 3);
+  before the cut it completed in 53 of 53. The cut rested on a swap reading taken while WMH-SynthSeg was not running. Under section 6
+  these were failures of the tool, but the cause was the machine, not the tool: WMH-SynthSeg was run again on those 138 scans only
+  (`cloud/vm_wmh_rerun.sh`: same container, command and model, 24 GB of swap; FLAIR downloaded again and checked against the first
+  pass; the five rows recomputed with the frozen `scan_decide.py`; the first-pass rows kept under `rows_before_wmh_rerun/`, and the
+  rows of the other four tools checked identical). No study row had been counted or analysed when this was decided. From step 2 the
+  swap is a separate 24 GB standard disk and `vm_scans.sh` refuses to start with less than 16 GB of swap; exit 137 is logged as
+  "killed". `supervise.py` passes the machines the cloud copy of the list it is given (a first launch of this rerun gave the
+  300-scan list; its machine was deleted before it processed anything).
+- **Size of step 2 (PAN), from the credit only (section 9).** Read by the author on the billing page, 2026-11-30 20:53: 46.66 EUR left.
+  Billed since the reading of 2026-11-27 (82.95 EUR): 36.29 EUR, about 40 USD, against 38.5 USD measured for the development run and
+  step 1, so step 1 was billed; not yet billed: the WMH-SynthSeg rerun, at most 3.54 USD. Left: about 43.4 EUR; minus 20%: 34.7 EUR,
+  about 36.5 USD at a cautious 1.05 USD per EUR; minus about 1.5 USD for the small steps of section 16 (one small machine): about 35 USD.
+  Measured cost of step 1 without the lost morning of 2026-11-28: 24.9 USD for 242 scans, 0.103 USD per scan (0.104 with the swap disk).
+  35 USD allows about 336 scans: the full sample of section 9 fits, **300 PAN people, 329 scans (29 second visits)**,
+  `worklists/pan.tsv` from `make_worklist.py pan:300` (seed 20261125), about 34 USD. No study row had been counted or analysed.
 - Also seen in the development set: LST-AI with SynthStrip against its own HD-BET (section 3 check) differed in the pattern decision in
   4 of 20 scans (details in `work/development_QC.md`); no change to the chain, reported as registered.
 
