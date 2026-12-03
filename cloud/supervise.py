@@ -7,6 +7,7 @@ launch is made if the worst case of all launches so far would pass the budget (p
 complete, 1 when a shard used up its launches. Project mstool-research only (isolated gcloud configuration).
 """
 import json
+from datetime import datetime
 import os
 import subprocess
 import sys
@@ -14,7 +15,7 @@ import time
 import urllib.request
 
 MAX_LAUNCHES = 3
-PRICE = 4 * 0.01896 + 32 * 0.002542 + 83 * 0.10 / 730          # USD per hour, Spot n2-highmem-4 + 83 GB disk, catalog 2026-11-27
+PRICE = 4 * 0.01896 + 32 * 0.002542 + 20 * 0.10 / 730 + 375 * 0.0478 / 730   # USD/h, Spot n2-highmem-4 + 20 GB disk + local SSD (2026-12-01)
 BUCKET = "mstool-research-data"
 ENV = {**os.environ, "CLOUDSDK_CONFIG": "C:/Users/Nicolas/.gcloud-mstool"}
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,23 +52,38 @@ def main(run, list_path, machines, hours, budget, per_scan, extra=""):
     scans = [l.split("\t")[0] for l in open(list_path, encoding="utf-8").read().splitlines() if l and not l.startswith("#")]
     shard_of = {s: i % machines for i, s in enumerate(scans)}       # same rule as vm_scans.sh
     launches = {i: 0 for i in range(machines)}
-    spent_worst = 0.0                                                 # machines alive at start are counted at full length
+    # Cost guard (2026-12-01): a machine that is alive is counted at its full length; a machine that has gone is counted for the
+    # hours it ran, not its full length (step 2: a Spot machine stopped by Google after 3.5 h was counted at 67 h and the guard
+    # refused its relaunch while the real spend was under 2 USD).
+    reserved, started_at, spent_gone = {}, {}, 0.0
     started = False
     while True:
         try:
             token = gcloud("auth", "print-access-token").strip()
             done = done_scans(run, token)
-            alive = set(gcloud("compute", "instances", "list", "--project=mstool-research",
-                               f"--filter=name~^p1-{run}-", "--format=value(name)").split())
+            listing = gcloud("compute", "instances", "list", "--project=mstool-research", f"--filter=name~^p1-{run}-",
+                             "--format=value(name,creationTimestamp)")
+            alive = {l.split()[0] for l in listing.splitlines() if l.strip()}
+            created = {l.split()[0]: l.split()[1] for l in listing.splitlines() if len(l.split()) > 1}
         except Exception as error:                                   # network hiccup: never act on a failed read
             print(time.strftime("%H:%M"), "read failed, waiting:", str(error)[:120], flush=True)
             time.sleep(300)
             continue
         left = {i: sum(1 for s in scans if shard_of[s] == i and s not in done) for i in range(machines)}
-        print(time.strftime("%H:%M"), f"done {len(done & set(scans))}/{len(scans)}", "left by shard", left, "alive", sorted(alive), flush=True)
-        if not started:
-            spent_worst += sum(hours * PRICE for i in range(machines) if f"p1-{run}-{i}" in alive)
+        if not started:                                               # machines alive at start: full length from their creation
+            for i in range(machines):
+                name = f"p1-{run}-{i}"
+                if name in alive:
+                    reserved[i] = hours * PRICE
+                    started_at[i] = datetime.fromisoformat(created[name]).timestamp()     # Google gives the time with its offset
             started = True
+        for i in list(reserved):                                      # gone since the last look: charge the hours it ran
+            if f"p1-{run}-{i}" not in alive:
+                spent_gone += min(reserved[i], (time.time() - started_at[i]) / 3600 * PRICE + 600 / 3600 * PRICE)
+                del reserved[i], started_at[i]
+        spent_worst = spent_gone + sum(reserved.values())
+        print(time.strftime("%H:%M"), f"done {len(done & set(scans))}/{len(scans)}", "left by shard", left, "alive", sorted(alive),
+              f"worst case {spent_worst:.2f} USD", flush=True)
         if not any(left.values()):
             return 0
         for i in range(machines):
@@ -81,6 +97,7 @@ def main(run, list_path, machines, hours, budget, per_scan, extra=""):
                     return 1
                 launches[i] += 1
                 spent_worst += h * PRICE
+                reserved[i], started_at[i] = h * PRICE, time.time()
                 print(f"launching shard {i} (launch {launches[i]}, {h} h, worst case so far {spent_worst:.2f} USD)", flush=True)
                 # The machines read the cloud copy of THIS list (P1_LIST_GS), never a fixed name: on 2026-11-30 the WMH-SynthSeg
                 # rerun of 138 scans was launched with the 300-scan list.tsv and its first machine was deleted before it started.

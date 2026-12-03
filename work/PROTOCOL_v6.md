@@ -191,6 +191,16 @@ because 9 of 30 scans failed the registration check. What was seen, and what cha
   `worklists/pan.tsv` from `make_worklist.py pan:300` (seed 20261125), about 34 USD. No study row had been counted or analysed.
 - Also seen in the development set: LST-AI with SynthStrip against its own HD-BET (section 3 check) differed in the pattern decision in
   4 of 20 scans (details in `work/development_QC.md`); no change to the chain, reported as registered.
+- **Step 2 (run pan-1), operation only, no effect on any decision.** With the swap on a separate standard disk, WMH-SynthSeg ran very
+  slowly (2,192 s on one scan). The machines were recreated with a 20 GB boot disk and a 375 GB local NVMe disk holding the work folder,
+  the container images and a 24 GB swap file (`cloud/vm_scans.sh`, `cloud/launch_study.sh`; about 0.185 USD per machine-hour on Spot);
+  same containers, commands and models. Two errors of the cost limit in `cloud/supervise.py` were corrected before they mattered: a
+  machine stopped by the cloud was charged as if it had run to the end, and creation times were read without their time offset.
+  The computer running `supervise.py` was asleep on 2026-12-02 (05:15 to 11:29) and without network on 2026-12-03 (05:28 to about
+  12:00); the cloud machines kept working in both, and no scan was lost.
+- **End of step 2, 2026-12-04 00:40 (before any estimate):** 329 of 329 scans, five rows each. 11 PAN first visits failed the
+  registration check (ventricle to white matter 0.818-1.048, limit 0.8 of D2) and count as failures of all five tools (section 6); in
+  step 1, 7 Leipzig scans (0.825-1.000). Cost limit computed by `supervise.py` for step 2: at most 34.99 USD.
 
 ## 16. Added analyses, exploratory (written 2026-11-28, during step 1, before any estimate was computed)
 **What had been seen when this was written:** the 30 development people (section 15); in the machine logs of step 1, the printed rows
@@ -224,7 +234,10 @@ first-visit mask. Reported per tool: people with at least one new mark, and the 
 one has read these images; the interval and the scanner software may differ (section 6, secondary 4). Descriptive only (about 29 people).
 
 **E4. The 2024 McDonald criteria.** Read on 2026-11-28 in the open full text of Solomon et al., Neurology 2026 (PMC13528897, table 1;
-the Lancet Neurology articles of 2025, PMID 40975101 and 40975102, only as abstracts): at 50 years or more, or with vascular risk factors,
-the brain pattern is not enough; CSF-restricted oligoclonal bands, a kappa free light chain index of at least 6.1, the central vein sign
-(Select 6) or at least one spinal cord lesion is also asked. Every result at 50 or more is reported with this sentence; to be checked against
-the Lancet text before submission.
+the Lancet Neurology articles of 2025, PMID 40975101 and 40975102, only as abstracts): "Age >50, vascular comorbidities, vascular risk
+factors, or migraine"; for these people "the 2024 McDonald criteria recommend clinicians seek specific evidence to support a diagnosis of MS
+that includes either a spinal cord lesion, positive CSF, or Select 6 CVS" (CSF-restricted oligoclonal bands or a kappa free light chain index
+of at least 6.1). It is a requirement for the diagnosis; the definition of dissemination in space does not change. Every result over 50 is
+reported with this sentence (the study's age groups are under 50 and 50 or more: at exactly 50 the sentence does not apply; reported as
+such). Corrected 2026-12-01 from "at 50 years or more ... the brain pattern is not enough" after reading the table and text again, before
+any estimate; to be checked against the Lancet text before submission.

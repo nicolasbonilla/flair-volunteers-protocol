@@ -24,14 +24,24 @@ finish(){ upload_log; rm -rf /w/lic; gcloud compute instances delete "$NAME" --z
 trap finish EXIT
 [ -n "$LIST" ] && [ -n "$RUN" ] || exit 1
 
+# Local NVMe SSD (launch_study.sh --local-ssd) since 2026-12-01: the work folder, the container images and the swap live on it.
+# A swap on a standard disk made WMH-SynthSeg take 36 min instead of about 4 (step 2, first scans); without any local SSD the old
+# layout (boot disk) is used.
+LSSD=/dev/disk/by-id/google-local-nvme-ssd-0
+if [ -e $LSSD ]; then
+  mkfs.ext4 -q -F $LSSD && mkdir -p /mnt/ls && mount $LSSD /mnt/ls || exit 1
+  mkdir -p /mnt/ls/w /mnt/ls/docker /etc/docker && rm -rf /w && ln -s /mnt/ls/w /w
+  echo '{"data-root": "/mnt/ls/docker"}' > /etc/docker/daemon.json          # before docker.io is installed and started
+  SWAPFILE=/mnt/ls/swapfile
+else SWAPFILE=/swapfile; fi
 mkdir -p /w/lic /w/models && cd /w
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq && apt-get install -y -qq docker.io unzip python3-venv 2>&1 | tail -1
-systemctl start docker
-# Swap on its own standard disk (device-name swap, launch_study.sh) since 2026-11-30: with 8 GB on the boot disk WMH-SynthSeg was
-# killed for lack of memory in 138 of 300 scans of run main-1; a standard disk does not count in the regional SSD quota.
-if [ -e /dev/disk/by-id/google-swap ]; then mkswap /dev/disk/by-id/google-swap && swapon /dev/disk/by-id/google-swap || exit 1
-else fallocate -l 16G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile || exit 1; fi
+systemctl restart docker
+[ ! -e $LSSD ] || [ "$(docker info -f '{{.DockerRootDir}}')" = /mnt/ls/docker ] || exit 1
+# Swap: 24 GB on the local SSD when there is one (step 2), else 16 GB on the boot disk (step 1 before 2026-11-28). With 8 GB
+# WMH-SynthSeg was killed for lack of memory in 138 of 300 scans of run main-1; it used about 14 GB of swap when rerun.
+fallocate -l $([ $SWAPFILE = /swapfile ] && echo 16G || echo 24G) $SWAPFILE && chmod 600 $SWAPFILE && mkswap $SWAPFILE && swapon $SWAPFILE || exit 1
 [ "$(free -g | awk '/Swap/ {print $2}')" -ge 15 ] || exit 1          # never run the chain with less than 16 GB of swap
 for img in "$FS" "$LST" "$MG"; do for a in 1 2 3; do docker pull "$img" && break; sleep 30; done; docker image inspect "$img" > /dev/null || exit 1; done
 set +x
