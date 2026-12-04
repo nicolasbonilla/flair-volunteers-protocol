@@ -241,3 +241,15 @@ of at least 6.1). It is a requirement for the diagnosis; the definition of disse
 reported with this sentence (the study's age groups are under 50 and 50 or more: at exactly 50 the sentence does not apply; reported as
 such). Corrected 2026-12-01 from "at 50 years or more ... the brain pattern is not enough" after reading the table and text again, before
 any estimate; to be checked against the Lancet text before submission.
+
+**Run of this section (run `extra-1`, 2026-12-04, times UTC; written after its rows were computed).** Code: `code/e_rows.py`,
+`code/e3_rows.py`, `code/mslesseg_rows.py`, `code/e_analysis.py`, `cloud/vm_extra.sh`; one code bundle, uploaded once (06:55), used by every
+machine below. One Spot machine (n2-highmem-4, us-central1-c) was created at 06:55. The internal product check of the app's own rule (not
+part of this study) needed the app's Python packages; their installation hung for 48 minutes and was stopped by hand, so that check was left
+out (0 rows). At about 08:15 the author's monitoring wrongly concluded that this machine had been stopped by the cloud, and a second machine
+was started at 08:54 (us-central1-a). Both ran the same code on the same inputs and wrote the same file names to the same folder; the first
+finished every part and deleted itself at 10:41; the second was stopped by the cloud at 10:53. Object versioning kept both copies of every
+file written twice: 448 rows of part A, 88 MSLesSeg files and 9 E3 row files are byte-identical; 9 rigid transforms (`.lta`) differ only in
+their "created on" line. About 5.8 machine-hours in all. Check before any reading: at 3 mm, `e_rows` reproduces the registered pattern in
+3,055 of 3,055 completed rows (0 differences, 0 missing). Results: `results/exploratory/e_results.json`, with
+`results/EXPLORATORY_2026-12-04.sha256` and its OpenTimestamps proof.
