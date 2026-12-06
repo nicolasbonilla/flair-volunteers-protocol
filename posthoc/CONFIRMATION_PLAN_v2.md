@@ -70,3 +70,11 @@ run's ceiling 20 USD). What changes, and only this:
    as in the manifest). The FreeSurfer licence is the author's own, as before.
 3. The study's scripts stay as `cloud/vm_scans_study_92ef82d5.sh` and `cloud/launch_study_study_bfa28ef6.sh`; the version of
    Amendment 1 as `cloud/vm_scans_amend1_1720a1e0.sh`. Outcomes, sets, rule and what counts: unchanged.
+
+## Amendment 3 (2026-12-06, process only; no outcome of these sets was read)
+The first machine of run conf2-m (C-M, tools=flames, n2-standard-4 with 16 GB) failed on its first person: SynthSeg stopped for lack
+of memory (TensorFlow ResourceExhausted), so the regions were missing and the decision step wrote an empty row file, which the
+run would have taken as "done". The run was stopped, its machine deleted and its row and mask files removed; no row held an
+outcome. Changes: (1) every run of this confirmation uses n2-highmem-4 (4 vCPU, 32 GB), the study's machine; (2)
+`cloud/vm_scans.sh` writes failed rows (a failure of every tool, never a negative) when the decision step writes nothing. The
+version of Amendment 2 is kept as `cloud/vm_scans_amend2_7fd5dfc4.sh`. Outcomes, sets, rule and what counts: unchanged.

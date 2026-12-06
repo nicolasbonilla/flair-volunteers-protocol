@@ -147,6 +147,8 @@ while IFS=$'\t' read -r SCAN FLAIR_URL T1_URL FLAIR_CK T1_CK; do
     gcloud storage cp /w/s/extra.jsonl "$OUT/extra/$SCAN.jsonl" --quiet
   fi
   python3 /w/code/scan_decide.py /w/s "$SCAN" > /w/s/rows.jsonl
+  # Amendment 3 (2026-12-06): a decision step that writes nothing is a failure of every tool, never an empty (= "done") row file
+  [ -s /w/s/rows.jsonl ] || { echo "DECISION FAILED $SCAN"; failed_rows "decision step wrote no row" > /w/s/rows.jsonl; }
   ALL || { grep '"tool": "FLAMeS"' /w/s/rows.jsonl > /w/s/rows_flames.jsonl; mv /w/s/rows_flames.jsonl /w/s/rows.jsonl; }   # the other four did not run
   cat /w/s/rows.jsonl | cut -c1-300
   tar -czf /w/s_masks.tgz -C /w/s flames.nii.gz lstai.nii.gz lstai_hdbet.nii.gz mindglide.nii.gz wmhsynthseg.nii.gz samseg_on_flair.nii.gz labels_on_flair.nii.gz flair_to_t1.lta inputs.sha256 2>/dev/null

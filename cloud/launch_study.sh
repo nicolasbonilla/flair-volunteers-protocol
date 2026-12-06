@@ -13,6 +13,8 @@ PROJECT=${P1_PROJECT:-mstool-research}; BUCKET=${P1_BUCKET:-mstool-research-data
 SA=${P1_SA:-mstool-runner@mstool-research.iam.gserviceaccount.com}; ZONES="us-central1-c us-central1-a us-central1-f"; MT=${MT:-n2-highmem-4}
 # MT=n2-standard-4 (4 vCPU, 16 GB; same N2 processors and thread count) only for runs without WMH-SynthSeg and SAMSEG
 # (EXTRA_METADATA=tools=flames, CONFIRMATION_PLAN_v2, 2026-12-05); the 24 GB swap on the local SSD stays.
+# Amendment 3 (2026-12-06): NOT for tools=flames either: SynthSeg ran out of memory on 16 GB (TensorFlow ResourceExhausted) in the first
+# person of run conf2-m; every run uses n2-highmem-4, the study's machine.
 case $MT in n2-highmem-4) GB=32;; n2-standard-4) GB=16;; *) echo "machine type $MT not priced here"; exit 1;; esac
 # Google Cloud catalog of 2026-11-27, us-central1: Spot N2 core 0.01896 USD/h, RAM 0.002542 USD/GiB-h; balanced disk 0.10 USD/GiB-month
 # Disks: run main-1 used an 83 GB boot disk (80 GB had left under 3 GB free; the regional quota is 250 GB of SSD) and swap on it; 8 GB
