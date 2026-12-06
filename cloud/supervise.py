@@ -4,7 +4,7 @@ Usage: python supervise.py <run> <local list.tsv> <machines> <hours per machine>
 A shard is relaunched (launch_study.sh, Spot) only when it has no machine and still has scans without rows; at most
 MAX_LAUNCHES times per shard; a relaunch lasts only what its remaining scans need (hours per scan x scans left + 1 h), and no
 launch is made if the worst case of all launches so far would pass the budget (price as in launch_study.sh). Exits 0 when the run is
-complete, 1 when a shard used up its launches. Project mstool-research only (isolated gcloud configuration).
+complete, 1 when a shard used up its launches. Project mstool-research unless P1_PROJECT says otherwise (isolated gcloud configuration).
 """
 import json
 from datetime import datetime
@@ -16,8 +16,9 @@ import urllib.request
 
 MAX_LAUNCHES = 3
 PRICE = 4 * 0.01896 + 32 * 0.002542 + 20 * 0.10 / 730 + 375 * 0.0478 / 730   # USD/h, Spot n2-highmem-4 + 20 GB disk + local SSD (2026-12-01)
-BUCKET = "mstool-research-data"
-ENV = {**os.environ, "CLOUDSDK_CONFIG": "C:/Users/Nicolas/.gcloud-mstool"}
+BUCKET = os.environ.get("P1_BUCKET", "mstool-research-data")                 # 2026-12-06: P1_* select the lent project
+PROJECT = os.environ.get("P1_PROJECT", "mstool-research")
+ENV = {**os.environ, "CLOUDSDK_CONFIG": os.environ.get("P1_GCLOUD_CONFIG", "C:/Users/Nicolas/.gcloud-mstool")}
 HERE = os.path.dirname(os.path.abspath(__file__))
 # On Windows a bare "bash" can resolve to the WSL launcher (System32), which has no Linux installed: use Git's bash.
 BASH = next((p for p in (os.environ.get("P1_BASH"), r"C:\Program Files\Git\bin\bash.exe") if p and os.path.exists(p)),
@@ -61,7 +62,7 @@ def main(run, list_path, machines, hours, budget, per_scan, extra=""):
         try:
             token = gcloud("auth", "print-access-token").strip()
             done = done_scans(run, token)
-            listing = gcloud("compute", "instances", "list", "--project=mstool-research", f"--filter=name~^p1-{run}-",
+            listing = gcloud("compute", "instances", "list", f"--project={PROJECT}", f"--filter=name~^p1-{run}-",
                              "--format=value(name,creationTimestamp)")
             alive = {l.split()[0] for l in listing.splitlines() if l.strip()}
             created = {l.split()[0]: l.split()[1] for l in listing.splitlines() if len(l.split()) > 1}
