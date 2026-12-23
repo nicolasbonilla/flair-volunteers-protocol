@@ -1,0 +1,3680 @@
+{
+ "label": "EXPLORATORY (PROTOCOL_v6 section 16); never replaces a registered result",
+ "alpha": 0.05,
+ "delta": 0.1,
+ "lambdas_mm": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  12,
+  15
+ ],
+ "check_3mm": {
+  "compared": 3055,
+  "differ": 0,
+  "differ_list": [],
+  "missing": 0,
+  "missing_list": []
+ },
+ "E1": {
+  "FLAMeS": {
+   "curve": {
+    "under 50": {
+     "3": {
+      "positives": 85,
+      "n": 147,
+      "proportion": 0.5782,
+      "interval": [
+       0.4941001830179942,
+       0.6591442781160801
+      ]
+     },
+     "4": {
+      "positives": 82,
+      "n": 147,
+      "proportion": 0.5578,
+      "interval": [
+       0.47366663284176935,
+       0.6396016870111018
+      ]
+     },
+     "5": {
+      "positives": 79,
+      "n": 147,
+      "proportion": 0.5374,
+      "interval": [
+       0.4533678978703139,
+       0.6199236692511317
+      ]
+     },
+     "6": {
+      "positives": 76,
+      "n": 147,
+      "proportion": 0.517,
+      "interval": [
+       0.43320251945551064,
+       0.6001119068040099
+      ]
+     },
+     "7": {
+      "positives": 71,
+      "n": 147,
+      "proportion": 0.483,
+      "interval": [
+       0.39988809319599006,
+       0.5667974805444893
+      ]
+     },
+     "8": {
+      "positives": 69,
+      "n": 147,
+      "proportion": 0.4694,
+      "interval": [
+       0.3866654538705588,
+       0.553368660198061
+      ]
+     },
+     "10": {
+      "positives": 63,
+      "n": 147,
+      "proportion": 0.4286,
+      "interval": [
+       0.3473547380551589,
+       0.5127260989395527
+      ]
+     },
+     "12": {
+      "positives": 56,
+      "n": 147,
+      "proportion": 0.381,
+      "interval": [
+       0.3021872866363372,
+       0.4646187826486237
+      ]
+     },
+     "15": {
+      "positives": 50,
+      "n": 147,
+      "proportion": 0.3401,
+      "interval": [
+       0.26410052454364985,
+       0.42276173574824033
+      ]
+     }
+    },
+    "50 or more": {
+     "3": {
+      "positives": 288,
+      "n": 329,
+      "proportion": 0.8754,
+      "interval": [
+       0.8347562258968727,
+       0.9090666987038443
+      ]
+     },
+     "4": {
+      "positives": 264,
+      "n": 329,
+      "proportion": 0.8024,
+      "interval": [
+       0.7552399700890832,
+       0.8440826101114813
+      ]
+     },
+     "5": {
+      "positives": 251,
+      "n": 329,
+      "proportion": 0.7629,
+      "interval": [
+       0.7131883702311976,
+       0.807843880677334
+      ]
+     },
+     "6": {
+      "positives": 237,
+      "n": 329,
+      "proportion": 0.7204,
+      "interval": [
+       0.6685067378044738,
+       0.768205084305095
+      ]
+     },
+     "7": {
+      "positives": 221,
+      "n": 329,
+      "proportion": 0.6717,
+      "interval": [
+       0.6180947863893177,
+       0.7222445561839665
+      ]
+     },
+     "8": {
+      "positives": 206,
+      "n": 329,
+      "proportion": 0.6261,
+      "interval": [
+       0.5713910137657489,
+       0.6785952340337784
+      ]
+     },
+     "10": {
+      "positives": 187,
+      "n": 329,
+      "proportion": 0.5684,
+      "interval": [
+       0.5129354689282797,
+       0.622600272997006
+      ]
+     },
+     "12": {
+      "positives": 169,
+      "n": 329,
+      "proportion": 0.5137,
+      "interval": [
+       0.45823736660144626,
+       0.5688698602033151
+      ]
+     },
+     "15": {
+      "positives": 136,
+      "n": 329,
+      "proportion": 0.4134,
+      "interval": [
+       0.35963536283792363,
+       0.468686350380925
+      ]
+     }
+    },
+    "Leipzig": {
+     "3": {
+      "positives": 48,
+      "n": 102,
+      "proportion": 0.4706,
+      "interval": [
+       0.3709732932852629,
+       0.571955518249299
+      ]
+     },
+     "4": {
+      "positives": 43,
+      "n": 102,
+      "proportion": 0.4216,
+      "interval": [
+       0.3244235305427321,
+       0.5233895612521418
+      ]
+     },
+     "5": {
+      "positives": 39,
+      "n": 102,
+      "proportion": 0.3824,
+      "interval": [
+       0.2878659037577192,
+       0.48386037393456244
+      ]
+     },
+     "6": {
+      "positives": 35,
+      "n": 102,
+      "proportion": 0.3431,
+      "interval": [
+       0.2519476335630172,
+       0.44370052412112077
+      ]
+     },
+     "7": {
+      "positives": 31,
+      "n": 102,
+      "proportion": 0.3039,
+      "interval": [
+       0.2167166083673298,
+       0.4028664201576986
+      ]
+     },
+     "8": {
+      "positives": 30,
+      "n": 102,
+      "proportion": 0.2941,
+      "interval": [
+       0.20802387184065382,
+       0.3925455519122981
+      ]
+     },
+     "10": {
+      "positives": 23,
+      "n": 102,
+      "proportion": 0.2255,
+      "interval": [
+       0.14863123476972084,
+       0.31888733602891406
+      ]
+     },
+     "12": {
+      "positives": 19,
+      "n": 102,
+      "proportion": 0.1863,
+      "interval": [
+       0.116036656606601,
+       0.27550604146222385
+      ]
+     },
+     "15": {
+      "positives": 15,
+      "n": 102,
+      "proportion": 0.1471,
+      "interval": [
+       0.08470810610526101,
+       0.2309273231573031
+      ]
+     }
+    },
+    "NIMH": {
+     "3": {
+      "positives": 77,
+      "n": 85,
+      "proportion": 0.9059,
+      "interval": [
+       0.8229477775511405,
+       0.9584848633199219
+      ]
+     },
+     "4": {
+      "positives": 76,
+      "n": 85,
+      "proportion": 0.8941,
+      "interval": [
+       0.8084961024821846,
+       0.9504273419757547
+      ]
+     },
+     "5": {
+      "positives": 76,
+      "n": 85,
+      "proportion": 0.8941,
+      "interval": [
+       0.8084961024821846,
+       0.9504273419757547
+      ]
+     },
+     "6": {
+      "positives": 75,
+      "n": 85,
+      "proportion": 0.8824,
+      "interval": [
+       0.7942668809576571,
+       0.9421181450721413
+      ]
+     },
+     "7": {
+      "positives": 72,
+      "n": 85,
+      "proportion": 0.8471,
+      "interval": [
+       0.7526751252129308,
+       0.915974279622205
+      ]
+     },
+     "8": {
+      "positives": 70,
+      "n": 85,
+      "proportion": 0.8235,
+      "interval": [
+       0.7256950983018604,
+       0.8977298878574524
+      ]
+     },
+     "10": {
+      "positives": 68,
+      "n": 85,
+      "proportion": 0.8,
+      "interval": [
+       0.6992068789457568,
+       0.878958154920497
+      ]
+     },
+     "12": {
+      "positives": 64,
+      "n": 85,
+      "proportion": 0.7529,
+      "interval": [
+       0.6474709849379261,
+       0.8401019041392547
+      ]
+     },
+     "15": {
+      "positives": 59,
+      "n": 85,
+      "proportion": 0.6941,
+      "interval": [
+       0.5847347121324399,
+       0.7895127818577115
+      ]
+     }
+    },
+    "PAN": {
+     "3": {
+      "positives": 248,
+      "n": 289,
+      "proportion": 0.8581,
+      "interval": [
+       0.8124985694221476,
+       0.8962309929264543
+      ]
+     },
+     "4": {
+      "positives": 227,
+      "n": 289,
+      "proportion": 0.7855,
+      "interval": [
+       0.7335944153031344,
+       0.8313809146336812
+      ]
+     },
+     "5": {
+      "positives": 215,
+      "n": 289,
+      "proportion": 0.7439,
+      "interval": [
+       0.6895480189593901,
+       0.7932624159322849
+      ]
+     },
+     "6": {
+      "positives": 203,
+      "n": 289,
+      "proportion": 0.7024,
+      "interval": [
+       0.6460925625557719,
+       0.754545336421448
+      ]
+     },
+     "7": {
+      "positives": 189,
+      "n": 289,
+      "proportion": 0.654,
+      "interval": [
+       0.596040873702554,
+       0.7087228411620531
+      ]
+     },
+     "8": {
+      "positives": 175,
+      "n": 289,
+      "proportion": 0.6055,
+      "interval": [
+       0.5466119956122792,
+       0.6622732487968821
+      ]
+     },
+     "10": {
+      "positives": 159,
+      "n": 289,
+      "proportion": 0.5502,
+      "interval": [
+       0.49082374708935184,
+       0.608483039010735
+      ]
+     },
+     "12": {
+      "positives": 142,
+      "n": 289,
+      "proportion": 0.4913,
+      "interval": [
+       0.4323295137642649,
+       0.5505485941375292
+      ]
+     },
+     "15": {
+      "positives": 112,
+      "n": 289,
+      "proportion": 0.3875,
+      "interval": [
+       0.33105485612803515,
+       0.4463627840212345
+      ]
+     }
+    },
+    "GRAND": {
+     "3": {
+      "positives": 20,
+      "n": 103,
+      "proportion": 0.1942,
+      "interval": [
+       0.12282893122170678,
+       0.2838318727266415
+      ]
+     },
+     "4": {
+      "positives": 20,
+      "n": 103,
+      "proportion": 0.1942,
+      "interval": [
+       0.12282893122170678,
+       0.2838318727266415
+      ]
+     },
+     "5": {
+      "positives": 18,
+      "n": 103,
+      "proportion": 0.1748,
+      "interval": [
+       0.10698786790745926,
+       0.262057193678597
+      ]
+     },
+     "6": {
+      "positives": 13,
+      "n": 103,
+      "proportion": 0.1262,
+      "interval": [
+       0.0689477159644516,
+       0.20615533810096165
+      ]
+     },
+     "7": {
+      "positives": 12,
+      "n": 103,
+      "proportion": 0.1165,
+      "interval": [
+       0.06167097672343509,
+       0.19466870352219298
+      ]
+     },
+     "8": {
+      "positives": 12,
+      "n": 103,
+      "proportion": 0.1165,
+      "interval": [
+       0.06167097672343509,
+       0.19466870352219298
+      ]
+     },
+     "10": {
+      "positives": 5,
+      "n": 103,
+      "proportion": 0.0485,
+      "interval": [
+       0.01594759405181336,
+       0.10965614775948963
+      ]
+     },
+     "12": {
+      "positives": 5,
+      "n": 103,
+      "proportion": 0.0485,
+      "interval": [
+       0.01594759405181336,
+       0.10965614775948963
+      ]
+     },
+     "15": {
+      "positives": 3,
+      "n": 103,
+      "proportion": 0.0291,
+      "interval": [
+       0.006047278530941846,
+       0.08276494261083811
+      ]
+     }
+    }
+   },
+   "by_age": {
+    "calibrated under 50": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 50,
+       "n": 147,
+       "p": 1.0
+      }
+     ],
+     "applied to 50 or more": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated 50 or more": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 136,
+       "n": 329,
+       "p": 1.0
+      }
+     ],
+     "applied to under 50": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   },
+   "by_cohort": {
+    "calibrated Leipzig": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 15,
+       "n": 102,
+       "p": 1.0
+      }
+     ],
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated NIMH": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 59,
+       "n": 85,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated PAN": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 112,
+       "n": 289,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   }
+  },
+  "LST-AI": {
+   "curve": {
+    "under 50": {
+     "3": {
+      "positives": 67,
+      "n": 147,
+      "proportion": 0.4558,
+      "interval": [
+       0.37350206247643675,
+       0.5398807322584227
+      ]
+     },
+     "4": {
+      "positives": 58,
+      "n": 147,
+      "proportion": 0.3946,
+      "interval": [
+       0.315013888328547,
+       0.47844149616914866
+      ]
+     },
+     "5": {
+      "positives": 45,
+      "n": 147,
+      "proportion": 0.3061,
+      "interval": [
+       0.23283845220174693,
+       0.3874103714532516
+      ]
+     },
+     "6": {
+      "positives": 41,
+      "n": 147,
+      "proportion": 0.2789,
+      "interval": [
+       0.20816761177885576,
+       0.3587962649888581
+      ]
+     },
+     "7": {
+      "positives": 39,
+      "n": 147,
+      "proportion": 0.2653,
+      "interval": [
+       0.19595371285032562,
+       0.34437014339042854
+      ]
+     },
+     "8": {
+      "positives": 34,
+      "n": 147,
+      "proportion": 0.2313,
+      "interval": [
+       0.1658062251298445,
+       0.3079267863189499
+      ]
+     },
+     "10": {
+      "positives": 22,
+      "n": 147,
+      "proportion": 0.1497,
+      "interval": [
+       0.0962303891139114,
+       0.21777486984642921
+      ]
+     },
+     "12": {
+      "positives": 13,
+      "n": 147,
+      "proportion": 0.0884,
+      "interval": [
+       0.047930953525141505,
+       0.14647920515748697
+      ]
+     },
+     "15": {
+      "positives": 7,
+      "n": 147,
+      "proportion": 0.0476,
+      "interval": [
+       0.019356937913599617,
+       0.0956508902330446
+      ]
+     }
+    },
+    "50 or more": {
+     "3": {
+      "positives": 285,
+      "n": 329,
+      "proportion": 0.8663,
+      "interval": [
+       0.8246482375806606,
+       0.9011162129089295
+      ]
+     },
+     "4": {
+      "positives": 259,
+      "n": 329,
+      "proportion": 0.7872,
+      "interval": [
+       0.7389957060947165,
+       0.8302162503221782
+      ]
+     },
+     "5": {
+      "positives": 239,
+      "n": 329,
+      "proportion": 0.7264,
+      "interval": [
+       0.6748552395086314,
+       0.7739027297864216
+      ]
+     },
+     "6": {
+      "positives": 218,
+      "n": 329,
+      "proportion": 0.6626,
+      "interval": [
+       0.608712766081877,
+       0.7135562044360055
+      ]
+     },
+     "7": {
+      "positives": 190,
+      "n": 329,
+      "proportion": 0.5775,
+      "interval": [
+       0.52211532485366,
+       0.6314917153457046
+      ]
+     },
+     "8": {
+      "positives": 167,
+      "n": 329,
+      "proportion": 0.5076,
+      "interval": [
+       0.4521996655785775,
+       0.5628599061063457
+      ]
+     },
+     "10": {
+      "positives": 147,
+      "n": 329,
+      "proportion": 0.4468,
+      "interval": [
+       0.3922595479633325,
+       0.5023236373812459
+      ]
+     },
+     "12": {
+      "positives": 121,
+      "n": 329,
+      "proportion": 0.3678,
+      "interval": [
+       0.31555546635596676,
+       0.4224110452809225
+      ]
+     },
+     "15": {
+      "positives": 98,
+      "n": 329,
+      "proportion": 0.2979,
+      "interval": [
+       0.24895298486408626,
+       0.35047423861983557
+      ]
+     }
+    },
+    "Leipzig": {
+     "3": {
+      "positives": 44,
+      "n": 102,
+      "proportion": 0.4314,
+      "interval": [
+       0.3336588624102303,
+       0.5331768863242223
+      ]
+     },
+     "4": {
+      "positives": 41,
+      "n": 102,
+      "proportion": 0.402,
+      "interval": [
+       0.30606709251244446,
+       0.5037017304916138
+      ]
+     },
+     "5": {
+      "positives": 36,
+      "n": 102,
+      "proportion": 0.3529,
+      "interval": [
+       0.26086497076187254,
+       0.45380168859140346
+      ]
+     },
+     "6": {
+      "positives": 33,
+      "n": 102,
+      "proportion": 0.3235,
+      "interval": [
+       0.23424243457868213,
+       0.4233712120919198
+      ]
+     },
+     "7": {
+      "positives": 31,
+      "n": 102,
+      "proportion": 0.3039,
+      "interval": [
+       0.2167166083673298,
+       0.4028664201576986
+      ]
+     },
+     "8": {
+      "positives": 27,
+      "n": 102,
+      "proportion": 0.2647,
+      "interval": [
+       0.18224328894684633,
+       0.3612935673396555
+      ]
+     },
+     "10": {
+      "positives": 23,
+      "n": 102,
+      "proportion": 0.2255,
+      "interval": [
+       0.14863123476972084,
+       0.31888733602891406
+      ]
+     },
+     "12": {
+      "positives": 18,
+      "n": 102,
+      "proportion": 0.1765,
+      "interval": [
+       0.10807314800183375,
+       0.2644848650987162
+      ]
+     },
+     "15": {
+      "positives": 16,
+      "n": 102,
+      "proportion": 0.1569,
+      "interval": [
+       0.09240246513022489,
+       0.24220113634734447
+      ]
+     }
+    },
+    "NIMH": {
+     "3": {
+      "positives": 59,
+      "n": 85,
+      "proportion": 0.6941,
+      "interval": [
+       0.5847347121324399,
+       0.7895127818577115
+      ]
+     },
+     "4": {
+      "positives": 52,
+      "n": 85,
+      "proportion": 0.6118,
+      "interval": [
+       0.49988374305899136,
+       0.7156215511725442
+      ]
+     },
+     "5": {
+      "positives": 42,
+      "n": 85,
+      "proportion": 0.4941,
+      "interval": [
+       0.3838555826036963,
+       0.6048013514091941
+      ]
+     },
+     "6": {
+      "positives": 37,
+      "n": 85,
+      "proportion": 0.4353,
+      "interval": [
+       0.3280022160310813,
+       0.5472264980637592
+      ]
+     },
+     "7": {
+      "positives": 35,
+      "n": 85,
+      "proportion": 0.4118,
+      "interval": [
+       0.30606978879158403,
+       0.5237904984352848
+      ]
+     },
+     "8": {
+      "positives": 30,
+      "n": 85,
+      "proportion": 0.3529,
+      "interval": [
+       0.2523105445528575,
+       0.46414320383541335
+      ]
+     },
+     "10": {
+      "positives": 18,
+      "n": 85,
+      "proportion": 0.2118,
+      "interval": [
+       0.130602136936653,
+       0.31387307491683986
+      ]
+     },
+     "12": {
+      "positives": 14,
+      "n": 85,
+      "proportion": 0.1647,
+      "interval": [
+       0.09307652127195808,
+       0.2608810899206562
+      ]
+     },
+     "15": {
+      "positives": 8,
+      "n": 85,
+      "proportion": 0.0941,
+      "interval": [
+       0.0415151366800781,
+       0.1770522224488595
+      ]
+     }
+    },
+    "PAN": {
+     "3": {
+      "positives": 249,
+      "n": 289,
+      "proportion": 0.8616,
+      "interval": [
+       0.8163294074790501,
+       0.899243776479805
+      ]
+     },
+     "4": {
+      "positives": 224,
+      "n": 289,
+      "proportion": 0.7751,
+      "interval": [
+       0.7225218658003629,
+       0.8219131570272735
+      ]
+     },
+     "5": {
+      "positives": 206,
+      "n": 289,
+      "proportion": 0.7128,
+      "interval": [
+       0.6569057410187007,
+       0.7642758442945734
+      ]
+     },
+     "6": {
+      "positives": 189,
+      "n": 289,
+      "proportion": 0.654,
+      "interval": [
+       0.596040873702554,
+       0.7087228411620531
+      ]
+     },
+     "7": {
+      "positives": 163,
+      "n": 289,
+      "proportion": 0.564,
+      "interval": [
+       0.5047029975075896,
+       0.6219986069353549
+      ]
+     },
+     "8": {
+      "positives": 144,
+      "n": 289,
+      "proportion": 0.4983,
+      "interval": [
+       0.43917005898543454,
+       0.5574055624056011
+      ]
+     },
+     "10": {
+      "positives": 128,
+      "n": 289,
+      "proportion": 0.4429,
+      "interval": [
+       0.3847535880251406,
+       0.5022422037978256
+      ]
+     },
+     "12": {
+      "positives": 102,
+      "n": 289,
+      "proportion": 0.3529,
+      "interval": [
+       0.2978758628335068,
+       0.4110571310982783
+      ]
+     },
+     "15": {
+      "positives": 81,
+      "n": 289,
+      "proportion": 0.2803,
+      "interval": [
+       0.22925562337432717,
+       0.3358671886494364
+      ]
+     }
+    },
+    "GRAND": {
+     "3": {
+      "positives": 49,
+      "n": 103,
+      "proportion": 0.4757,
+      "interval": [
+       0.3764007370729785,
+       0.576487386518458
+      ]
+     },
+     "4": {
+      "positives": 45,
+      "n": 103,
+      "proportion": 0.4369,
+      "interval": [
+       0.3393544990140136,
+       0.5381561027396334
+      ]
+     },
+     "5": {
+      "positives": 36,
+      "n": 103,
+      "proportion": 0.3495,
+      "interval": [
+       0.25817940318255245,
+       0.4497512526240457
+      ]
+     },
+     "6": {
+      "positives": 28,
+      "n": 103,
+      "proportion": 0.2718,
+      "interval": [
+       0.18884305959164724,
+       0.3684001403269139
+      ]
+     },
+     "7": {
+      "positives": 24,
+      "n": 103,
+      "proportion": 0.233,
+      "interval": [
+       0.15535681622050265,
+       0.32657633612047876
+      ]
+     },
+     "8": {
+      "positives": 22,
+      "n": 103,
+      "proportion": 0.2136,
+      "interval": [
+       0.13896186452588058,
+       0.3053293296902471
+      ]
+     },
+     "10": {
+      "positives": 15,
+      "n": 103,
+      "proportion": 0.1456,
+      "interval": [
+       0.08386118144674826,
+       0.22879763117362564
+      ]
+     },
+     "12": {
+      "positives": 15,
+      "n": 103,
+      "proportion": 0.1456,
+      "interval": [
+       0.08386118144674826,
+       0.22879763117362564
+      ]
+     },
+     "15": {
+      "positives": 11,
+      "n": 103,
+      "proportion": 0.1068,
+      "interval": [
+       0.05453161738774679,
+       0.18305701794429705
+      ]
+     }
+    }
+   },
+   "by_age": {
+    "calibrated under 50": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 7,
+       "n": 147,
+       "p": 0.5454
+      }
+     ],
+     "applied to 50 or more": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated 50 or more": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 98,
+       "n": 329,
+       "p": 1.0
+      }
+     ],
+     "applied to under 50": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   },
+   "by_cohort": {
+    "calibrated Leipzig": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 16,
+       "n": 102,
+       "p": 1.0
+      }
+     ],
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated NIMH": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 8,
+       "n": 85,
+       "p": 0.9738
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated PAN": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 81,
+       "n": 289,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   }
+  },
+  "MindGlide": {
+   "curve": {
+    "under 50": {
+     "3": {
+      "positives": 95,
+      "n": 147,
+      "proportion": 0.6463,
+      "interval": [
+       0.5632196294845113,
+       0.7232709647347126
+      ]
+     },
+     "4": {
+      "positives": 87,
+      "n": 147,
+      "proportion": 0.5918,
+      "interval": [
+       0.5077984914454876,
+       0.6720962736694452
+      ]
+     },
+     "5": {
+      "positives": 83,
+      "n": 147,
+      "proportion": 0.5646,
+      "interval": [
+       0.4804627444774251,
+       0.6461310351595964
+      ]
+     },
+     "6": {
+      "positives": 81,
+      "n": 147,
+      "proportion": 0.551,
+      "interval": [
+       0.4668854947750061,
+       0.6330572974828513
+      ]
+     },
+     "7": {
+      "positives": 78,
+      "n": 147,
+      "proportion": 0.5306,
+      "interval": [
+       0.4466313398019391,
+       0.6133345461294413
+      ]
+     },
+     "8": {
+      "positives": 74,
+      "n": 147,
+      "proportion": 0.5034,
+      "interval": [
+       0.41983260982071186,
+       0.5868302792938334
+      ]
+     },
+     "10": {
+      "positives": 64,
+      "n": 147,
+      "proportion": 0.4354,
+      "interval": [
+       0.3538689648404037,
+       0.5195372555225749
+      ]
+     },
+     "12": {
+      "positives": 57,
+      "n": 147,
+      "proportion": 0.3878,
+      "interval": [
+       0.3085926085800967,
+       0.47153804606842
+      ]
+     },
+     "15": {
+      "positives": 50,
+      "n": 147,
+      "proportion": 0.3401,
+      "interval": [
+       0.26410052454364985,
+       0.42276173574824033
+      ]
+     }
+    },
+    "50 or more": {
+     "3": {
+      "positives": 288,
+      "n": 329,
+      "proportion": 0.8754,
+      "interval": [
+       0.8347562258968727,
+       0.9090666987038443
+      ]
+     },
+     "4": {
+      "positives": 278,
+      "n": 329,
+      "proportion": 0.845,
+      "interval": [
+       0.801271172392991,
+       0.882351299761698
+      ]
+     },
+     "5": {
+      "positives": 267,
+      "n": 329,
+      "proportion": 0.8116,
+      "interval": [
+       0.7650325826013953,
+       0.8523556136676044
+      ]
+     },
+     "6": {
+      "positives": 257,
+      "n": 329,
+      "proportion": 0.7812,
+      "interval": [
+       0.7325234398702963,
+       0.8246438768044864
+      ]
+     },
+     "7": {
+      "positives": 244,
+      "n": 329,
+      "proportion": 0.7416,
+      "interval": [
+       0.6907756268825356,
+       0.7880972083093392
+      ]
+     },
+     "8": {
+      "positives": 233,
+      "n": 329,
+      "proportion": 0.7082,
+      "interval": [
+       0.6558422005170969,
+       0.7567770193044409
+      ]
+     },
+     "10": {
+      "positives": 209,
+      "n": 329,
+      "proportion": 0.6353,
+      "interval": [
+       0.5806912235542067,
+       0.6873658687212041
+      ]
+     },
+     "12": {
+      "positives": 199,
+      "n": 329,
+      "proportion": 0.6049,
+      "interval": [
+       0.5497663970793222,
+       0.6580541996130758
+      ]
+     },
+     "15": {
+      "positives": 180,
+      "n": 329,
+      "proportion": 0.5471,
+      "interval": [
+       0.49158684411745246,
+       0.601782371277708
+      ]
+     }
+    },
+    "Leipzig": {
+     "3": {
+      "positives": 47,
+      "n": 102,
+      "proportion": 0.4608,
+      "interval": [
+       0.361589233296013,
+       0.5623160325471185
+      ]
+     },
+     "4": {
+      "positives": 39,
+      "n": 102,
+      "proportion": 0.3824,
+      "interval": [
+       0.2878659037577192,
+       0.48386037393456244
+      ]
+     },
+     "5": {
+      "positives": 35,
+      "n": 102,
+      "proportion": 0.3431,
+      "interval": [
+       0.2519476335630172,
+       0.44370052412112077
+      ]
+     },
+     "6": {
+      "positives": 32,
+      "n": 102,
+      "proportion": 0.3137,
+      "interval": [
+       0.22545654512536742,
+       0.4131412592589351
+      ]
+     },
+     "7": {
+      "positives": 28,
+      "n": 102,
+      "proportion": 0.2745,
+      "interval": [
+       0.19078562507926503,
+       0.37176057709995675
+      ]
+     },
+     "8": {
+      "positives": 27,
+      "n": 102,
+      "proportion": 0.2647,
+      "interval": [
+       0.18224328894684633,
+       0.3612935673396555
+      ]
+     },
+     "10": {
+      "positives": 19,
+      "n": 102,
+      "proportion": 0.1863,
+      "interval": [
+       0.116036656606601,
+       0.27550604146222385
+      ]
+     },
+     "12": {
+      "positives": 17,
+      "n": 102,
+      "proportion": 0.1667,
+      "interval": [
+       0.10019310592276554,
+       0.2533849743775063
+      ]
+     },
+     "15": {
+      "positives": 15,
+      "n": 102,
+      "proportion": 0.1471,
+      "interval": [
+       0.08470810610526101,
+       0.2309273231573031
+      ]
+     }
+    },
+    "NIMH": {
+     "3": {
+      "positives": 82,
+      "n": 85,
+      "proportion": 0.9647,
+      "interval": [
+       0.9003036290931188,
+       0.9926615130451517
+      ]
+     },
+     "4": {
+      "positives": 82,
+      "n": 85,
+      "proportion": 0.9647,
+      "interval": [
+       0.9003036290931188,
+       0.9926615130451517
+      ]
+     },
+     "5": {
+      "positives": 81,
+      "n": 85,
+      "proportion": 0.9529,
+      "interval": [
+       0.8838736573144156,
+       0.9870311248132784
+      ]
+     },
+     "6": {
+      "positives": 80,
+      "n": 85,
+      "proportion": 0.9412,
+      "interval": [
+       0.8680419660451648,
+       0.9806264411363244
+      ]
+     },
+     "7": {
+      "positives": 80,
+      "n": 85,
+      "proportion": 0.9412,
+      "interval": [
+       0.8680419660451648,
+       0.9806264411363244
+      ]
+     },
+     "8": {
+      "positives": 77,
+      "n": 85,
+      "proportion": 0.9059,
+      "interval": [
+       0.8229477775511405,
+       0.9584848633199219
+      ]
+     },
+     "10": {
+      "positives": 72,
+      "n": 85,
+      "proportion": 0.8471,
+      "interval": [
+       0.7526751252129308,
+       0.915974279622205
+      ]
+     },
+     "12": {
+      "positives": 66,
+      "n": 85,
+      "proportion": 0.7765,
+      "interval": [
+       0.6731477930514826,
+       0.8597311003937033
+      ]
+     },
+     "15": {
+      "positives": 57,
+      "n": 85,
+      "proportion": 0.6706,
+      "interval": [
+       0.5601601410335867,
+       0.7687401659136373
+      ]
+     }
+    },
+    "PAN": {
+     "3": {
+      "positives": 254,
+      "n": 289,
+      "proportion": 0.8789,
+      "interval": [
+       0.8356109189820937,
+       0.9141764028299992
+      ]
+     },
+     "4": {
+      "positives": 244,
+      "n": 289,
+      "proportion": 0.8443,
+      "interval": [
+       0.7972518423222305,
+       0.8841010732288915
+      ]
+     },
+     "5": {
+      "positives": 234,
+      "n": 289,
+      "proportion": 0.8097,
+      "interval": [
+       0.7596058146508767,
+       0.8532938408414401
+      ]
+     },
+     "6": {
+      "positives": 226,
+      "n": 289,
+      "proportion": 0.782,
+      "interval": [
+       0.7298987856158599,
+       0.8282298532606598
+      ]
+     },
+     "7": {
+      "positives": 214,
+      "n": 289,
+      "proportion": 0.7405,
+      "interval": [
+       0.6859054347800222,
+       0.79005753568014
+      ]
+     },
+     "8": {
+      "positives": 203,
+      "n": 289,
+      "proportion": 0.7024,
+      "interval": [
+       0.6460925625557719,
+       0.754545336421448
+      ]
+     },
+     "10": {
+      "positives": 182,
+      "n": 289,
+      "proportion": 0.6298,
+      "interval": [
+       0.5712521659024001,
+       0.6855727280875263
+      ]
+     },
+     "12": {
+      "positives": 173,
+      "n": 289,
+      "proportion": 0.5986,
+      "interval": [
+       0.5395984689093616,
+       0.6555896083815668
+      ]
+     },
+     "15": {
+      "positives": 158,
+      "n": 289,
+      "proportion": 0.5467,
+      "interval": [
+       0.48736088923709703,
+       0.6050971771779625
+      ]
+     }
+    },
+    "GRAND": {
+     "3": {
+      "positives": 84,
+      "n": 103,
+      "proportion": 0.8155,
+      "interval": [
+       0.7270188780385066,
+       0.8851302537824752
+      ]
+     },
+     "4": {
+      "positives": 81,
+      "n": 103,
+      "proportion": 0.7864,
+      "interval": [
+       0.6946706703097529,
+       0.8610381354741194
+      ]
+     },
+     "5": {
+      "positives": 80,
+      "n": 103,
+      "proportion": 0.7767,
+      "interval": [
+       0.684017302184684,
+       0.8528718128479116
+      ]
+     },
+     "6": {
+      "positives": 77,
+      "n": 103,
+      "proportion": 0.7476,
+      "interval": [
+       0.6524057976270957,
+       0.8280098035386303
+      ]
+     },
+     "7": {
+      "positives": 73,
+      "n": 103,
+      "proportion": 0.7087,
+      "interval": [
+       0.6109917936812237,
+       0.794100001337307
+      ]
+     },
+     "8": {
+      "positives": 71,
+      "n": 103,
+      "proportion": 0.6893,
+      "interval": [
+       0.590570028601554,
+       0.7768516322781183
+      ]
+     },
+     "10": {
+      "positives": 66,
+      "n": 103,
+      "proportion": 0.6408,
+      "interval": [
+       0.540271822695329,
+       0.7329574262621944
+      ]
+     },
+     "12": {
+      "positives": 60,
+      "n": 103,
+      "proportion": 0.5825,
+      "interval": [
+       0.4812263841536724,
+       0.6789504166153446
+      ]
+     },
+     "15": {
+      "positives": 51,
+      "n": 103,
+      "proportion": 0.4951,
+      "interval": [
+       0.39513881171725534,
+       0.5954387942396671
+      ]
+     }
+    }
+   },
+   "by_age": {
+    "calibrated under 50": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 50,
+       "n": 147,
+       "p": 1.0
+      }
+     ],
+     "applied to 50 or more": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated 50 or more": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 180,
+       "n": 329,
+       "p": 1.0
+      }
+     ],
+     "applied to under 50": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   },
+   "by_cohort": {
+    "calibrated Leipzig": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 15,
+       "n": 102,
+       "p": 1.0
+      }
+     ],
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated NIMH": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 57,
+       "n": 85,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated PAN": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 158,
+       "n": 289,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   }
+  },
+  "WMH-SynthSeg": {
+   "curve": {
+    "under 50": {
+     "3": {
+      "positives": 116,
+      "n": 147,
+      "proportion": 0.7891,
+      "interval": [
+       0.7142230173517734,
+       0.8519904361130443
+      ]
+     },
+     "4": {
+      "positives": 114,
+      "n": 147,
+      "proportion": 0.7755,
+      "interval": [
+       0.6994314164490394,
+       0.8401518339318028
+      ]
+     },
+     "5": {
+      "positives": 110,
+      "n": 147,
+      "proportion": 0.7483,
+      "interval": [
+       0.6701401973457326,
+       0.8161740125355741
+      ]
+     },
+     "6": {
+      "positives": 107,
+      "n": 147,
+      "proportion": 0.7279,
+      "interval": [
+       0.6484065146901137,
+       0.7979498466567694
+      ]
+     },
+     "7": {
+      "positives": 102,
+      "n": 147,
+      "proportion": 0.6939,
+      "interval": [
+       0.6125896285467485,
+       0.7671615477982531
+      ]
+     },
+     "8": {
+      "positives": 101,
+      "n": 147,
+      "proportion": 0.6871,
+      "interval": [
+       0.6054834388381989,
+       0.7609456256489503
+      ]
+     },
+     "10": {
+      "positives": 97,
+      "n": 147,
+      "proportion": 0.6599,
+      "interval": [
+       0.5772382642517597,
+       0.7358994754563501
+      ]
+     },
+     "12": {
+      "positives": 92,
+      "n": 147,
+      "proportion": 0.6259,
+      "interval": [
+       0.542316446264116,
+       0.7042019140705611
+      ]
+     },
+     "15": {
+      "positives": 88,
+      "n": 147,
+      "proportion": 0.5986,
+      "interval": [
+       0.5146707262761783,
+       0.6785490256880063
+      ]
+     }
+    },
+    "50 or more": {
+     "3": {
+      "positives": 320,
+      "n": 329,
+      "proportion": 0.9726,
+      "interval": [
+       0.9487073623674117,
+       0.987416591015249
+      ]
+     },
+     "4": {
+      "positives": 319,
+      "n": 329,
+      "proportion": 0.9696,
+      "interval": [
+       0.9448139906268261,
+       0.9853300591145514
+      ]
+     },
+     "5": {
+      "positives": 319,
+      "n": 329,
+      "proportion": 0.9696,
+      "interval": [
+       0.9448139906268261,
+       0.9853300591145514
+      ]
+     },
+     "6": {
+      "positives": 318,
+      "n": 329,
+      "proportion": 0.9666,
+      "interval": [
+       0.9409647189923187,
+       0.983193627042598
+      ]
+     },
+     "7": {
+      "positives": 318,
+      "n": 329,
+      "proportion": 0.9666,
+      "interval": [
+       0.9409647189923187,
+       0.983193627042598
+      ]
+     },
+     "8": {
+      "positives": 316,
+      "n": 329,
+      "proportion": 0.9605,
+      "interval": [
+       0.9333781730427395,
+       0.9787956979299871
+      ]
+     },
+     "10": {
+      "positives": 313,
+      "n": 329,
+      "proportion": 0.9514,
+      "interval": [
+       0.9222241587738281,
+       0.9719504257714395
+      ]
+     },
+     "12": {
+      "positives": 313,
+      "n": 329,
+      "proportion": 0.9514,
+      "interval": [
+       0.9222241587738281,
+       0.9719504257714395
+      ]
+     },
+     "15": {
+      "positives": 309,
+      "n": 329,
+      "proportion": 0.9392,
+      "interval": [
+       0.9076733252458334,
+       0.9624759282418912
+      ]
+     }
+    },
+    "Leipzig": {
+     "3": {
+      "positives": 100,
+      "n": 102,
+      "proportion": 0.9804,
+      "interval": [
+       0.9309607878010435,
+       0.9976165154183887
+      ]
+     },
+     "4": {
+      "positives": 100,
+      "n": 102,
+      "proportion": 0.9804,
+      "interval": [
+       0.9309607878010435,
+       0.9976165154183887
+      ]
+     },
+     "5": {
+      "positives": 99,
+      "n": 102,
+      "proportion": 0.9706,
+      "interval": [
+       0.916446658141644,
+       0.9938930261375714
+      ]
+     },
+     "6": {
+      "positives": 98,
+      "n": 102,
+      "proportion": 0.9608,
+      "interval": [
+       0.9026290375228655,
+       0.989213348667306
+      ]
+     },
+     "7": {
+      "positives": 97,
+      "n": 102,
+      "proportion": 0.951,
+      "interval": [
+       0.8893043373644726,
+       0.9838941811560764
+      ]
+     },
+     "8": {
+      "positives": 97,
+      "n": 102,
+      "proportion": 0.951,
+      "interval": [
+       0.8893043373644726,
+       0.9838941811560764
+      ]
+     },
+     "10": {
+      "positives": 94,
+      "n": 102,
+      "proportion": 0.9216,
+      "interval": [
+       0.8512981111117273,
+       0.9655306588948366
+      ]
+     },
+     "12": {
+      "positives": 91,
+      "n": 102,
+      "proportion": 0.8922,
+      "interval": [
+       0.8152276350283405,
+       0.9449211299841632
+      ]
+     },
+     "15": {
+      "positives": 90,
+      "n": 102,
+      "proportion": 0.8824,
+      "interval": [
+       0.803510271376857,
+       0.9377091080179034
+      ]
+     }
+    },
+    "NIMH": {
+     "3": {
+      "positives": 49,
+      "n": 85,
+      "proportion": 0.5765,
+      "interval": [
+       0.46446205970689636,
+       0.6829937413657661
+      ]
+     },
+     "4": {
+      "positives": 47,
+      "n": 85,
+      "proportion": 0.5529,
+      "interval": [
+       0.44114328875730163,
+       0.6609429796143387
+      ]
+     },
+     "5": {
+      "positives": 44,
+      "n": 85,
+      "proportion": 0.5176,
+      "interval": [
+       0.40659885544173474,
+       0.6274302986540908
+      ]
+     },
+     "6": {
+      "positives": 42,
+      "n": 85,
+      "proportion": 0.4941,
+      "interval": [
+       0.3838555826036963,
+       0.6048013514091941
+      ]
+     },
+     "7": {
+      "positives": 38,
+      "n": 85,
+      "proportion": 0.4471,
+      "interval": [
+       0.33905702038566127,
+       0.5588567112426983
+      ]
+     },
+     "8": {
+      "positives": 37,
+      "n": 85,
+      "proportion": 0.4353,
+      "interval": [
+       0.3280022160310813,
+       0.5472264980637592
+      ]
+     },
+     "10": {
+      "positives": 34,
+      "n": 85,
+      "proportion": 0.4,
+      "interval": [
+       0.29519356066868147,
+       0.5119835246383233
+      ]
+     },
+     "12": {
+      "positives": 32,
+      "n": 85,
+      "proportion": 0.3765,
+      "interval": [
+       0.2736254563780659,
+       0.48818781233136377
+      ]
+     },
+     "15": {
+      "positives": 28,
+      "n": 85,
+      "proportion": 0.3294,
+      "interval": [
+       0.2312598340863628,
+       0.4398398589664133
+      ]
+     }
+    },
+    "PAN": {
+     "3": {
+      "positives": 287,
+      "n": 289,
+      "proportion": 0.9931,
+      "interval": [
+       0.9752260351074449,
+       0.999160804066683
+      ]
+     },
+     "4": {
+      "positives": 286,
+      "n": 289,
+      "proportion": 0.9896,
+      "interval": [
+       0.969964799057189,
+       0.9978541286193198
+      ]
+     },
+     "5": {
+      "positives": 286,
+      "n": 289,
+      "proportion": 0.9896,
+      "interval": [
+       0.969964799057189,
+       0.9978541286193198
+      ]
+     },
+     "6": {
+      "positives": 285,
+      "n": 289,
+      "proportion": 0.9862,
+      "interval": [
+       0.9649430926276121,
+       0.9962163052854792
+      ]
+     },
+     "7": {
+      "positives": 285,
+      "n": 289,
+      "proportion": 0.9862,
+      "interval": [
+       0.9649430926276121,
+       0.9962163052854792
+      ]
+     },
+     "8": {
+      "positives": 283,
+      "n": 289,
+      "proportion": 0.9792,
+      "interval": [
+       0.9553615383221566,
+       0.992343784992404
+      ]
+     },
+     "10": {
+      "positives": 282,
+      "n": 289,
+      "proportion": 0.9758,
+      "interval": [
+       0.9507335007381452,
+       0.990207506268651
+      ]
+     },
+     "12": {
+      "positives": 282,
+      "n": 289,
+      "proportion": 0.9758,
+      "interval": [
+       0.9507335007381452,
+       0.990207506268651
+      ]
+     },
+     "15": {
+      "positives": 279,
+      "n": 289,
+      "proportion": 0.9654,
+      "interval": [
+       0.9372877529440241,
+       0.9832845497510877
+      ]
+     }
+    },
+    "GRAND": {
+     "3": {
+      "positives": 50,
+      "n": 103,
+      "proportion": 0.4854,
+      "interval": [
+       0.3857519693045952,
+       0.5859808673069975
+      ]
+     },
+     "4": {
+      "positives": 49,
+      "n": 103,
+      "proportion": 0.4757,
+      "interval": [
+       0.3764007370729785,
+       0.576487386518458
+      ]
+     },
+     "5": {
+      "positives": 48,
+      "n": 103,
+      "proportion": 0.466,
+      "interval": [
+       0.36708521370897684,
+       0.5669582910812294
+      ]
+     },
+     "6": {
+      "positives": 47,
+      "n": 103,
+      "proportion": 0.4563,
+      "interval": [
+       0.35780553858896263,
+       0.5573934800328018
+      ]
+     },
+     "7": {
+      "positives": 45,
+      "n": 103,
+      "proportion": 0.4369,
+      "interval": [
+       0.3393544990140136,
+       0.5381561027396334
+      ]
+     },
+     "8": {
+      "positives": 42,
+      "n": 103,
+      "proportion": 0.4078,
+      "interval": [
+       0.31195273366303466,
+       0.5090272528299795
+      ]
+     },
+     "10": {
+      "positives": 42,
+      "n": 103,
+      "proportion": 0.4078,
+      "interval": [
+       0.31195273366303466,
+       0.5090272528299795
+      ]
+     },
+     "12": {
+      "positives": 42,
+      "n": 103,
+      "proportion": 0.4078,
+      "interval": [
+       0.31195273366303466,
+       0.5090272528299795
+      ]
+     },
+     "15": {
+      "positives": 40,
+      "n": 103,
+      "proportion": 0.3883,
+      "interval": [
+       0.2938722991894625,
+       0.48942247199204225
+      ]
+     }
+    }
+   },
+   "by_age": {
+    "calibrated under 50": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 88,
+       "n": 147,
+       "p": 1.0
+      }
+     ],
+     "applied to 50 or more": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated 50 or more": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 309,
+       "n": 329,
+       "p": 1.0
+      }
+     ],
+     "applied to under 50": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   },
+   "by_cohort": {
+    "calibrated Leipzig": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 90,
+       "n": 102,
+       "p": 1.0
+      }
+     ],
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated NIMH": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 28,
+       "n": 85,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated PAN": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 279,
+       "n": 289,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   }
+  },
+  "SAMSEG": {
+   "curve": {
+    "under 50": {
+     "3": {
+      "positives": 28,
+      "n": 147,
+      "proportion": 0.1905,
+      "interval": [
+       0.1304595837801468,
+       0.26338847855384157
+      ]
+     },
+     "4": {
+      "positives": 24,
+      "n": 147,
+      "proportion": 0.1633,
+      "interval": [
+       0.10749699144883867,
+       0.23311629106056797
+      ]
+     },
+     "5": {
+      "positives": 21,
+      "n": 147,
+      "proportion": 0.1429,
+      "interval": [
+       0.09065754021609404,
+       0.21004666296044489
+      ]
+     },
+     "6": {
+      "positives": 17,
+      "n": 147,
+      "proportion": 0.1156,
+      "interval": [
+       0.0688307600720161,
+       0.17869512984408908
+      ]
+     },
+     "7": {
+      "positives": 15,
+      "n": 147,
+      "proportion": 0.102,
+      "interval": [
+       0.058245490359020005,
+       0.16271228399160406
+      ]
+     },
+     "8": {
+      "positives": 14,
+      "n": 147,
+      "proportion": 0.0952,
+      "interval": [
+       0.053051222106245584,
+       0.1546297552991496
+      ]
+     },
+     "10": {
+      "positives": 12,
+      "n": 147,
+      "proportion": 0.0816,
+      "interval": [
+       0.04289253026473532,
+       0.1382539262896766
+      ]
+     },
+     "12": {
+      "positives": 8,
+      "n": 147,
+      "proportion": 0.0544,
+      "interval": [
+       0.023785326053289767,
+       0.1044152450971465
+      ]
+     },
+     "15": {
+      "positives": 3,
+      "n": 147,
+      "proportion": 0.0204,
+      "interval": [
+       0.004228591034796054,
+       0.05848130175280175
+      ]
+     }
+    },
+    "50 or more": {
+     "3": {
+      "positives": 214,
+      "n": 329,
+      "proportion": 0.6505,
+      "interval": [
+       0.5962360187613839,
+       0.701938915085514
+      ]
+     },
+     "4": {
+      "positives": 210,
+      "n": 329,
+      "proportion": 0.6383,
+      "interval": [
+       0.5837957063860812,
+       0.6902849784228825
+      ]
+     },
+     "5": {
+      "positives": 196,
+      "n": 329,
+      "proportion": 0.5957,
+      "interval": [
+       0.540530610593962,
+       0.6492188641125547
+      ]
+     },
+     "6": {
+      "positives": 184,
+      "n": 329,
+      "proportion": 0.5593,
+      "interval": [
+       0.5037739354962858,
+       0.6136904631512122
+      ]
+     },
+     "7": {
+      "positives": 177,
+      "n": 329,
+      "proportion": 0.538,
+      "interval": [
+       0.4824676065289144,
+       0.592830185335698
+      ]
+     },
+     "8": {
+      "positives": 171,
+      "n": 329,
+      "proportion": 0.5198,
+      "interval": [
+       0.4642830006349474,
+       0.5748718774650725
+      ]
+     },
+     "10": {
+      "positives": 153,
+      "n": 329,
+      "proportion": 0.465,
+      "interval": [
+       0.41015788076534143,
+       0.520568140887715
+      ]
+     },
+     "12": {
+      "positives": 140,
+      "n": 329,
+      "proportion": 0.4255,
+      "interval": [
+       0.3714700489207216,
+       0.4809466715632592
+      ]
+     },
+     "15": {
+      "positives": 123,
+      "n": 329,
+      "proportion": 0.3739,
+      "interval": [
+       0.32140476596622153,
+       0.42860898623425114
+      ]
+     }
+    },
+    "Leipzig": {
+     "3": {
+      "positives": 33,
+      "n": 102,
+      "proportion": 0.3235,
+      "interval": [
+       0.23424243457868213,
+       0.4233712120919198
+      ]
+     },
+     "4": {
+      "positives": 33,
+      "n": 102,
+      "proportion": 0.3235,
+      "interval": [
+       0.23424243457868213,
+       0.4233712120919198
+      ]
+     },
+     "5": {
+      "positives": 30,
+      "n": 102,
+      "proportion": 0.2941,
+      "interval": [
+       0.20802387184065382,
+       0.3925455519122981
+      ]
+     },
+     "6": {
+      "positives": 25,
+      "n": 102,
+      "proportion": 0.2451,
+      "interval": [
+       0.16532139854623792,
+       0.34020209831764575
+      ]
+     },
+     "7": {
+      "positives": 25,
+      "n": 102,
+      "proportion": 0.2451,
+      "interval": [
+       0.16532139854623792,
+       0.34020209831764575
+      ]
+     },
+     "8": {
+      "positives": 24,
+      "n": 102,
+      "proportion": 0.2353,
+      "interval": [
+       0.156946129603757,
+       0.32957373757191877
+      ]
+     },
+     "10": {
+      "positives": 21,
+      "n": 102,
+      "proportion": 0.2059,
+      "interval": [
+       0.13219408223366594,
+       0.2973299994959799
+      ]
+     },
+     "12": {
+      "positives": 18,
+      "n": 102,
+      "proportion": 0.1765,
+      "interval": [
+       0.10807314800183375,
+       0.2644848650987162
+      ]
+     },
+     "15": {
+      "positives": 16,
+      "n": 102,
+      "proportion": 0.1569,
+      "interval": [
+       0.09240246513022489,
+       0.24220113634734447
+      ]
+     }
+    },
+    "NIMH": {
+     "3": {
+      "positives": 21,
+      "n": 85,
+      "proportion": 0.2471,
+      "interval": [
+       0.15989809586074533,
+       0.35252901506207385
+      ]
+     },
+     "4": {
+      "positives": 17,
+      "n": 85,
+      "proportion": 0.2,
+      "interval": [
+       0.121041845079503,
+       0.3007931210542432
+      ]
+     },
+     "5": {
+      "positives": 16,
+      "n": 85,
+      "proportion": 0.1882,
+      "interval": [
+       0.11159509712119588,
+       0.28760612496875293
+      ]
+     },
+     "6": {
+      "positives": 16,
+      "n": 85,
+      "proportion": 0.1882,
+      "interval": [
+       0.11159509712119588,
+       0.28760612496875293
+      ]
+     },
+     "7": {
+      "positives": 14,
+      "n": 85,
+      "proportion": 0.1647,
+      "interval": [
+       0.09307652127195808,
+       0.2608810899206562
+      ]
+     },
+     "8": {
+      "positives": 13,
+      "n": 85,
+      "proportion": 0.1529,
+      "interval": [
+       0.08402572037779504,
+       0.2473248747870692
+      ]
+     },
+     "10": {
+      "positives": 11,
+      "n": 85,
+      "proportion": 0.1294,
+      "interval": [
+       0.06640993591050576,
+       0.21976636082979972
+      ]
+     },
+     "12": {
+      "positives": 9,
+      "n": 85,
+      "proportion": 0.1059,
+      "interval": [
+       0.04957265802424529,
+       0.19150389751781535
+      ]
+     },
+     "15": {
+      "positives": 3,
+      "n": 85,
+      "proportion": 0.0353,
+      "interval": [
+       0.0073384869548482725,
+       0.09969637090688126
+      ]
+     }
+    },
+    "PAN": {
+     "3": {
+      "positives": 188,
+      "n": 289,
+      "proportion": 0.6505,
+      "interval": [
+       0.5924902994638035,
+       0.705425071403722
+      ]
+     },
+     "4": {
+      "positives": 184,
+      "n": 289,
+      "proportion": 0.6367,
+      "interval": [
+       0.5783192342829435,
+       0.6922025595076093
+      ]
+     },
+     "5": {
+      "positives": 171,
+      "n": 289,
+      "proportion": 0.5917,
+      "interval": [
+       0.5325965351546749,
+       0.6488943274254875
+      ]
+     },
+     "6": {
+      "positives": 160,
+      "n": 289,
+      "proportion": 0.5536,
+      "interval": [
+       0.4942893808015612,
+       0.6118661193557369
+      ]
+     },
+     "7": {
+      "positives": 153,
+      "n": 289,
+      "proportion": 0.5294,
+      "interval": [
+       0.4700880630506502,
+       0.5881263345895257
+      ]
+     },
+     "8": {
+      "positives": 148,
+      "n": 289,
+      "proportion": 0.5121,
+      "interval": [
+       0.4528839963176227,
+       0.5710866512940436
+      ]
+     },
+     "10": {
+      "positives": 133,
+      "n": 289,
+      "proportion": 0.4602,
+      "interval": [
+       0.40168286811368636,
+       0.519556520106374
+      ]
+     },
+     "12": {
+      "positives": 121,
+      "n": 289,
+      "proportion": 0.4187,
+      "interval": [
+       0.361170211339753,
+       0.4778848288213962
+      ]
+     },
+     "15": {
+      "positives": 107,
+      "n": 289,
+      "proportion": 0.3702,
+      "interval": [
+       0.3144272719124737,
+       0.42874783409759987
+      ]
+     }
+    },
+    "GRAND": {
+     "3": {
+      "positives": 23,
+      "n": 103,
+      "proportion": 0.2233,
+      "interval": [
+       0.14712818715208836,
+       0.3159826978153159
+      ]
+     },
+     "4": {
+      "positives": 21,
+      "n": 103,
+      "proportion": 0.2039,
+      "interval": [
+       0.13086095021088917,
+       0.2946134330070818
+      ]
+     },
+     "5": {
+      "positives": 19,
+      "n": 103,
+      "proportion": 0.1845,
+      "interval": [
+       0.11486974621752474,
+       0.2729811219614934
+      ]
+     },
+     "6": {
+      "positives": 18,
+      "n": 103,
+      "proportion": 0.1748,
+      "interval": [
+       0.10698786790745926,
+       0.262057193678597
+      ]
+     },
+     "7": {
+      "positives": 16,
+      "n": 103,
+      "proportion": 0.1553,
+      "interval": [
+       0.09147723937328407,
+       0.23997102513634969
+      ]
+     },
+     "8": {
+      "positives": 15,
+      "n": 103,
+      "proportion": 0.1456,
+      "interval": [
+       0.08386118144674826,
+       0.22879763117362564
+      ]
+     },
+     "10": {
+      "positives": 12,
+      "n": 103,
+      "proportion": 0.1165,
+      "interval": [
+       0.06167097672343509,
+       0.19466870352219298
+      ]
+     },
+     "12": {
+      "positives": 11,
+      "n": 103,
+      "proportion": 0.1068,
+      "interval": [
+       0.05453161738774679,
+       0.18305701794429705
+      ]
+     },
+     "15": {
+      "positives": 11,
+      "n": 103,
+      "proportion": 0.1068,
+      "interval": [
+       0.05453161738774679,
+       0.18305701794429705
+      ]
+     }
+    }
+   },
+   "by_age": {
+    "calibrated under 50": {
+     "lambda_star_mm": 15,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 3,
+       "n": 147,
+       "p": 0.0606
+      },
+      {
+       "lambda_mm": 12,
+       "positives": 8,
+       "n": 147,
+       "p": 0.6848
+      }
+     ],
+     "applied to 50 or more": {
+      "lambda_mm": 15,
+      "positives": 123,
+      "n": 329,
+      "proportion": 0.3739,
+      "interval": [
+       0.32140476596622153,
+       0.42860898623425114
+      ],
+      "above_alpha": true
+     }
+    },
+    "calibrated 50 or more": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 123,
+       "n": 329,
+       "p": 1.0
+      }
+     ],
+     "applied to under 50": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   },
+   "by_cohort": {
+    "calibrated Leipzig": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 16,
+       "n": 102,
+       "p": 1.0
+      }
+     ],
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated NIMH": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 3,
+       "n": 85,
+       "p": 0.3803
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to PAN": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    },
+    "calibrated PAN": {
+     "lambda_star_mm": null,
+     "steps": [
+      {
+       "lambda_mm": 15,
+       "positives": 107,
+       "n": 289,
+       "p": 1.0
+      }
+     ],
+     "applied to Leipzig": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to NIMH": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     },
+     "applied to GRAND (masked input)": {
+      "lambda_mm": null,
+      "note": "no setting reached the guarantee in the calibration set"
+     }
+    }
+   }
+  }
+ },
+ "E2": {
+  "under 50": {
+   "m=1": {
+    "positives": 82,
+    "n": 147,
+    "proportion": 0.5578,
+    "interval": [
+     0.47366663284176935,
+     0.6396016870111018
+    ]
+   },
+   "m=2": {
+    "positives": 75,
+    "n": 147,
+    "proportion": 0.5102,
+    "interval": [
+     0.4265102079912251,
+     0.5934784554918704
+    ]
+   },
+   "m=3": {
+    "positives": 47,
+    "n": 147,
+    "proportion": 0.3197,
+    "interval": [
+     0.24528885541268755,
+     0.4016044984331893
+    ]
+   }
+  },
+  "50 or more": {
+   "m=1": {
+    "positives": 287,
+    "n": 329,
+    "proportion": 0.8723,
+    "interval": [
+     0.8313804367172977,
+     0.9064231819604457
+    ]
+   },
+   "m=2": {
+    "positives": 256,
+    "n": 329,
+    "proportion": 0.7781,
+    "interval": [
+     0.7292925375360866,
+     0.8218523834312014
+    ]
+   },
+   "m=3": {
+    "positives": 223,
+    "n": 329,
+    "proportion": 0.6778,
+    "interval": [
+     0.624361349863666,
+     0.7280248265763227
+    ]
+   }
+  }
+ },
+ "MSLesSeg": {
+  "cases": 53,
+  "label": "people with MS (MSLesSeg first visit); never enters an estimate about healthy people",
+  "FLAMeS": {
+   "curve": {
+    "3": {
+     "positives": 49,
+     "n": 53,
+     "proportion": 0.9245,
+     "interval": [
+      0.8178921636151399,
+      0.9790539685609551
+     ]
+    },
+    "4": {
+     "positives": 48,
+     "n": 53,
+     "proportion": 0.9057,
+     "interval": [
+      0.7934146749949895,
+      0.9686531942713469
+     ]
+    },
+    "5": {
+     "positives": 47,
+     "n": 53,
+     "proportion": 0.8868,
+     "interval": [
+      0.7697100836291368,
+      0.9573036050637262
+     ]
+    },
+    "6": {
+     "positives": 47,
+     "n": 53,
+     "proportion": 0.8868,
+     "interval": [
+      0.7697100836291368,
+      0.9573036050637262
+     ]
+    },
+    "7": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "8": {
+     "positives": 44,
+     "n": 53,
+     "proportion": 0.8302,
+     "interval": [
+      0.7019783318945976,
+      0.9192911235331771
+     ]
+    },
+    "10": {
+     "positives": 43,
+     "n": 53,
+     "proportion": 0.8113,
+     "interval": [
+      0.6802756476579375,
+      0.905630223930908
+     ]
+    },
+    "12": {
+     "positives": 43,
+     "n": 53,
+     "proportion": 0.8113,
+     "interval": [
+      0.6802756476579375,
+      0.905630223930908
+     ]
+    },
+    "15": {
+     "positives": 39,
+     "n": 53,
+     "proportion": 0.7358,
+     "interval": [
+      0.5967207691500002,
+      0.8474316399025806
+     ]
+    }
+   },
+   "at_lambda_star": {
+    "calibrated on under 50": [
+     null,
+     null
+    ],
+    "calibrated on 50 or more": [
+     null,
+     null
+    ],
+    "calibrated on Leipzig": [
+     null,
+     null
+    ],
+    "calibrated on NIMH": [
+     null,
+     null
+    ],
+    "calibrated on PAN": [
+     null,
+     null
+    ]
+   }
+  },
+  "LST-AI": {
+   "curve": {
+    "3": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "4": {
+     "positives": 44,
+     "n": 53,
+     "proportion": 0.8302,
+     "interval": [
+      0.7019783318945976,
+      0.9192911235331771
+     ]
+    },
+    "5": {
+     "positives": 42,
+     "n": 53,
+     "proportion": 0.7925,
+     "interval": [
+      0.6589286330507329,
+      0.8915771767140479
+     ]
+    },
+    "6": {
+     "positives": 40,
+     "n": 53,
+     "proportion": 0.7547,
+     "interval": [
+      0.6171753417731265,
+      0.8624488244476837
+     ]
+    },
+    "7": {
+     "positives": 37,
+     "n": 53,
+     "proportion": 0.6981,
+     "interval": [
+      0.556565984160423,
+      0.8165979838178478
+     ]
+    },
+    "8": {
+     "positives": 35,
+     "n": 53,
+     "proportion": 0.6604,
+     "interval": [
+      0.5173306935406301,
+      0.784800362052537
+     ]
+    },
+    "10": {
+     "positives": 32,
+     "n": 53,
+     "proportion": 0.6038,
+     "interval": [
+      0.46004305346547075,
+      0.7354835592054408
+     ]
+    },
+    "12": {
+     "positives": 31,
+     "n": 53,
+     "proportion": 0.5849,
+     "interval": [
+      0.44133981178124515,
+      0.7186420429821911
+     ]
+    },
+    "15": {
+     "positives": 28,
+     "n": 53,
+     "proportion": 0.5283,
+     "interval": [
+      0.38635520719409944,
+      0.6669753043211035
+     ]
+    }
+   },
+   "at_lambda_star": {
+    "calibrated on under 50": [
+     null,
+     null
+    ],
+    "calibrated on 50 or more": [
+     null,
+     null
+    ],
+    "calibrated on Leipzig": [
+     null,
+     null
+    ],
+    "calibrated on NIMH": [
+     null,
+     null
+    ],
+    "calibrated on PAN": [
+     null,
+     null
+    ]
+   }
+  },
+  "SAMSEG": {
+   "curve": {
+    "3": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "4": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "5": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "6": {
+     "positives": 45,
+     "n": 53,
+     "proportion": 0.8491,
+     "interval": [
+      0.7240788211452831,
+      0.9325074618840361
+     ]
+    },
+    "7": {
+     "positives": 43,
+     "n": 53,
+     "proportion": 0.8113,
+     "interval": [
+      0.6802756476579375,
+      0.905630223930908
+     ]
+    },
+    "8": {
+     "positives": 42,
+     "n": 53,
+     "proportion": 0.7925,
+     "interval": [
+      0.6589286330507329,
+      0.8915771767140479
+     ]
+    },
+    "10": {
+     "positives": 41,
+     "n": 53,
+     "proportion": 0.7736,
+     "interval": [
+      0.6379040768369846,
+      0.8771726434175638
+     ]
+    },
+    "12": {
+     "positives": 40,
+     "n": 53,
+     "proportion": 0.7547,
+     "interval": [
+      0.6171753417731265,
+      0.8624488244476837
+     ]
+    },
+    "15": {
+     "positives": 38,
+     "n": 53,
+     "proportion": 0.717,
+     "interval": [
+      0.5765225621350378,
+      0.8321422248034659
+     ]
+    }
+   },
+   "at_lambda_star": {
+    "calibrated on under 50": [
+     15,
+     {
+      "positives": 38,
+      "n": 53,
+      "proportion": 0.717,
+      "interval": [
+       0.5765225621350378,
+       0.8321422248034659
+      ]
+     }
+    ],
+    "calibrated on 50 or more": [
+     null,
+     null
+    ],
+    "calibrated on Leipzig": [
+     null,
+     null
+    ],
+    "calibrated on NIMH": [
+     null,
+     null
+    ],
+    "calibrated on PAN": [
+     null,
+     null
+    ]
+   }
+  },
+  "E2 FLAMeS confirmed (other tools: LST-AI, SAMSEG)": {
+   "m=1": {
+    "positives": 47,
+    "n": 53,
+    "proportion": 0.8868,
+    "interval": [
+     0.7697100836291368,
+     0.9573036050637262
+    ]
+   },
+   "m=2": {
+    "positives": 39,
+    "n": 53,
+    "proportion": 0.7358,
+    "interval": [
+     0.5967207691500002,
+     0.8474316399025806
+    ]
+   }
+  }
+ },
+ "E3": {
+  "label": "descriptive; never called false or new disease (section 16)",
+  "FLAMeS": {
+   "positives": 21,
+   "n": 29,
+   "proportion": 0.7241,
+   "interval": [
+    0.5276155175699662,
+    0.8726598858977699
+   ],
+   "marks_per_person": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    7,
+    7,
+    7,
+    19
+   ]
+  },
+  "LST-AI": {
+   "positives": 24,
+   "n": 29,
+   "proportion": 0.8276,
+   "interval": [
+    0.642252445585356,
+    0.9415439170273656
+   ],
+   "marks_per_person": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8,
+    10,
+    10,
+    11,
+    33
+   ]
+  },
+  "MindGlide": {
+   "positives": 20,
+   "n": 29,
+   "proportion": 0.6897,
+   "interval": [
+    0.4916766461900099,
+    0.8471540603913684
+   ],
+   "marks_per_person": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6
+   ]
+  },
+  "WMH-SynthSeg": {
+   "positives": 23,
+   "n": 29,
+   "proportion": 0.7931,
+   "interval": [
+    0.6027530507727605,
+    0.9200581511239199
+   ],
+   "marks_per_person": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    7
+   ]
+  },
+  "SAMSEG": {
+   "positives": 26,
+   "n": 29,
+   "proportion": 0.8966,
+   "interval": [
+    0.7264848021075772,
+    0.9781362631701463
+   ],
+   "marks_per_person": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    7,
+    8,
+    8
+   ]
+  }
+ },
+ "E4": "Over 50 (and with vascular risk factors or migraine) the 2024 McDonald criteria ask for specific evidence besides the brain pattern: a spinal cord lesion, positive CSF, or Select 6 CVS (Solomon et al., Neurology 2026)."
+}

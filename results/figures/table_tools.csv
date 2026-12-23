@@ -1,0 +1,11 @@
+age group,tool,positive,completed,failed,percent,95% low,95% high,reading,if failures negative,if failures positive
+<50,FLAMeS,85,147,7,57.8,49.4,65.9,above the margin,55.2,59.7
+<50,LST-AI,67,147,7,45.6,37.4,54.0,above the margin,43.5,48.1
+<50,MindGlide,95,147,7,64.6,56.3,72.3,above the margin,61.7,66.2
+<50,WMH-SynthSeg,116,147,7,78.9,71.4,85.2,above the margin,75.3,79.9
+<50,SAMSEG,28,147,7,19.0,13.0,26.3,above the margin,18.2,22.7
+>=50,FLAMeS,288,329,11,87.5,83.5,90.9,,84.7,87.9
+>=50,LST-AI,285,329,11,86.6,82.5,90.1,,83.8,87.1
+>=50,MindGlide,288,329,11,87.5,83.5,90.9,,84.7,87.9
+>=50,WMH-SynthSeg,320,329,11,97.3,94.9,98.7,,94.1,97.4
+>=50,SAMSEG,214,329,11,65.0,59.6,70.2,,62.9,66.2

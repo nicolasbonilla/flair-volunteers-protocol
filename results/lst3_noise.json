@@ -1,0 +1,44 @@
+{
+ "listed_scans": 58,
+ "scans_with_rows": 58,
+ "scans_all_three_runs_ok": 58,
+ "scans_failed_or_incomplete": [],
+ "scans_decision_differs_among_three_runs": {
+  "k": 3,
+  "n": 58,
+  "scans": [
+   "PAN_sub-HML0100_v2",
+   "PAN_sub-HML0318_v1",
+   "PAN_sub-HML0335_v2"
+  ]
+ },
+ "scans_pattern_met_in_all_three": 45,
+ "scans_any_run_differs_from_study_run": {
+  "k": 4,
+  "n": 58,
+  "scans": [
+   "PAN_sub-HML0076_v2",
+   "PAN_sub-HML0100_v2",
+   "PAN_sub-HML0318_v1",
+   "PAN_sub-HML0335_v2"
+  ]
+ },
+ "people_decision_changed_between_visits": {
+  "run1": {
+   "people": 29,
+   "changed": 6
+  },
+  "run2": {
+   "people": 29,
+   "changed": 9
+  },
+  "run3": {
+   "people": 29,
+   "changed": 8
+  },
+  "study": {
+   "people": 29,
+   "changed": 7
+  }
+ }
+}

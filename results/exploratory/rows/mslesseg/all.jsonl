@@ -1,0 +1,212 @@
+{"case": "mslesseg_P10_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3132, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P10_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1033, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P10_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 858, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P10_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P11_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3884, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P11_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 2533, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P11_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 2045, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P11_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P12_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 35627, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P12_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 30375, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P12_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 0, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P12_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P13_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 10726, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P13_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 3438, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P13_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 6861, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P13_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P14_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 32715, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P14_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 9246, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P14_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 31420, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P14_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P15_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 2732, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P15_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1125, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P15_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 674, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P15_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P16_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 679, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P16_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 777, "by_lambda": {"3": true, "4": true, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P16_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 176, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P16_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P17_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 17680, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P17_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 15019, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P17_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 836, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P17_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P18_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 180, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P18_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 208, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P18_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 227, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P18_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P19_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 31541, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P19_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 7364, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P19_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 20427, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P19_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P1_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 29568, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P1_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 9561, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P1_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 25730, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P1_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P20_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 1909, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P20_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 285, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P20_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 132, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P20_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P21_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 5854, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P21_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 2688, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P21_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 4232, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P21_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P22_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 5531, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P22_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1671, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P22_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 6725, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P22_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P23_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 11406, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P23_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 7841, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P23_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 10443, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P23_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P24_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 22049, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P24_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 17596, "by_lambda": {"3": true, "4": true, "5": true, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P24_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 5336, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P24_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P25_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 7333, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P25_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 2786, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P25_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 1776, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P25_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P26_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 6002, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P26_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 5748, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P26_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 4050, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P26_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P27_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 1876, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P27_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1157, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P27_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 299, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P27_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P28_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 2402, "by_lambda": {"3": true, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P28_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 3890, "by_lambda": {"3": true, "4": true, "5": true, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P28_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 195, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P28_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P29_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 15236, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P29_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 7185, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P29_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 173, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P29_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P2_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 5153, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P2_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 16108, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P2_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 3399, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P2_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P30_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 1932, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P30_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 2434, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P30_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 1669, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P30_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P31_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 4785, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P31_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1903, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": false, "15": false}}
+{"case": "mslesseg_P31_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 6726, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P31_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P32_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 2303, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P32_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1785, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P32_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 3837, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P32_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P33_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 12665, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P33_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 6195, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P33_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 12369, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P33_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P34_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3784, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P34_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1620, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P34_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 4830, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P34_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P35_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 11193, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P35_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 8902, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P35_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 8338, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P35_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P36_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 9771, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P36_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 9883, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P36_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 8284, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P36_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P37_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 1467, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P37_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1532, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P37_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 1055, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": false, "15": false}}
+{"case": "mslesseg_P37_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P38_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 45739, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P38_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 27824, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P38_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 28035, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P38_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P39_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 72756, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P39_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 70586, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P39_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 66213, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P39_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P3_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3455, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P3_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1595, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P3_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 3881, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P3_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P40_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 8395, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P40_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 6312, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P40_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 8673, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P40_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P41_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 540, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P41_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 482, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P41_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 461, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P41_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P42_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 44495, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P42_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 38775, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P42_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 40331, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P42_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P43_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 16332, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P43_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 9737, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P43_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 16739, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P43_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P44_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 6059, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P44_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 297, "by_lambda": {"3": true, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P44_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 2724, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P44_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P45_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 9773, "by_lambda": {"3": true, "4": true, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P45_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 1136, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P45_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 3691, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P45_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P46_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 5184, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P46_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 3539, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P46_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 6501, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P46_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P47_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 23718, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P47_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 25169, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P47_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 24598, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P47_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P48_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 4296, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P48_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 3556, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P48_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 2732, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P48_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P49_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 35096, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P49_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 25668, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P49_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 27732, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P49_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P4_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 49825, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P4_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 36640, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P4_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 36903, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P4_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P50_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 10532, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P50_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 9298, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P50_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 8614, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P50_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P51_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 14434, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P51_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 4952, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P51_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 16791, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P51_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P52_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3490, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P52_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 4292, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P52_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 3830, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P52_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P53_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 3752, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P53_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 240, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P53_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 1618, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P53_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": false, "2": false}}
+{"case": "mslesseg_P5_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 11332, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P5_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 13113, "by_lambda": {"3": true, "4": true, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P5_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 10890, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P5_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P6_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 26247, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P6_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 12121, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P6_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 26764, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P6_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P7_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 45397, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P7_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 19228, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P7_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 33986, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P7_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}
+{"case": "mslesseg_P8_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 12031, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P8_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 14970, "by_lambda": {"3": false, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"case": "mslesseg_P8_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 4025, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P8_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": false}}
+{"case": "mslesseg_P9_T1", "tool": "FLAMeS", "status": "ok", "lesion_voxels": 14764, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P9_T1", "tool": "LST-AI", "status": "ok", "lesion_voxels": 17352, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": false}}
+{"case": "mslesseg_P9_T1", "tool": "SAMSEG", "status": "ok", "lesion_voxels": 9895, "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"case": "mslesseg_P9_T1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 2, "by_m": {"1": true, "2": true}}

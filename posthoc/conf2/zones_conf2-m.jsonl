@@ -1,0 +1,100 @@
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 3, "posterior": 6, "other": 17}}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0040_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0040_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0040_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0040_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 1, "posterior": 7, "other": 37}}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0048_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0048_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0048_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0048_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": false, "without_both": false, "n3mm": {"cap": 2, "posterior": 7, "other": 6}}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0106_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0106_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0106_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0106_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 6, "other": 7}}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0241_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0241_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0241_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0241_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 0, "posterior": 2, "other": 29}}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0422_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0422_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0422_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0422_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 0, "other": 25}}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0571_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0571_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0571_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0571_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 4, "posterior": 16, "other": 34}}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0620_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0620_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0620_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0620_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 9, "other": 32}}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0623_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0623_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0623_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0623_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": false, "without_both": false, "n3mm": {"cap": 0, "posterior": 5, "other": 0}}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0655_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0655_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0655_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0655_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 4, "other": 21}}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0708_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0708_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0708_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0708_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 0, "posterior": 5, "other": 50}}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0858_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0858_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0858_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0858_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 1, "posterior": 6, "other": 36}}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0896_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0896_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0896_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-0896_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 9, "other": 30}}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1231_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1231_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1231_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1231_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 6, "other": 112}}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1567_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1567_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1567_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1567_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": false, "without_both": false, "n3mm": {"cap": 4, "posterior": 8, "other": 6}}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1985_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1985_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1985_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-1985_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 3, "posterior": 10, "other": 9}}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2063_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2063_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2063_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2063_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 9, "other": 30}}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2449_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2449_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2449_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-2449_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 2, "posterior": 8, "other": 13}}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3188_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3188_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3188_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3188_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": true, "n3mm": {"cap": 4, "posterior": 7, "other": 12}}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3801_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3801_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3801_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-3801_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "FLAMeS", "status": "ok", "pattern": true, "without_cap": true, "without_posterior": true, "without_both": false, "n3mm": {"cap": 2, "posterior": 7, "other": 6}}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-5000_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-5000_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-5000_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: '../work/conf2v2/tmp/CM_Cornell_sub-5000_v1/samseg_on_flair.nii.gz'"}

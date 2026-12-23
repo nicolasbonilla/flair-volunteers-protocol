@@ -1,0 +1,120 @@
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0040_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0040_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0040_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0040_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0040_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0048_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0048_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0048_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0048_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0048_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0106_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0106_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0106_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0106_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0106_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": false, "5": false, "6": false, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0241_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0241_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0241_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0241_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0241_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0422_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0422_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0422_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0422_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0422_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0571_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0571_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0571_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0571_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0571_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0620_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0620_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0620_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0620_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0620_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0623_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0623_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0623_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0623_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0623_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0655_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0655_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0655_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0655_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0655_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0708_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0708_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0708_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0708_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0708_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0858_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0858_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0858_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0858_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0858_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0896_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0896_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0896_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-0896_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-0896_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1231_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1231_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1231_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1231_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1231_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1567_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1567_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1567_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1567_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1567_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1985_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1985_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1985_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-1985_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-1985_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2063_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2063_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2063_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2063_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-2063_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2449_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2449_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2449_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-2449_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-2449_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": false, "8": false, "10": false, "12": false, "15": false}}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3188_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3188_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3188_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3188_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-3188_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": true, "10": true, "12": true, "15": true}}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3801_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3801_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3801_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-3801_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-3801_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "FLAMeS", "status": "ok", "by_lambda": {"3": true, "4": true, "5": true, "6": true, "7": true, "8": false, "10": false, "12": false, "15": false}}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "LST-AI", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-5000_v1/lstai.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "MindGlide", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-5000_v1/mindglide.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "WMH-SynthSeg", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-5000_v1/wmhsynthseg.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "SAMSEG", "status": "failed", "error": "FileNotFoundError: No such file or no access: 'work/conf2v2/tmp/CM_Cornell_sub-5000_v1/samseg_on_flair.nii.gz'"}
+{"scan": "CM_Cornell_sub-5000_v1", "tool": "FLAMeS confirmed", "status": "ok", "other_tools": 0, "by_m": {"1": false, "2": false, "3": false}}

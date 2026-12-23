@@ -1,36 +1,71 @@
-# Automated lesion locations on 3D FLAIR in adult volunteers — registered protocol
+# Automated lesion locations on 3D FLAIR in adult volunteers: registered protocol, code, and result rows
 
-Nicolás Bonilla Vargas, MSc (Physics), independent researcher, Munich, Germany · ORCID [0009-0006-6155-4391](https://orcid.org/0009-0006-6155-4391)
+Nicolás Bonilla Vargas, MSc (Physics), Munich, Germany · ORCID [0009-0006-6155-4391](https://orcid.org/0009-0006-6155-4391)
 
-This repository is the public registration of a study protocol, made **before the study images were analysed**.
-The protocol is [`work/PROTOCOL_v6.md`](work/PROTOCOL_v6.md). It asks how often the unreviewed output of five public
-lesion-segmentation tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places lesions in at least two of the
-periventricular, juxtacortical and infratentorial regions in adult volunteers imaged with 3D FLAIR, using five CC0 OpenNeuro
-data sets. It is not a diagnostic study and makes no clinical recommendation.
+This repository was published as the registration of a study protocol, **before any image of the study cohorts was downloaded**. It now
+also holds the analysis code as run, the result of every tool in every person, and the record of every later change. No image is
+redistributed here: all images come from open data sets named in the protocol.
 
-## What is frozen, and how to check it
+The protocol is [`work/PROTOCOL_v6.md`](work/PROTOCOL_v6.md). It asks how often the unreviewed output of five public lesion-segmentation
+tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places lesions in at least two of the periventricular, juxtacortical and
+infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a diagnostic study and makes no clinical recommendation.
 
-| File | What it proves |
+## Recompute the results
+
+```
+pip install numpy scipy pytest
+python reproduce.py        # recomputes the six result files from the per-person rows and compares them with the stored ones
+python -m pytest code      # 111 tests of the region rules, the statistics and the pipeline, on artificial data
+```
+
+Neither command needs an image or a network connection.
+
+## Result rows
+
+| File | One line per | Used for |
+|---|---|---|
+| `results/decisions.csv` | scan and tool: status, pattern, regions, component counts, volume | Table 2, main outcomes |
+| `results/exploratory/rows/` | scan and tool: pattern at each minimum lesion size; new components between visits | protocol section 16 |
+| `results/lst3_rows.jsonl` | scan and LST-AI run (three runs) | run-to-run variation |
+| `posthoc/young.jsonl`, `posthoc/ms.jsonl` | scan and tool: pattern with and without the two periventricular zones | Table 3, study data |
+| `posthoc/young_pos.jsonl`, `posthoc/ms_pos.jsonl` | scan: position, distance, size and region of every component of at least 3 mm | Figure 3 |
+| `posthoc/conf2/` | scan and tool: the confirmation data sets | Table 3, confirmation |
+| `posthoc/app_equivalence/` | scan: components whose zone differs between the software and the study code | software check |
+
+The result files computed from them are `results/results.json`, `results/prespecified_extra.json`, `results/lst3_noise.json`,
+`results/exploratory/e_results.json`, `posthoc/conf2/CONFIRMATION_RESULTS_v2.json` and `posthoc/site_adjusted.json`.
+
+## What was fixed in advance, and how to check it
+
+Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file next to it is its public OpenTimestamps proof.
+
+| File | What it fixes, and when |
 |---|---|
-| `freeze/MANIFEST_2026-11-27.sha256` + `.ots` | First freeze: SHA-256 of methods, code and work lists, timestamped on public OpenTimestamps calendars **before** the 30 development people were processed. Files changed since are listed in section 14 of the protocol. |
-| `freeze/MANIFEST_2026-11-27b.sha256` + `.ots` | Final freeze: SHA-256 of every file of this registration, timestamped before any primary-analysis image was downloaded. |
+| `freeze/MANIFEST_2026-11-27.sha256` | Methods, code and work lists, before the 30 development people were processed. Files changed since are listed in section 14 of the protocol. |
+| `freeze/MANIFEST_2026-11-27b.sha256` | Every file of the registration, before any primary-analysis image was downloaded. Later manifests in `freeze/` cover the changes of sections 15 and 16. |
+| `results/RESULTS_2026-12-04.sha256`, `results/EXPLORATORY_2026-12-04.sha256` | The registered and the exploratory results, when they were computed. |
+| `posthoc/POSTHOC_ZONES_2026-12-04.sha256` | The post hoc zone rule and its counts in the study data. |
+| `posthoc/CONFIRMATION_PLAN_v2_*.sha256` | The confirmation plan and its amendments 1 and 2, before any of its images was downloaded; amendment 3 (process only), before any outcome was read. |
+| `posthoc/CONFIRMATION_RESULTS_v2_*.sha256` | The confirmation results: the count of December 8, 2026, and its correction the same morning (`posthoc/CONFIRMATION_v2_NOTE_2026-12-08.md`). |
 
 ```
-sha256sum -c freeze/MANIFEST_2026-11-27b.sha256      # every line must say OK
-ots verify freeze/MANIFEST_2026-11-27b.sha256.ots    # OpenTimestamps client; Bitcoin attestation after a few hours
+sha256sum -c freeze/MANIFEST_2026-11-27b.sha256      # in a checkout of commit 1161d01, every line must say OK
+ots verify freeze/MANIFEST_2026-11-27b.sha256.ots    # OpenTimestamps client
 ```
 
-## Contents
+A file that was amended later no longer matches its earlier manifest. Each earlier version of `posthoc/CONFIRMATION_PLAN_v2.md` is the
+present file cut before the heading of the next amendment; the replaced run scripts are kept in `cloud/` under their own names.
 
-- `work/PROTOCOL_v6.md` — the protocol (questions, cohorts, tools, region rules, statistics, stop rules, deviations).
-- `code/` — region rules, per-person decisions, statistics, analysis, work lists; `pytest` runs 95 tests on artificial data.
-- `cloud/` — the scripts that run every tool on every scan (containers pinned by digest, no network inside the containers).
-- `worklists/` — the scans of the development set and of the primary step, with the checksum promised by each pinned data version.
+## Corrections and withdrawn work
 
-Every deviation from this protocol will be logged with what had been seen when it was decided.
+- `posthoc/CONFIRMATION_PLAN.md` (2026-12-04) says that the zone rule was made after looking at 6 study images. Six people were selected,
+  5 images could be drawn, and 4 were opened before the rule was written.
+- The confirmation counted under that plan was withdrawn; its counts and the reasons are in
+  `posthoc/WITHDRAWN_CONFIRMATION_2026-12-04.md`. The paper does not use them.
 
 ## Licences
 
-Code: MIT (see `LICENSE`). Protocol text: CC BY 4.0. The participant lists are derived from the CC0 participants tables of the
-OpenNeuro data sets named in the protocol. Code and text were written with an AI system (Claude Code, Anthropic) under the
-author's direction; see section 12 of the protocol.
+Code: MIT (see `LICENSE`). Protocol text and result rows: CC BY 4.0. The participant lists and tables derive from the CC0 participants
+tables of the OpenNeuro data sets named in the protocol; the rows of MSLesSeg derive from a CC BY 4.0 data set. The scripts that draw
+the figures are not included. Code and text were written with an AI system (Claude Code, Anthropic) under the author's direction; see
+section 12 of the protocol.
