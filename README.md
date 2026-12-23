@@ -65,6 +65,7 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | `posthoc/CONFIRMATION_RESULTS_v2_*.sha256` | The confirmation results: the count of December 8, 2026, and its correction the same morning (`posthoc/CONFIRMATION_v2_NOTE_2026-12-08.md`). |
 | `posthoc/SCANNER_PLAN_2026-12-23.sha256` | The plan of one more analysis, the same 20 healthy people on several scanners (`posthoc/SCANNER_PLAN.md`), with the programs that count it and the list of scans. Written after the results of the study were known; timestamped before its images were downloaded, except the nine it names. |
 | `posthoc/figure_scanners.py` | The figure of that plan and the rule for which person is shown with images, written before those images were downloaded. |
+| `posthoc/SCANNER_NOTE_2026-12-23.sha256` | A note to that plan (`posthoc/SCANNER_NOTE.md`): one more count, in the participants of the ages of the students read by physicians in MRi-Share, on the same scanner model. Written and timestamped before the images of the plan were downloaded. |
 
 The analyses of December 23, 2026 were added after all results were known and have no earlier timestamp; the paper labels them post hoc,
 except the exploratory figures of protocol section 16 that an earlier draft had left out.
