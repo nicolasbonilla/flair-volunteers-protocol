@@ -1,0 +1,236 @@
+{
+ "under_50": {
+  "FLAMeS": {
+   "Leipzig": {
+    "analysed": 74,
+    "met_all": 20,
+    "kept": 73,
+    "met_kept": 20
+   },
+   "NIMH": {
+    "analysed": 73,
+    "met_all": 65,
+    "kept": 72,
+    "met_kept": 64
+   },
+   "both": {
+    "kept": 145,
+    "met_kept": 84,
+    "pct": 57.93103448275862,
+    "ci95": [
+     49.45812833485807,
+     66.07311432510201
+    ]
+   }
+  },
+  "LST-AI": {
+   "Leipzig": {
+    "analysed": 74,
+    "met_all": 19,
+    "kept": 73,
+    "met_kept": 19
+   },
+   "NIMH": {
+    "analysed": 73,
+    "met_all": 48,
+    "kept": 72,
+    "met_kept": 48
+   },
+   "both": {
+    "kept": 145,
+    "met_kept": 67,
+    "pct": 46.206896551724135,
+    "ci95": [
+     37.90025968418441,
+     54.671676222697954
+    ]
+   }
+  },
+  "MindGlide": {
+   "Leipzig": {
+    "analysed": 74,
+    "met_all": 25,
+    "kept": 73,
+    "met_kept": 25
+   },
+   "NIMH": {
+    "analysed": 73,
+    "met_all": 70,
+    "kept": 72,
+    "met_kept": 69
+   },
+   "both": {
+    "kept": 145,
+    "met_kept": 94,
+    "pct": 64.82758620689656,
+    "ci95": [
+     56.46879727988019,
+     72.56681693114184
+    ]
+   }
+  },
+  "WMH-SynthSeg": {
+   "Leipzig": {
+    "analysed": 74,
+    "met_all": 72,
+    "kept": 73,
+    "met_kept": 71
+   },
+   "NIMH": {
+    "analysed": 73,
+    "met_all": 44,
+    "kept": 72,
+    "met_kept": 43
+   },
+   "both": {
+    "kept": 145,
+    "met_kept": 114,
+    "pct": 78.62068965517241,
+    "ci95": [
+     71.04761300312286,
+     84.98769619087365
+    ]
+   }
+  },
+  "SAMSEG": {
+   "Leipzig": {
+    "analysed": 74,
+    "met_all": 10,
+    "kept": 73,
+    "met_kept": 9
+   },
+   "NIMH": {
+    "analysed": 73,
+    "met_all": 18,
+    "kept": 72,
+    "met_kept": 18
+   },
+   "both": {
+    "kept": 145,
+    "met_kept": 27,
+    "pct": 18.620689655172413,
+    "ci95": [
+     12.644362396142983,
+     25.923491771890518
+    ]
+   }
+  }
+ },
+ "50_or_more": {
+  "FLAMeS": {
+   "Leipzig": {
+    "analysed": 28,
+    "met_all": 28,
+    "kept": 28,
+    "met_kept": 28
+   },
+   "NIMH": {
+    "analysed": 12,
+    "met_all": 12,
+    "kept": 11,
+    "met_kept": 11
+   },
+   "both": {
+    "kept": 39,
+    "met_kept": 39,
+    "pct": 100.0,
+    "ci95": [
+     90.97488990396657,
+     100.0
+    ]
+   }
+  },
+  "LST-AI": {
+   "Leipzig": {
+    "analysed": 28,
+    "met_all": 25,
+    "kept": 28,
+    "met_kept": 25
+   },
+   "NIMH": {
+    "analysed": 12,
+    "met_all": 11,
+    "kept": 11,
+    "met_kept": 10
+   },
+   "both": {
+    "kept": 39,
+    "met_kept": 35,
+    "pct": 89.74358974358974,
+    "ci95": [
+     75.77902730493821,
+     97.13398948739037
+    ]
+   }
+  },
+  "MindGlide": {
+   "Leipzig": {
+    "analysed": 28,
+    "met_all": 22,
+    "kept": 28,
+    "met_kept": 22
+   },
+   "NIMH": {
+    "analysed": 12,
+    "met_all": 12,
+    "kept": 11,
+    "met_kept": 11
+   },
+   "both": {
+    "kept": 39,
+    "met_kept": 33,
+    "pct": 84.61538461538461,
+    "ci95": [
+     69.47200755632875,
+     94.13757371392106
+    ]
+   }
+  },
+  "WMH-SynthSeg": {
+   "Leipzig": {
+    "analysed": 28,
+    "met_all": 28,
+    "kept": 28,
+    "met_kept": 28
+   },
+   "NIMH": {
+    "analysed": 12,
+    "met_all": 5,
+    "kept": 11,
+    "met_kept": 4
+   },
+   "both": {
+    "kept": 39,
+    "met_kept": 32,
+    "pct": 82.05128205128206,
+    "ci95": [
+     66.46504388730692,
+     92.4649522683347
+    ]
+   }
+  },
+  "SAMSEG": {
+   "Leipzig": {
+    "analysed": 28,
+    "met_all": 23,
+    "kept": 28,
+    "met_kept": 23
+   },
+   "NIMH": {
+    "analysed": 12,
+    "met_all": 3,
+    "kept": 11,
+    "met_kept": 3
+   },
+   "both": {
+    "kept": 39,
+    "met_kept": 26,
+    "pct": 66.66666666666667,
+    "ci95": [
+     49.78277353010904,
+     80.91190209536538
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "set_aside": {
+  "Leipzig": {
+   "scans": 7,
+   "ratio_range": [
+    0.825,
+    1.0
+   ],
+   "pattern": {
+    "FLAMeS": [
+     3,
+     7
+    ],
+    "LST-AI": [
+     2,
+     7
+    ],
+    "MindGlide": [
+     2,
+     7
+    ],
+    "WMH-SynthSeg": [
+     4,
+     5
+    ],
+    "SAMSEG": [
+     1,
+     7
+    ]
+   },
+   "ventricles_ml_median_quartiles": [
+    8.2,
+    7.3,
+    8.9
+   ],
+   "analyzed_people": 74,
+   "analyzed_ventricles_ml_median_quartiles": [
+    16.3,
+    12.8,
+    20.5
+   ]
+  },
+  "PAN": {
+   "scans": 11,
+   "ratio_range": [
+    0.818,
+    1.048
+   ],
+   "pattern": {
+    "FLAMeS": [
+     8,
+     11
+    ],
+    "LST-AI": [
+     8,
+     11
+    ],
+    "MindGlide": [
+     11,
+     11
+    ],
+    "WMH-SynthSeg": [
+     11,
+     11
+    ],
+    "SAMSEG": [
+     5,
+     11
+    ]
+   },
+   "ventricles_ml_median_quartiles": [
+    12.5,
+    12.0,
+    16.3
+   ],
+   "analyzed_people": 289,
+   "analyzed_ventricles_ml_median_quartiles": [
+    25.2,
+    17.0,
+    35.8
+   ]
+  }
+ },
+ "with_them": {
+  "under 50": {
+   "pattern": 88,
+   "people": 154,
+   "percent": 57.1,
+   "ci95": [
+    48.9,
+    65.1
+   ]
+  },
+  "50 or older": {
+   "pattern": 296,
+   "people": 340,
+   "percent": 87.1,
+   "ci95": [
+    83.0,
+    90.4
+   ]
+  }
+ }
+}

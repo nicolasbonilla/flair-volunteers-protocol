@@ -1,0 +1,17 @@
+{
+ "people": 29,
+ "median_days": 813.0,
+ "quartiles_days": [
+  745.0,
+  916.0
+ ],
+ "range_days": [
+  715,
+  1269
+ ],
+ "median_years": 2.23,
+ "range_years": [
+  1.96,
+  3.47
+ ]
+}

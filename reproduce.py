@@ -1,5 +1,5 @@
-"""Recomputes every published result file from the per-person rows of this repository and compares it with the stored one.
-No image and no network are needed. Usage: python reproduce.py   (Python 3.11+, numpy, scipy)"""
+"""Recomputes the result files of the paper from the per-person rows of this repository and compares them with the stored ones.
+No image and no network are needed. Usage: python reproduce.py   (Python 3.11+, numpy, scipy, statsmodels, nibabel)"""
 import json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
@@ -11,6 +11,9 @@ STEPS = {
     "results/lst3_noise.json": "posthoc/lst3_noise.py results/lst3_rows.jsonl {out}",
     "posthoc/conf2/CONFIRMATION_RESULTS_v2.json": "posthoc/confirm_v2.py worklists/confirm_v2_people.csv posthoc/conf2 {out}",
     "posthoc/site_adjusted.json": "posthoc/site_adjusted.py {out}",
+    "results/posthoc_2026-12-23.json": "code/posthoc_2026_12_23.py {out}",
+    "results/set_aside_scans.json": "code/set_aside_scans.py {out}",
+    "results/brightness.json": "code/brightness.py {out}",
     "results/prespecified_extra.json": "code/prespecified_extra.py",                # writes in place: run on a copy
 }
 

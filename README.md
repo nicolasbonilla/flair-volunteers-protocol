@@ -1,10 +1,14 @@
-# Automated lesion locations on 3D FLAIR in adult volunteers: registered protocol, code, and result rows
+# Automated lesion locations on 3D FLAIR in adult volunteers: timestamped protocol, code, and result rows
 
 Nicolás Bonilla Vargas, MSc (Physics), Munich, Germany · ORCID [0009-0006-6155-4391](https://orcid.org/0009-0006-6155-4391)
 
-This repository was published as the registration of a study protocol, **before any image of the study cohorts was downloaded**. It now
-also holds the analysis code as run, the result of every tool in every person, and the record of every later change. No image is
-redistributed here: all images come from open data sets named in the protocol.
+This repository was published to fix a study protocol in public, with an independent timestamp, **before any image of the study cohorts was
+downloaded**. It is not an entry in a trial registry. It now also holds the analysis code as run, the result of every tool in every person,
+and the record of every later change. No MRI scan is redistributed here: all scans come from open data sets named in the protocol.
+`posthoc/images/` holds pictures of three slices of five of them (CC0), made to see where FLAMeS marks lay before the zone rule was written.
+
+The report is "Unreviewed Automated Multiple Sclerosis Lesion Maps Often Place Healthy Adults in the Brain Dissemination-in-Space
+Pattern", a manuscript that has not been peer reviewed.
 
 The protocol is [`work/PROTOCOL_v6.md`](work/PROTOCOL_v6.md). It asks how often the unreviewed output of five public lesion-segmentation
 tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places lesions in at least two of the periventricular, juxtacortical and
@@ -13,8 +17,8 @@ infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a dia
 ## Recompute the results
 
 ```
-pip install numpy scipy pytest
-python reproduce.py        # recomputes the six result files from the per-person rows and compares them with the stored ones
+pip install numpy scipy statsmodels nibabel pytest
+python reproduce.py        # recomputes nine result files from the per-person rows and compares them with the stored ones
 python -m pytest code      # 111 tests of the region rules, the statistics and the pipeline, on artificial data
 ```
 
@@ -30,10 +34,21 @@ Neither command needs an image or a network connection.
 | `posthoc/young.jsonl`, `posthoc/ms.jsonl` | scan and tool: pattern with and without the two periventricular zones | Table 3, study data |
 | `posthoc/young_pos.jsonl`, `posthoc/ms_pos.jsonl` | scan: position, distance, size and region of every component of at least 3 mm | Figure 3 |
 | `posthoc/conf2/` | scan and tool: the confirmation data sets | Table 3, confirmation |
+| `results/set_aside_rows.json`, `results/ventricle_volumes.json` | scan: what the 18 scans set aside by the registration check gave, and the ventricle volume of every scan | eMethods, registration check |
+| `results/brightness_healthy.json`, `results/brightness_ms.json` | component of at least 3 mm: brightness against the unmarked white matter, size, regions, zone | eTables 2 and 14 |
 | `posthoc/app_equivalence/` | scan: components whose zone differs between the software and the study code | software check |
 
 The result files computed from them are `results/results.json`, `results/prespecified_extra.json`, `results/lst3_noise.json`,
-`results/exploratory/e_results.json`, `posthoc/conf2/CONFIRMATION_RESULTS_v2.json` and `posthoc/site_adjusted.json`.
+`results/exploratory/e_results.json`, `posthoc/conf2/CONFIRMATION_RESULTS_v2.json`, `posthoc/site_adjusted.json`,
+`results/posthoc_2026-12-23.json`, `results/set_aside_scans.json` and `results/brightness.json`.
+
+Four more hold totals only and are computed from the providers' public participant tables, so their programs need the network:
+`results/provider_screening.json` (people kept as healthy by their providers), `results/race_ethnicity.json`,
+`results/people_of_every_set.json` (age, sex and dates of every data set) and `results/pan_visit_interval.json`. The program of the same
+name in `code/` writes each one.
+
+`posthoc/app_equivalence/SUMMARY.md` gives 9,203 components because it was written on December 4 and includes data sets of the withdrawn
+confirmation (below). The paper counts 4,790, in its own data sets only: `study.jsonl`, `ms.jsonl`, `conf2-h.jsonl` and `conf2-m.jsonl`.
 
 ## What was fixed in advance, and how to check it
 
@@ -42,11 +57,14 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | File | What it fixes, and when |
 |---|---|
 | `freeze/MANIFEST_2026-11-27.sha256` | Methods, code and work lists, before the 30 development people were processed. Files changed since are listed in section 14 of the protocol. |
-| `freeze/MANIFEST_2026-11-27b.sha256` | Every file of the registration, before any primary-analysis image was downloaded. Later manifests in `freeze/` cover the changes of sections 15 and 16. |
-| `results/RESULTS_2026-12-04.sha256`, `results/EXPLORATORY_2026-12-04.sha256` | The registered and the exploratory results, when they were computed. |
+| `freeze/MANIFEST_2026-11-27b.sha256` | Every file of the timestamped protocol, before any primary-analysis image was downloaded. Later manifests in `freeze/` cover the changes of sections 15 and 16. |
+| `results/RESULTS_2026-12-04.sha256`, `results/EXPLORATORY_2026-12-04.sha256` | The prespecified and the exploratory results, when they were computed. |
 | `posthoc/POSTHOC_ZONES_2026-12-04.sha256` | The post hoc zone rule and its counts in the study data. |
-| `posthoc/CONFIRMATION_PLAN_v2_*.sha256` | The confirmation plan and its amendments 1 and 2, before any of its images was downloaded; amendment 3 (process only), before any outcome was read. |
+| `posthoc/CONFIRMATION_PLAN_v2_*.sha256` | The confirmation plan and its amendments 1 and 2, before any image analyzed under it was downloaded; amendment 3 (process only), before any outcome was read. One set named in the plan, 60 people with MS whose 2D images the author already had from another project, could not be processed and gave no count. |
 | `posthoc/CONFIRMATION_RESULTS_v2_*.sha256` | The confirmation results: the count of December 8, 2026, and its correction the same morning (`posthoc/CONFIRMATION_v2_NOTE_2026-12-08.md`). |
+
+The analyses of December 23, 2026 were added after all results were known and have no earlier timestamp; the paper labels them post hoc,
+except the exploratory figures of protocol section 16 that an earlier draft had left out.
 
 ```
 sha256sum -c freeze/MANIFEST_2026-11-27b.sha256      # in a checkout of commit 1161d01, every line must say OK

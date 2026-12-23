@@ -1,0 +1,76 @@
+{
+ "CH_Bonn": {
+  "listed": 85,
+  "analysed": 76,
+  "women": 43,
+  "sex_known": 85,
+  "age_bands": {
+   "range": "21-65",
+   "median_band": "26-30"
+  }
+ },
+ "CH2_ONHarmony": {
+  "listed": 9,
+  "analysed": 9,
+  "women": 2,
+  "sex_known": 9,
+  "age": {
+   "median": 25.0,
+   "min": 24.0,
+   "max": 47.0,
+   "50_or_more": 0
+  }
+ },
+ "CH2_Copenhagen": {
+  "listed": 10,
+  "analysed": 9,
+  "women": 9,
+  "sex_known": 10,
+  "age": {
+   "median": 21.0,
+   "min": 19.0,
+   "max": 23.0,
+   "50_or_more": 0
+  }
+ },
+ "CH2_FSM": {
+  "listed": 7,
+  "analysed": 7,
+  "women": 1,
+  "sex_known": 7,
+  "age": {
+   "median": 42.0,
+   "min": 37.0,
+   "max": 66.0,
+   "50_or_more": 3
+  }
+ },
+ "CH2_Cornell": {
+  "listed": 8,
+  "analysed": 7,
+  "women": 5,
+  "sex_known": 8,
+  "age": {
+   "median": 36.5,
+   "min": 23.0,
+   "max": 57.0,
+   "50_or_more": 2
+  }
+ },
+ "CM_Cornell": {
+  "listed": 20,
+  "analysed": 20,
+  "women": 16,
+  "sex_known": 20,
+  "age": {
+   "median": 48.5,
+   "min": 31.0,
+   "max": 58.0,
+   "50_or_more": 8
+  }
+ },
+ "PAN_dates": [
+  "2022-06-02",
+  "2026-09-16"
+ ]
+}

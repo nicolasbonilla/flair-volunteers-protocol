@@ -1,0 +1,3147 @@
+[
+{
+"scan": "GRAND_sub-AJQ_v1",
+"ventricles_ml": 34.23,
+"brain_ml": 1450.7
+},
+{
+"scan": "GRAND_sub-BLT_v1",
+"ventricles_ml": 14.07,
+"brain_ml": 1512.0
+},
+{
+"scan": "GRAND_sub-BQB_v1",
+"ventricles_ml": 14.28,
+"brain_ml": 1470.7
+},
+{
+"scan": "GRAND_sub-BVM_v1",
+"ventricles_ml": 36.27,
+"brain_ml": 1379.1
+},
+{
+"scan": "GRAND_sub-CEH_v1",
+"ventricles_ml": 56.02,
+"brain_ml": 1508.9
+},
+{
+"scan": "GRAND_sub-CHN_v1",
+"ventricles_ml": 21.5,
+"brain_ml": 1601.2
+},
+{
+"scan": "GRAND_sub-CHR_v1",
+"ventricles_ml": 14.72,
+"brain_ml": 1658.2
+},
+{
+"scan": "GRAND_sub-CLP_v1",
+"ventricles_ml": 13.99,
+"brain_ml": 1440.4
+},
+{
+"scan": "GRAND_sub-CPV_v1",
+"ventricles_ml": 40.47,
+"brain_ml": 1446.3
+},
+{
+"scan": "GRAND_sub-CQE_v1",
+"ventricles_ml": 12.49,
+"brain_ml": 1364.5
+},
+{
+"scan": "GRAND_sub-CUI_v1",
+"ventricles_ml": 45.95,
+"brain_ml": 1704.1
+},
+{
+"scan": "GRAND_sub-DSH_v1",
+"ventricles_ml": 8.23,
+"brain_ml": 1359.2
+},
+{
+"scan": "GRAND_sub-DTP_v1",
+"ventricles_ml": 16.01,
+"brain_ml": 1370.4
+},
+{
+"scan": "GRAND_sub-DUR_v1",
+"ventricles_ml": 16.05,
+"brain_ml": 1291.1
+},
+{
+"scan": "GRAND_sub-DZG_v1",
+"ventricles_ml": 60.66,
+"brain_ml": 1491.8
+},
+{
+"scan": "GRAND_sub-EOV_v1",
+"ventricles_ml": 33.38,
+"brain_ml": 1244.5
+},
+{
+"scan": "GRAND_sub-FCU_v1",
+"ventricles_ml": 17.78,
+"brain_ml": 1451.5
+},
+{
+"scan": "GRAND_sub-FLQ_v1",
+"ventricles_ml": 24.36,
+"brain_ml": 1519.0
+},
+{
+"scan": "GRAND_sub-FOY_v1",
+"ventricles_ml": 21.76,
+"brain_ml": 1740.3
+},
+{
+"scan": "GRAND_sub-FPL_v1",
+"ventricles_ml": 10.54,
+"brain_ml": 1376.0
+},
+{
+"scan": "GRAND_sub-FSC_v1",
+"ventricles_ml": 12.2,
+"brain_ml": 1551.3
+},
+{
+"scan": "GRAND_sub-FUZ_v1",
+"ventricles_ml": 14.72,
+"brain_ml": 1451.5
+},
+{
+"scan": "GRAND_sub-GNJ_v1",
+"ventricles_ml": 14.72,
+"brain_ml": 1276.8
+},
+{
+"scan": "GRAND_sub-HHR_v1",
+"ventricles_ml": 7.52,
+"brain_ml": 1346.7
+},
+{
+"scan": "GRAND_sub-IAW_v1",
+"ventricles_ml": 14.27,
+"brain_ml": 1278.5
+},
+{
+"scan": "GRAND_sub-IBY_v1",
+"ventricles_ml": 32.4,
+"brain_ml": 1533.7
+},
+{
+"scan": "GRAND_sub-ICG_v1",
+"ventricles_ml": 14.1,
+"brain_ml": 1508.5
+},
+{
+"scan": "GRAND_sub-IJB_v1",
+"ventricles_ml": 29.58,
+"brain_ml": 1493.7
+},
+{
+"scan": "GRAND_sub-JFV_v1",
+"ventricles_ml": 40.06,
+"brain_ml": 1444.7
+},
+{
+"scan": "GRAND_sub-JSM_v1",
+"ventricles_ml": 30.59,
+"brain_ml": 1489.4
+},
+{
+"scan": "GRAND_sub-JYR_v1",
+"ventricles_ml": 10.53,
+"brain_ml": 1271.7
+},
+{
+"scan": "GRAND_sub-KFL_v1",
+"ventricles_ml": 17.75,
+"brain_ml": 1611.6
+},
+{
+"scan": "GRAND_sub-KGM_v1",
+"ventricles_ml": 44.74,
+"brain_ml": 1454.7
+},
+{
+"scan": "GRAND_sub-KVC_v1",
+"ventricles_ml": 30.9,
+"brain_ml": 1516.0
+},
+{
+"scan": "GRAND_sub-LDK_v1",
+"ventricles_ml": 59.85,
+"brain_ml": 1570.1
+},
+{
+"scan": "GRAND_sub-LGQ_v1",
+"ventricles_ml": 30.46,
+"brain_ml": 1317.6
+},
+{
+"scan": "GRAND_sub-LTE_v1",
+"ventricles_ml": 28.98,
+"brain_ml": 1242.1
+},
+{
+"scan": "GRAND_sub-LXR_v1",
+"ventricles_ml": 31.34,
+"brain_ml": 1349.0
+},
+{
+"scan": "GRAND_sub-LYK_v1",
+"ventricles_ml": 13.57,
+"brain_ml": 1562.5
+},
+{
+"scan": "GRAND_sub-MBJ_v1",
+"ventricles_ml": 25.94,
+"brain_ml": 1616.9
+},
+{
+"scan": "GRAND_sub-MNW_v1",
+"ventricles_ml": 35.45,
+"brain_ml": 1335.8
+},
+{
+"scan": "GRAND_sub-NFO_v1",
+"ventricles_ml": 24.41,
+"brain_ml": 1408.0
+},
+{
+"scan": "GRAND_sub-NHL_v1",
+"ventricles_ml": 24.41,
+"brain_ml": 1454.7
+},
+{
+"scan": "GRAND_sub-NKE_v1",
+"ventricles_ml": 9.65,
+"brain_ml": 1250.9
+},
+{
+"scan": "GRAND_sub-NNT_v1",
+"ventricles_ml": 19.87,
+"brain_ml": 1209.6
+},
+{
+"scan": "GRAND_sub-NOX_v1",
+"ventricles_ml": 20.48,
+"brain_ml": 1374.5
+},
+{
+"scan": "GRAND_sub-NTJ_v1",
+"ventricles_ml": 37.67,
+"brain_ml": 1420.3
+},
+{
+"scan": "GRAND_sub-OEH_v1",
+"ventricles_ml": 29.27,
+"brain_ml": 1557.4
+},
+{
+"scan": "GRAND_sub-OTJ_v1",
+"ventricles_ml": 49.86,
+"brain_ml": 1633.6
+},
+{
+"scan": "GRAND_sub-OZS_v1",
+"ventricles_ml": 23.69,
+"brain_ml": 1475.1
+},
+{
+"scan": "GRAND_sub-PAM_v1",
+"ventricles_ml": 32.74,
+"brain_ml": 1192.0
+},
+{
+"scan": "GRAND_sub-PAP_v1",
+"ventricles_ml": 12.38,
+"brain_ml": 1317.7
+},
+{
+"scan": "GRAND_sub-PQX_v1",
+"ventricles_ml": 6.35,
+"brain_ml": 1252.5
+},
+{
+"scan": "GRAND_sub-PWJ_v1",
+"ventricles_ml": 10.18,
+"brain_ml": 1286.5
+},
+{
+"scan": "GRAND_sub-QFZ_v1",
+"ventricles_ml": 17.2,
+"brain_ml": 1326.6
+},
+{
+"scan": "GRAND_sub-QNX_v1",
+"ventricles_ml": 14.65,
+"brain_ml": 1310.0
+},
+{
+"scan": "GRAND_sub-QTR_v1",
+"ventricles_ml": 14.93,
+"brain_ml": 1459.5
+},
+{
+"scan": "GRAND_sub-RBV_v1",
+"ventricles_ml": 15.84,
+"brain_ml": 1396.7
+},
+{
+"scan": "GRAND_sub-RFZ_v1",
+"ventricles_ml": 39.01,
+"brain_ml": 1643.5
+},
+{
+"scan": "GRAND_sub-RNY_v1",
+"ventricles_ml": 45.03,
+"brain_ml": 1644.6
+},
+{
+"scan": "GRAND_sub-RVF_v1",
+"ventricles_ml": 17.98,
+"brain_ml": 1311.3
+},
+{
+"scan": "GRAND_sub-SAG_v1",
+"ventricles_ml": 35.6,
+"brain_ml": 1588.1
+},
+{
+"scan": "GRAND_sub-SEW_v1",
+"ventricles_ml": 8.35,
+"brain_ml": 1547.6
+},
+{
+"scan": "GRAND_sub-SGN_v1",
+"ventricles_ml": 10.71,
+"brain_ml": 1438.2
+},
+{
+"scan": "GRAND_sub-SHK_v1",
+"ventricles_ml": 20.16,
+"brain_ml": 1521.0
+},
+{
+"scan": "GRAND_sub-SKM_v1",
+"ventricles_ml": 14.95,
+"brain_ml": 1226.1
+},
+{
+"scan": "GRAND_sub-SNJ_v1",
+"ventricles_ml": 12.31,
+"brain_ml": 1291.7
+},
+{
+"scan": "GRAND_sub-SQM_v1",
+"ventricles_ml": 33.38,
+"brain_ml": 1586.7
+},
+{
+"scan": "GRAND_sub-TAL_v1",
+"ventricles_ml": 17.9,
+"brain_ml": 1408.5
+},
+{
+"scan": "GRAND_sub-TCQ_v1",
+"ventricles_ml": 39.2,
+"brain_ml": 1623.9
+},
+{
+"scan": "GRAND_sub-TEW_v1",
+"ventricles_ml": 34.13,
+"brain_ml": 1455.3
+},
+{
+"scan": "GRAND_sub-TML_v1",
+"ventricles_ml": 15.41,
+"brain_ml": 1703.5
+},
+{
+"scan": "GRAND_sub-TPW_v1",
+"ventricles_ml": 22.97,
+"brain_ml": 1527.8
+},
+{
+"scan": "GRAND_sub-UBY_v1",
+"ventricles_ml": 14.58,
+"brain_ml": 1284.2
+},
+{
+"scan": "GRAND_sub-UHG_v1",
+"ventricles_ml": 41.49,
+"brain_ml": 1542.0
+},
+{
+"scan": "GRAND_sub-UJA_v1",
+"ventricles_ml": 10.58,
+"brain_ml": 1731.5
+},
+{
+"scan": "GRAND_sub-ULK_v1",
+"ventricles_ml": 12.14,
+"brain_ml": 1285.1
+},
+{
+"scan": "GRAND_sub-UWJ_v1",
+"ventricles_ml": 48.65,
+"brain_ml": 1501.9
+},
+{
+"scan": "GRAND_sub-VDX_v1",
+"ventricles_ml": 101.44,
+"brain_ml": 1468.5
+},
+{
+"scan": "GRAND_sub-VIX_v1",
+"ventricles_ml": 12.55,
+"brain_ml": 1450.1
+},
+{
+"scan": "GRAND_sub-VOK_v1",
+"ventricles_ml": 26.71,
+"brain_ml": 1385.1
+},
+{
+"scan": "GRAND_sub-VRT_v1",
+"ventricles_ml": 32.83,
+"brain_ml": 1573.8
+},
+{
+"scan": "GRAND_sub-WAD_v1",
+"ventricles_ml": 12.85,
+"brain_ml": 1477.2
+},
+{
+"scan": "GRAND_sub-WCY_v1",
+"ventricles_ml": 19.04,
+"brain_ml": 1293.8
+},
+{
+"scan": "GRAND_sub-WKP_v1",
+"ventricles_ml": 16.5,
+"brain_ml": 1797.9
+},
+{
+"scan": "GRAND_sub-WTT_v1",
+"ventricles_ml": 11.8,
+"brain_ml": 1340.1
+},
+{
+"scan": "GRAND_sub-WYJ_v1",
+"ventricles_ml": 31.95,
+"brain_ml": 1637.2
+},
+{
+"scan": "GRAND_sub-XDT_v1",
+"ventricles_ml": 15.64,
+"brain_ml": 1587.4
+},
+{
+"scan": "GRAND_sub-XEA_v1",
+"ventricles_ml": 29.24,
+"brain_ml": 1352.9
+},
+{
+"scan": "GRAND_sub-XFP_v1",
+"ventricles_ml": 27.07,
+"brain_ml": 1384.1
+},
+{
+"scan": "GRAND_sub-XSI_v1",
+"ventricles_ml": 26.25,
+"brain_ml": 1312.4
+},
+{
+"scan": "GRAND_sub-XSZ_v1",
+"ventricles_ml": 15.37,
+"brain_ml": 1241.9
+},
+{
+"scan": "GRAND_sub-YDU_v1",
+"ventricles_ml": 12.69,
+"brain_ml": 1267.6
+},
+{
+"scan": "GRAND_sub-YER_v1",
+"ventricles_ml": 15.82,
+"brain_ml": 1384.2
+},
+{
+"scan": "GRAND_sub-YFE_v1",
+"ventricles_ml": 46.91,
+"brain_ml": 1409.1
+},
+{
+"scan": "GRAND_sub-YHU_v1",
+"ventricles_ml": 16.49,
+"brain_ml": 1595.1
+},
+{
+"scan": "GRAND_sub-YSN_v1",
+"ventricles_ml": 12.72,
+"brain_ml": 1478.2
+},
+{
+"scan": "GRAND_sub-YVZ_v1",
+"ventricles_ml": 36.46,
+"brain_ml": 1540.1
+},
+{
+"scan": "GRAND_sub-YYZ_v1",
+"ventricles_ml": 21.11,
+"brain_ml": 1324.1
+},
+{
+"scan": "GRAND_sub-ZBZ_v1",
+"ventricles_ml": 21.25,
+"brain_ml": 1121.3
+},
+{
+"scan": "GRAND_sub-ZJB_v1",
+"ventricles_ml": 28.54,
+"brain_ml": 1484.7
+},
+{
+"scan": "GRAND_sub-ZOJ_v1",
+"ventricles_ml": 17.32,
+"brain_ml": 1369.1
+},
+{
+"scan": "GRAND_sub-ZZK_v1",
+"ventricles_ml": 24.35,
+"brain_ml": 1309.9
+},
+{
+"scan": "Leipzig_sub-010005_v1",
+"ventricles_ml": 12.65,
+"brain_ml": 1914.5
+},
+{
+"scan": "Leipzig_sub-010036_v1",
+"ventricles_ml": 18.23,
+"brain_ml": 1523.3
+},
+{
+"scan": "Leipzig_sub-010093_v1",
+"ventricles_ml": 55.19,
+"brain_ml": 1521.1
+},
+{
+"scan": "Leipzig_sub-010126_v1",
+"ventricles_ml": 17.06,
+"brain_ml": 2058.0
+},
+{
+"scan": "Leipzig_sub-010136_v1",
+"ventricles_ml": 9.37,
+"brain_ml": 2099.6
+},
+{
+"scan": "Leipzig_sub-010137_v1",
+"ventricles_ml": 13.11,
+"brain_ml": 1531.8
+},
+{
+"scan": "Leipzig_sub-010138_v1",
+"ventricles_ml": 8.92,
+"brain_ml": 1541.5
+},
+{
+"scan": "Leipzig_sub-010141_v1",
+"ventricles_ml": 12.01,
+"brain_ml": 2051.4
+},
+{
+"scan": "Leipzig_sub-010142_v1",
+"ventricles_ml": 31.52,
+"brain_ml": 2073.4
+},
+{
+"scan": "Leipzig_sub-010146_v1",
+"ventricles_ml": 21.87,
+"brain_ml": 2018.1
+},
+{
+"scan": "Leipzig_sub-010148_v1",
+"ventricles_ml": 35.97,
+"brain_ml": 1836.5
+},
+{
+"scan": "Leipzig_sub-010152_v1",
+"ventricles_ml": 39.37,
+"brain_ml": 2432.0
+},
+{
+"scan": "Leipzig_sub-010155_v1",
+"ventricles_ml": 16.43,
+"brain_ml": 1556.7
+},
+{
+"scan": "Leipzig_sub-010157_v1",
+"ventricles_ml": 22.06,
+"brain_ml": 1514.2
+},
+{
+"scan": "Leipzig_sub-010162_v1",
+"ventricles_ml": 22.56,
+"brain_ml": 1917.9
+},
+{
+"scan": "Leipzig_sub-010163_v1",
+"ventricles_ml": 9.07,
+"brain_ml": 1710.3
+},
+{
+"scan": "Leipzig_sub-010164_v1",
+"ventricles_ml": 12.81,
+"brain_ml": 1513.0
+},
+{
+"scan": "Leipzig_sub-010165_v1",
+"ventricles_ml": 11.4,
+"brain_ml": 1664.7
+},
+{
+"scan": "Leipzig_sub-010166_v1",
+"ventricles_ml": 11.83,
+"brain_ml": 1639.7
+},
+{
+"scan": "Leipzig_sub-010168_v1",
+"ventricles_ml": 14.12,
+"brain_ml": 1436.7
+},
+{
+"scan": "Leipzig_sub-010176_v1",
+"ventricles_ml": 13.66,
+"brain_ml": 1637.0
+},
+{
+"scan": "Leipzig_sub-010191_v1",
+"ventricles_ml": 10.63,
+"brain_ml": 2156.1
+},
+{
+"scan": "Leipzig_sub-010192_v1",
+"ventricles_ml": 12.35,
+"brain_ml": 1672.4
+},
+{
+"scan": "Leipzig_sub-010193_v1",
+"ventricles_ml": 23.47,
+"brain_ml": 2173.8
+},
+{
+"scan": "Leipzig_sub-010194_v1",
+"ventricles_ml": 20.96,
+"brain_ml": 1966.1
+},
+{
+"scan": "Leipzig_sub-010195_v1",
+"ventricles_ml": 18.32,
+"brain_ml": 1876.7
+},
+{
+"scan": "Leipzig_sub-010196_v1",
+"ventricles_ml": 13.13,
+"brain_ml": 1558.6
+},
+{
+"scan": "Leipzig_sub-010200_v1",
+"ventricles_ml": 12.9,
+"brain_ml": 1922.2
+},
+{
+"scan": "Leipzig_sub-010201_v1",
+"ventricles_ml": 15.98,
+"brain_ml": 2050.5
+},
+{
+"scan": "Leipzig_sub-010203_v1",
+"ventricles_ml": 17.94,
+"brain_ml": 1882.1
+},
+{
+"scan": "Leipzig_sub-010204_v1",
+"ventricles_ml": 7.07,
+"brain_ml": 1541.7
+},
+{
+"scan": "Leipzig_sub-010210_v1",
+"ventricles_ml": 14.6,
+"brain_ml": 1606.8
+},
+{
+"scan": "Leipzig_sub-010213_v1",
+"ventricles_ml": 12.58,
+"brain_ml": 1913.9
+},
+{
+"scan": "Leipzig_sub-010214_v1",
+"ventricles_ml": 30.16,
+"brain_ml": 2253.1
+},
+{
+"scan": "Leipzig_sub-010215_v1",
+"ventricles_ml": 24.39,
+"brain_ml": 1712.1
+},
+{
+"scan": "Leipzig_sub-010218_v1",
+"ventricles_ml": 19.31,
+"brain_ml": 1692.5
+},
+{
+"scan": "Leipzig_sub-010224_v1",
+"ventricles_ml": 15.89,
+"brain_ml": 1674.6
+},
+{
+"scan": "Leipzig_sub-010225_v1",
+"ventricles_ml": 16.23,
+"brain_ml": 2179.9
+},
+{
+"scan": "Leipzig_sub-010226_v1",
+"ventricles_ml": 17.3,
+"brain_ml": 2099.7
+},
+{
+"scan": "Leipzig_sub-010227_v1",
+"ventricles_ml": 18.88,
+"brain_ml": 1688.9
+},
+{
+"scan": "Leipzig_sub-010228_v1",
+"ventricles_ml": 23.32,
+"brain_ml": 1629.2
+},
+{
+"scan": "Leipzig_sub-010229_v1",
+"ventricles_ml": 18.58,
+"brain_ml": 1460.9
+},
+{
+"scan": "Leipzig_sub-010230_v1",
+"ventricles_ml": 8.84,
+"brain_ml": 1751.1
+},
+{
+"scan": "Leipzig_sub-010231_v1",
+"ventricles_ml": 25.22,
+"brain_ml": 1715.9
+},
+{
+"scan": "Leipzig_sub-010232_v1",
+"ventricles_ml": 27.46,
+"brain_ml": 1626.9
+},
+{
+"scan": "Leipzig_sub-010233_v1",
+"ventricles_ml": 15.01,
+"brain_ml": 2160.6
+},
+{
+"scan": "Leipzig_sub-010239_v1",
+"ventricles_ml": 29.14,
+"brain_ml": 1628.0
+},
+{
+"scan": "Leipzig_sub-010253_v1",
+"ventricles_ml": 10.7,
+"brain_ml": 2004.5
+},
+{
+"scan": "Leipzig_sub-010254_v1",
+"ventricles_ml": 12.22,
+"brain_ml": 1476.5
+},
+{
+"scan": "Leipzig_sub-010255_v1",
+"ventricles_ml": 42.67,
+"brain_ml": 1979.6
+},
+{
+"scan": "Leipzig_sub-010256_v1",
+"ventricles_ml": 20.77,
+"brain_ml": 2451.0
+},
+{
+"scan": "Leipzig_sub-010257_v1",
+"ventricles_ml": 30.99,
+"brain_ml": 2038.6
+},
+{
+"scan": "Leipzig_sub-010258_v1",
+"ventricles_ml": 24.12,
+"brain_ml": 1529.9
+},
+{
+"scan": "Leipzig_sub-010259_v1",
+"ventricles_ml": 11.73,
+"brain_ml": 2364.5
+},
+{
+"scan": "Leipzig_sub-010260_v1",
+"ventricles_ml": 14.08,
+"brain_ml": 1562.8
+},
+{
+"scan": "Leipzig_sub-010261_v1",
+"ventricles_ml": 8.25,
+"brain_ml": 1408.8
+},
+{
+"scan": "Leipzig_sub-010262_v1",
+"ventricles_ml": 17.34,
+"brain_ml": 1880.8
+},
+{
+"scan": "Leipzig_sub-010263_v1",
+"ventricles_ml": 9.3,
+"brain_ml": 1473.3
+},
+{
+"scan": "Leipzig_sub-010264_v1",
+"ventricles_ml": 19.4,
+"brain_ml": 1652.3
+},
+{
+"scan": "Leipzig_sub-010265_v1",
+"ventricles_ml": 16.15,
+"brain_ml": 2228.4
+},
+{
+"scan": "Leipzig_sub-010266_v1",
+"ventricles_ml": 8.4,
+"brain_ml": 1918.6
+},
+{
+"scan": "Leipzig_sub-010267_v1",
+"ventricles_ml": 40.04,
+"brain_ml": 1635.7
+},
+{
+"scan": "Leipzig_sub-010268_v1",
+"ventricles_ml": 31.27,
+"brain_ml": 1774.4
+},
+{
+"scan": "Leipzig_sub-010269_v1",
+"ventricles_ml": 14.86,
+"brain_ml": 1754.4
+},
+{
+"scan": "Leipzig_sub-010270_v1",
+"ventricles_ml": 10.09,
+"brain_ml": 1573.4
+},
+{
+"scan": "Leipzig_sub-010271_v1",
+"ventricles_ml": 7.5,
+"brain_ml": 1523.0
+},
+{
+"scan": "Leipzig_sub-010272_v1",
+"ventricles_ml": 69.59,
+"brain_ml": 1588.8
+},
+{
+"scan": "Leipzig_sub-010273_v1",
+"ventricles_ml": 16.96,
+"brain_ml": 1628.1
+},
+{
+"scan": "Leipzig_sub-010274_v1",
+"ventricles_ml": 11.64,
+"brain_ml": 1663.6
+},
+{
+"scan": "Leipzig_sub-010275_v1",
+"ventricles_ml": 22.29,
+"brain_ml": 1692.6
+},
+{
+"scan": "Leipzig_sub-010276_v1",
+"ventricles_ml": 28.54,
+"brain_ml": 1371.9
+},
+{
+"scan": "Leipzig_sub-010277_v1",
+"ventricles_ml": 21.65,
+"brain_ml": 2115.0
+},
+{
+"scan": "Leipzig_sub-010278_v1",
+"ventricles_ml": 49.54,
+"brain_ml": 1723.2
+},
+{
+"scan": "Leipzig_sub-010279_v1",
+"ventricles_ml": 19.22,
+"brain_ml": 2167.7
+},
+{
+"scan": "Leipzig_sub-010280_v1",
+"ventricles_ml": 10.86,
+"brain_ml": 1464.4
+},
+{
+"scan": "Leipzig_sub-010281_v1",
+"ventricles_ml": 33.16,
+"brain_ml": 1531.8
+},
+{
+"scan": "Leipzig_sub-010282_v1",
+"ventricles_ml": 54.61,
+"brain_ml": 1649.8
+},
+{
+"scan": "Leipzig_sub-010284_v1",
+"ventricles_ml": 18.13,
+"brain_ml": 1549.7
+},
+{
+"scan": "Leipzig_sub-010285_v1",
+"ventricles_ml": 16.81,
+"brain_ml": 1501.4
+},
+{
+"scan": "Leipzig_sub-010286_v1",
+"ventricles_ml": 37.89,
+"brain_ml": 1952.0
+},
+{
+"scan": "Leipzig_sub-010287_v1",
+"ventricles_ml": 38.66,
+"brain_ml": 2028.9
+},
+{
+"scan": "Leipzig_sub-010288_v1",
+"ventricles_ml": 21.88,
+"brain_ml": 2061.2
+},
+{
+"scan": "Leipzig_sub-010289_v1",
+"ventricles_ml": 37.34,
+"brain_ml": 1983.5
+},
+{
+"scan": "Leipzig_sub-010290_v1",
+"ventricles_ml": 28.33,
+"brain_ml": 1659.9
+},
+{
+"scan": "Leipzig_sub-010291_v1",
+"ventricles_ml": 22.65,
+"brain_ml": 1741.8
+},
+{
+"scan": "Leipzig_sub-010292_v1",
+"ventricles_ml": 6.45,
+"brain_ml": 1725.8
+},
+{
+"scan": "Leipzig_sub-010293_v1",
+"ventricles_ml": 12.65,
+"brain_ml": 2092.1
+},
+{
+"scan": "Leipzig_sub-010294_v1",
+"ventricles_ml": 40.92,
+"brain_ml": 1852.2
+},
+{
+"scan": "Leipzig_sub-010295_v1",
+"ventricles_ml": 20.22,
+"brain_ml": 1898.1
+},
+{
+"scan": "Leipzig_sub-010297_v1",
+"ventricles_ml": 9.38,
+"brain_ml": 2025.7
+},
+{
+"scan": "Leipzig_sub-010298_v1",
+"ventricles_ml": 36.06,
+"brain_ml": 2305.9
+},
+{
+"scan": "Leipzig_sub-010299_v1",
+"ventricles_ml": 11.23,
+"brain_ml": 1958.6
+},
+{
+"scan": "Leipzig_sub-010300_v1",
+"ventricles_ml": 17.02,
+"brain_ml": 1837.6
+},
+{
+"scan": "Leipzig_sub-010301_v1",
+"ventricles_ml": 9.06,
+"brain_ml": 2241.5
+},
+{
+"scan": "Leipzig_sub-010302_v1",
+"ventricles_ml": 14.04,
+"brain_ml": 1507.4
+},
+{
+"scan": "Leipzig_sub-010303_v1",
+"ventricles_ml": 15.85,
+"brain_ml": 1776.4
+},
+{
+"scan": "Leipzig_sub-010304_v1",
+"ventricles_ml": 12.0,
+"brain_ml": 2012.0
+},
+{
+"scan": "Leipzig_sub-010305_v1",
+"ventricles_ml": 11.94,
+"brain_ml": 1779.7
+},
+{
+"scan": "Leipzig_sub-010306_v1",
+"ventricles_ml": 17.04,
+"brain_ml": 2024.5
+},
+{
+"scan": "Leipzig_sub-010308_v1",
+"ventricles_ml": 19.07,
+"brain_ml": 1836.6
+},
+{
+"scan": "Leipzig_sub-010310_v1",
+"ventricles_ml": 13.63,
+"brain_ml": 1969.6
+},
+{
+"scan": "Leipzig_sub-010311_v1",
+"ventricles_ml": 27.35,
+"brain_ml": 1882.1
+},
+{
+"scan": "Leipzig_sub-010312_v1",
+"ventricles_ml": 13.06,
+"brain_ml": 2303.5
+},
+{
+"scan": "Leipzig_sub-010313_v1",
+"ventricles_ml": 17.34,
+"brain_ml": 1709.2
+},
+{
+"scan": "Leipzig_sub-010314_v1",
+"ventricles_ml": 21.97,
+"brain_ml": 1757.8
+},
+{
+"scan": "Leipzig_sub-010315_v1",
+"ventricles_ml": 15.46,
+"brain_ml": 1727.1
+},
+{
+"scan": "Leipzig_sub-010316_v1",
+"ventricles_ml": 24.2,
+"brain_ml": 2040.7
+},
+{
+"scan": "Leipzig_sub-010317_v1",
+"ventricles_ml": 17.13,
+"brain_ml": 1946.7
+},
+{
+"scan": "Leipzig_sub-010318_v1",
+"ventricles_ml": 36.81,
+"brain_ml": 2123.8
+},
+{
+"scan": "Leipzig_sub-010319_v1",
+"ventricles_ml": 20.53,
+"brain_ml": 2166.1
+},
+{
+"scan": "Leipzig_sub-010320_v1",
+"ventricles_ml": 25.16,
+"brain_ml": 2106.4
+},
+{
+"scan": "NIMH_sub-ON00400_v1",
+"ventricles_ml": 14.41,
+"brain_ml": 1509.2
+},
+{
+"scan": "NIMH_sub-ON02747_v1",
+"ventricles_ml": 15.72,
+"brain_ml": 1361.5
+},
+{
+"scan": "NIMH_sub-ON04111_v1",
+"ventricles_ml": 10.12,
+"brain_ml": 1403.3
+},
+{
+"scan": "NIMH_sub-ON05530_v1",
+"ventricles_ml": 17.25,
+"brain_ml": 1779.2
+},
+{
+"scan": "NIMH_sub-ON06421_v1",
+"ventricles_ml": 14.87,
+"brain_ml": 1443.0
+},
+{
+"scan": "NIMH_sub-ON08155_v1",
+"ventricles_ml": 44.92,
+"brain_ml": 1720.1
+},
+{
+"scan": "NIMH_sub-ON08760_v1",
+"ventricles_ml": 15.5,
+"brain_ml": 1540.7
+},
+{
+"scan": "NIMH_sub-ON09540_v1",
+"ventricles_ml": 18.58,
+"brain_ml": 1341.5
+},
+{
+"scan": "NIMH_sub-ON09766_v1",
+"ventricles_ml": 22.16,
+"brain_ml": 1764.2
+},
+{
+"scan": "NIMH_sub-ON11411_v1",
+"ventricles_ml": 16.97,
+"brain_ml": 1425.5
+},
+{
+"scan": "NIMH_sub-ON21976_v1",
+"ventricles_ml": 11.75,
+"brain_ml": 1397.6
+},
+{
+"scan": "NIMH_sub-ON26309_v1",
+"ventricles_ml": 15.11,
+"brain_ml": 1477.4
+},
+{
+"scan": "NIMH_sub-ON30080_v1",
+"ventricles_ml": 16.62,
+"brain_ml": 1500.4
+},
+{
+"scan": "NIMH_sub-ON33159_v1",
+"ventricles_ml": 21.91,
+"brain_ml": 1509.4
+},
+{
+"scan": "NIMH_sub-ON33221_v1",
+"ventricles_ml": 17.32,
+"brain_ml": 1415.6
+},
+{
+"scan": "NIMH_sub-ON35773_v1",
+"ventricles_ml": 12.18,
+"brain_ml": 1816.4
+},
+{
+"scan": "NIMH_sub-ON39099_v1",
+"ventricles_ml": 19.27,
+"brain_ml": 1565.5
+},
+{
+"scan": "NIMH_sub-ON43016_v1",
+"ventricles_ml": 19.76,
+"brain_ml": 1428.9
+},
+{
+"scan": "NIMH_sub-ON44262_v1",
+"ventricles_ml": 12.94,
+"brain_ml": 1396.8
+},
+{
+"scan": "NIMH_sub-ON48925_v1",
+"ventricles_ml": 16.09,
+"brain_ml": 1554.9
+},
+{
+"scan": "NIMH_sub-ON52083_v1",
+"ventricles_ml": 8.33,
+"brain_ml": 1486.0
+},
+{
+"scan": "NIMH_sub-ON52220_v1",
+"ventricles_ml": 7.51,
+"brain_ml": 1349.1
+},
+{
+"scan": "NIMH_sub-ON52662_v1",
+"ventricles_ml": 10.0,
+"brain_ml": 1612.5
+},
+{
+"scan": "NIMH_sub-ON61087_v1",
+"ventricles_ml": 19.89,
+"brain_ml": 1559.5
+},
+{
+"scan": "NIMH_sub-ON62003_v1",
+"ventricles_ml": 28.4,
+"brain_ml": 1492.9
+},
+{
+"scan": "NIMH_sub-ON62200_v1",
+"ventricles_ml": 17.76,
+"brain_ml": 1450.9
+},
+{
+"scan": "NIMH_sub-ON63221_v1",
+"ventricles_ml": 22.97,
+"brain_ml": 1629.7
+},
+{
+"scan": "NIMH_sub-ON65232_v1",
+"ventricles_ml": 17.8,
+"brain_ml": 1650.6
+},
+{
+"scan": "NIMH_sub-ON66199_v1",
+"ventricles_ml": 17.92,
+"brain_ml": 1604.1
+},
+{
+"scan": "NIMH_sub-ON66243_v1",
+"ventricles_ml": 9.82,
+"brain_ml": 1472.5
+},
+{
+"scan": "NIMH_sub-ON66401_v1",
+"ventricles_ml": 11.88,
+"brain_ml": 1510.2
+},
+{
+"scan": "NIMH_sub-ON66452_v1",
+"ventricles_ml": 28.61,
+"brain_ml": 1670.8
+},
+{
+"scan": "NIMH_sub-ON73200_v1",
+"ventricles_ml": 11.06,
+"brain_ml": 1533.8
+},
+{
+"scan": "NIMH_sub-ON75100_v1",
+"ventricles_ml": 17.18,
+"brain_ml": 1771.0
+},
+{
+"scan": "NIMH_sub-ON75413_v1",
+"ventricles_ml": 10.07,
+"brain_ml": 1664.2
+},
+{
+"scan": "NIMH_sub-ON76144_v1",
+"ventricles_ml": 19.2,
+"brain_ml": 1562.9
+},
+{
+"scan": "NIMH_sub-ON76320_v1",
+"ventricles_ml": 20.24,
+"brain_ml": 1752.4
+},
+{
+"scan": "NIMH_sub-ON77753_v1",
+"ventricles_ml": 25.59,
+"brain_ml": 1615.3
+},
+{
+"scan": "NIMH_sub-ON79309_v1",
+"ventricles_ml": 10.54,
+"brain_ml": 1363.2
+},
+{
+"scan": "NIMH_sub-ON83320_v1",
+"ventricles_ml": 22.47,
+"brain_ml": 1570.8
+},
+{
+"scan": "NIMH_sub-ON84201_v1",
+"ventricles_ml": 20.66,
+"brain_ml": 1676.0
+},
+{
+"scan": "NIMH_sub-ON84896_v1",
+"ventricles_ml": 13.98,
+"brain_ml": 1565.6
+},
+{
+"scan": "NIMH_sub-ON85301_v1",
+"ventricles_ml": 18.7,
+"brain_ml": 1566.5
+},
+{
+"scan": "NIMH_sub-ON85400_v1",
+"ventricles_ml": 12.61,
+"brain_ml": 1632.5
+},
+{
+"scan": "NIMH_sub-ON85514_v1",
+"ventricles_ml": 18.83,
+"brain_ml": 1522.8
+},
+{
+"scan": "NIMH_sub-ON85981_v1",
+"ventricles_ml": 41.5,
+"brain_ml": 1741.0
+},
+{
+"scan": "NIMH_sub-ON87362_v1",
+"ventricles_ml": 15.98,
+"brain_ml": 1455.7
+},
+{
+"scan": "NIMH_sub-ON87550_v1",
+"ventricles_ml": 16.3,
+"brain_ml": 1793.7
+},
+{
+"scan": "NIMH_sub-ON87616_v1",
+"ventricles_ml": 8.87,
+"brain_ml": 1408.1
+},
+{
+"scan": "NIMH_sub-ON87642_v1",
+"ventricles_ml": 22.32,
+"brain_ml": 1667.0
+},
+{
+"scan": "NIMH_sub-ON87777_v1",
+"ventricles_ml": 14.97,
+"brain_ml": 1595.1
+},
+{
+"scan": "NIMH_sub-ON88555_v1",
+"ventricles_ml": 7.36,
+"brain_ml": 1519.2
+},
+{
+"scan": "NIMH_sub-ON88614_v1",
+"ventricles_ml": 18.18,
+"brain_ml": 1418.7
+},
+{
+"scan": "NIMH_sub-ON88700_v1",
+"ventricles_ml": 8.5,
+"brain_ml": 1832.6
+},
+{
+"scan": "NIMH_sub-ON88753_v1",
+"ventricles_ml": 14.53,
+"brain_ml": 1808.2
+},
+{
+"scan": "NIMH_sub-ON88762_v1",
+"ventricles_ml": 9.23,
+"brain_ml": 1463.4
+},
+{
+"scan": "NIMH_sub-ON91906_v1",
+"ventricles_ml": 26.71,
+"brain_ml": 1507.8
+},
+{
+"scan": "NIMH_sub-ON92220_v1",
+"ventricles_ml": 12.55,
+"brain_ml": 1535.6
+},
+{
+"scan": "NIMH_sub-ON93222_v1",
+"ventricles_ml": 17.62,
+"brain_ml": 1383.1
+},
+{
+"scan": "NIMH_sub-ON93503_v1",
+"ventricles_ml": 15.49,
+"brain_ml": 1751.3
+},
+{
+"scan": "NIMH_sub-ON94110_v1",
+"ventricles_ml": 19.11,
+"brain_ml": 1507.0
+},
+{
+"scan": "NIMH_sub-ON94131_v1",
+"ventricles_ml": 38.91,
+"brain_ml": 1629.3
+},
+{
+"scan": "NIMH_sub-ON94856_v1",
+"ventricles_ml": 13.15,
+"brain_ml": 1342.8
+},
+{
+"scan": "NIMH_sub-ON95214_v1",
+"ventricles_ml": 19.62,
+"brain_ml": 1694.5
+},
+{
+"scan": "NIMH_sub-ON96240_v1",
+"ventricles_ml": 8.71,
+"brain_ml": 1428.2
+},
+{
+"scan": "NIMH_sub-ON96252_v1",
+"ventricles_ml": 6.28,
+"brain_ml": 1365.5
+},
+{
+"scan": "NIMH_sub-ON96353_v1",
+"ventricles_ml": 7.48,
+"brain_ml": 1294.6
+},
+{
+"scan": "NIMH_sub-ON96440_v1",
+"ventricles_ml": 39.64,
+"brain_ml": 1417.8
+},
+{
+"scan": "NIMH_sub-ON96510_v1",
+"ventricles_ml": 17.65,
+"brain_ml": 1485.3
+},
+{
+"scan": "NIMH_sub-ON96555_v1",
+"ventricles_ml": 15.92,
+"brain_ml": 1463.6
+},
+{
+"scan": "NIMH_sub-ON96565_v1",
+"ventricles_ml": 28.46,
+"brain_ml": 1412.6
+},
+{
+"scan": "NIMH_sub-ON96602_v1",
+"ventricles_ml": 8.98,
+"brain_ml": 1479.3
+},
+{
+"scan": "NIMH_sub-ON97252_v1",
+"ventricles_ml": 10.01,
+"brain_ml": 1361.0
+},
+{
+"scan": "NIMH_sub-ON97427_v1",
+"ventricles_ml": 20.9,
+"brain_ml": 1687.1
+},
+{
+"scan": "NIMH_sub-ON97503_v1",
+"ventricles_ml": 12.96,
+"brain_ml": 1462.1
+},
+{
+"scan": "NIMH_sub-ON97526_v1",
+"ventricles_ml": 17.89,
+"brain_ml": 1292.7
+},
+{
+"scan": "NIMH_sub-ON97604_v1",
+"ventricles_ml": 85.04,
+"brain_ml": 1802.7
+},
+{
+"scan": "NIMH_sub-ON97654_v1",
+"ventricles_ml": 8.37,
+"brain_ml": 1556.0
+},
+{
+"scan": "NIMH_sub-ON97765_v1",
+"ventricles_ml": 10.19,
+"brain_ml": 1483.0
+},
+{
+"scan": "NIMH_sub-ON98130_v1",
+"ventricles_ml": 8.41,
+"brain_ml": 1311.8
+},
+{
+"scan": "NIMH_sub-ON98362_v1",
+"ventricles_ml": 18.7,
+"brain_ml": 1638.8
+},
+{
+"scan": "NIMH_sub-ON98664_v1",
+"ventricles_ml": 9.71,
+"brain_ml": 1826.5
+},
+{
+"scan": "NIMH_sub-ON98745_v1",
+"ventricles_ml": 7.07,
+"brain_ml": 1438.6
+},
+{
+"scan": "NIMH_sub-ON98826_v1",
+"ventricles_ml": 15.58,
+"brain_ml": 1474.7
+},
+{
+"scan": "NIMH_sub-ON99620_v1",
+"ventricles_ml": 29.61,
+"brain_ml": 1418.6
+},
+{
+"scan": "NIMH_sub-ON99881_v1",
+"ventricles_ml": 11.95,
+"brain_ml": 1662.5
+},
+{
+"scan": "PAN_sub-HML0006_v1",
+"ventricles_ml": 15.58,
+"brain_ml": 1613.6
+},
+{
+"scan": "PAN_sub-HML0011_v1",
+"ventricles_ml": 27.36,
+"brain_ml": 1358.7
+},
+{
+"scan": "PAN_sub-HML0013_v1",
+"ventricles_ml": 21.44,
+"brain_ml": 1306.8
+},
+{
+"scan": "PAN_sub-HML0015_v1",
+"ventricles_ml": 33.18,
+"brain_ml": 1428.2
+},
+{
+"scan": "PAN_sub-HML0023_v1",
+"ventricles_ml": 27.58,
+"brain_ml": 1646.3
+},
+{
+"scan": "PAN_sub-HML0029_v1",
+"ventricles_ml": 31.38,
+"brain_ml": 1718.0
+},
+{
+"scan": "PAN_sub-HML0033_v1",
+"ventricles_ml": 18.33,
+"brain_ml": 1316.9
+},
+{
+"scan": "PAN_sub-HML0037_v1",
+"ventricles_ml": 29.66,
+"brain_ml": 1474.5
+},
+{
+"scan": "PAN_sub-HML0039_v1",
+"ventricles_ml": 29.62,
+"brain_ml": 1478.3
+},
+{
+"scan": "PAN_sub-HML0041_v1",
+"ventricles_ml": 31.98,
+"brain_ml": 1505.7
+},
+{
+"scan": "PAN_sub-HML0042_v1",
+"ventricles_ml": 22.05,
+"brain_ml": 1535.5
+},
+{
+"scan": "PAN_sub-HML0046_v1",
+"ventricles_ml": 30.86,
+"brain_ml": 1391.1
+},
+{
+"scan": "PAN_sub-HML0048_v1",
+"ventricles_ml": 15.63,
+"brain_ml": 1309.2
+},
+{
+"scan": "PAN_sub-HML0048_v2",
+"ventricles_ml": 17.56,
+"brain_ml": 1313.0
+},
+{
+"scan": "PAN_sub-HML0050_v1",
+"ventricles_ml": 26.58,
+"brain_ml": 1409.6
+},
+{
+"scan": "PAN_sub-HML0056_v1",
+"ventricles_ml": 27.75,
+"brain_ml": 1362.9
+},
+{
+"scan": "PAN_sub-HML0056_v2",
+"ventricles_ml": 30.77,
+"brain_ml": 1364.2
+},
+{
+"scan": "PAN_sub-HML0058_v1",
+"ventricles_ml": 13.44,
+"brain_ml": 1293.3
+},
+{
+"scan": "PAN_sub-HML0062_v1",
+"ventricles_ml": 40.87,
+"brain_ml": 1519.0
+},
+{
+"scan": "PAN_sub-HML0066_v1",
+"ventricles_ml": 41.5,
+"brain_ml": 1453.3
+},
+{
+"scan": "PAN_sub-HML0066_v2",
+"ventricles_ml": 45.84,
+"brain_ml": 1462.6
+},
+{
+"scan": "PAN_sub-HML0070_v1",
+"ventricles_ml": 12.3,
+"brain_ml": 1463.8
+},
+{
+"scan": "PAN_sub-HML0071_v1",
+"ventricles_ml": 20.09,
+"brain_ml": 1527.7
+},
+{
+"scan": "PAN_sub-HML0072_v1",
+"ventricles_ml": 18.26,
+"brain_ml": 1275.8
+},
+{
+"scan": "PAN_sub-HML0072_v2",
+"ventricles_ml": 21.04,
+"brain_ml": 1278.6
+},
+{
+"scan": "PAN_sub-HML0076_v1",
+"ventricles_ml": 17.05,
+"brain_ml": 1485.8
+},
+{
+"scan": "PAN_sub-HML0076_v2",
+"ventricles_ml": 18.24,
+"brain_ml": 1488.5
+},
+{
+"scan": "PAN_sub-HML0078_v1",
+"ventricles_ml": 59.53,
+"brain_ml": 1766.9
+},
+{
+"scan": "PAN_sub-HML0078_v2",
+"ventricles_ml": 68.18,
+"brain_ml": 1773.2
+},
+{
+"scan": "PAN_sub-HML0079_v1",
+"ventricles_ml": 44.48,
+"brain_ml": 1505.0
+},
+{
+"scan": "PAN_sub-HML0093_v1",
+"ventricles_ml": 13.01,
+"brain_ml": 1471.9
+},
+{
+"scan": "PAN_sub-HML0093_v2",
+"ventricles_ml": 14.23,
+"brain_ml": 1471.1
+},
+{
+"scan": "PAN_sub-HML0099_v1",
+"ventricles_ml": 37.19,
+"brain_ml": 1473.8
+},
+{
+"scan": "PAN_sub-HML0099_v2",
+"ventricles_ml": 40.52,
+"brain_ml": 1474.5
+},
+{
+"scan": "PAN_sub-HML0100_v1",
+"ventricles_ml": 27.69,
+"brain_ml": 1512.1
+},
+{
+"scan": "PAN_sub-HML0100_v2",
+"ventricles_ml": 30.05,
+"brain_ml": 1512.9
+},
+{
+"scan": "PAN_sub-HML0115_v1",
+"ventricles_ml": 10.31,
+"brain_ml": 1658.4
+},
+{
+"scan": "PAN_sub-HML0119_v1",
+"ventricles_ml": 14.61,
+"brain_ml": 1363.8
+},
+{
+"scan": "PAN_sub-HML0122_v1",
+"ventricles_ml": 28.01,
+"brain_ml": 1581.2
+},
+{
+"scan": "PAN_sub-HML0124_v1",
+"ventricles_ml": 57.1,
+"brain_ml": 1534.4
+},
+{
+"scan": "PAN_sub-HML0130_v1",
+"ventricles_ml": 47.04,
+"brain_ml": 1408.5
+},
+{
+"scan": "PAN_sub-HML0131_v1",
+"ventricles_ml": 14.65,
+"brain_ml": 1427.0
+},
+{
+"scan": "PAN_sub-HML0132_v1",
+"ventricles_ml": 30.01,
+"brain_ml": 1338.9
+},
+{
+"scan": "PAN_sub-HML0136_v1",
+"ventricles_ml": 12.81,
+"brain_ml": 1304.6
+},
+{
+"scan": "PAN_sub-HML0147_v1",
+"ventricles_ml": 17.53,
+"brain_ml": 1581.9
+},
+{
+"scan": "PAN_sub-HML0153_v1",
+"ventricles_ml": 43.69,
+"brain_ml": 1449.3
+},
+{
+"scan": "PAN_sub-HML0161_v1",
+"ventricles_ml": 68.58,
+"brain_ml": 1817.6
+},
+{
+"scan": "PAN_sub-HML0165_v1",
+"ventricles_ml": 45.06,
+"brain_ml": 1359.6
+},
+{
+"scan": "PAN_sub-HML0174_v1",
+"ventricles_ml": 46.68,
+"brain_ml": 1441.9
+},
+{
+"scan": "PAN_sub-HML0189_v1",
+"ventricles_ml": 42.9,
+"brain_ml": 1622.6
+},
+{
+"scan": "PAN_sub-HML0202_v1",
+"ventricles_ml": 26.07,
+"brain_ml": 1394.3
+},
+{
+"scan": "PAN_sub-HML0202_v2",
+"ventricles_ml": 30.19,
+"brain_ml": 1397.1
+},
+{
+"scan": "PAN_sub-HML0203_v1",
+"ventricles_ml": 37.2,
+"brain_ml": 1675.2
+},
+{
+"scan": "PAN_sub-HML0205_v1",
+"ventricles_ml": 32.42,
+"brain_ml": 1628.8
+},
+{
+"scan": "PAN_sub-HML0205_v2",
+"ventricles_ml": 35.85,
+"brain_ml": 1625.7
+},
+{
+"scan": "PAN_sub-HML0210_v1",
+"ventricles_ml": 52.88,
+"brain_ml": 1736.1
+},
+{
+"scan": "PAN_sub-HML0210_v2",
+"ventricles_ml": 59.31,
+"brain_ml": 1745.1
+},
+{
+"scan": "PAN_sub-HML0219_v1",
+"ventricles_ml": 26.39,
+"brain_ml": 1572.4
+},
+{
+"scan": "PAN_sub-HML0221_v1",
+"ventricles_ml": 13.54,
+"brain_ml": 1339.6
+},
+{
+"scan": "PAN_sub-HML0223_v1",
+"ventricles_ml": 44.2,
+"brain_ml": 1455.8
+},
+{
+"scan": "PAN_sub-HML0231_v1",
+"ventricles_ml": 25.41,
+"brain_ml": 1269.4
+},
+{
+"scan": "PAN_sub-HML0232_v1",
+"ventricles_ml": 34.71,
+"brain_ml": 1493.7
+},
+{
+"scan": "PAN_sub-HML0233_v1",
+"ventricles_ml": 35.82,
+"brain_ml": 1798.7
+},
+{
+"scan": "PAN_sub-HML0233_v2",
+"ventricles_ml": 40.34,
+"brain_ml": 1808.3
+},
+{
+"scan": "PAN_sub-HML0238_v1",
+"ventricles_ml": 26.58,
+"brain_ml": 1444.8
+},
+{
+"scan": "PAN_sub-HML0238_v2",
+"ventricles_ml": 31.0,
+"brain_ml": 1449.1
+},
+{
+"scan": "PAN_sub-HML0239_v1",
+"ventricles_ml": 33.16,
+"brain_ml": 1776.2
+},
+{
+"scan": "PAN_sub-HML0242_v1",
+"ventricles_ml": 22.5,
+"brain_ml": 1468.0
+},
+{
+"scan": "PAN_sub-HML0244_v1",
+"ventricles_ml": 18.68,
+"brain_ml": 1389.9
+},
+{
+"scan": "PAN_sub-HML0244_v2",
+"ventricles_ml": 20.35,
+"brain_ml": 1402.1
+},
+{
+"scan": "PAN_sub-HML0245_v1",
+"ventricles_ml": 22.67,
+"brain_ml": 1398.8
+},
+{
+"scan": "PAN_sub-HML0251_v1",
+"ventricles_ml": 10.89,
+"brain_ml": 1422.0
+},
+{
+"scan": "PAN_sub-HML0251_v2",
+"ventricles_ml": 11.94,
+"brain_ml": 1429.6
+},
+{
+"scan": "PAN_sub-HML0253_v1",
+"ventricles_ml": 29.36,
+"brain_ml": 1343.6
+},
+{
+"scan": "PAN_sub-HML0253_v2",
+"ventricles_ml": 32.65,
+"brain_ml": 1350.6
+},
+{
+"scan": "PAN_sub-HML0261_v1",
+"ventricles_ml": 16.61,
+"brain_ml": 1479.0
+},
+{
+"scan": "PAN_sub-HML0264_v1",
+"ventricles_ml": 13.63,
+"brain_ml": 1266.5
+},
+{
+"scan": "PAN_sub-HML0264_v2",
+"ventricles_ml": 16.46,
+"brain_ml": 1273.5
+},
+{
+"scan": "PAN_sub-HML0274_v1",
+"ventricles_ml": 65.67,
+"brain_ml": 1604.2
+},
+{
+"scan": "PAN_sub-HML0279_v1",
+"ventricles_ml": 32.23,
+"brain_ml": 1554.6
+},
+{
+"scan": "PAN_sub-HML0280_v1",
+"ventricles_ml": 28.23,
+"brain_ml": 1861.4
+},
+{
+"scan": "PAN_sub-HML0303_v1",
+"ventricles_ml": 36.9,
+"brain_ml": 1355.3
+},
+{
+"scan": "PAN_sub-HML0311_v1",
+"ventricles_ml": 8.35,
+"brain_ml": 1512.6
+},
+{
+"scan": "PAN_sub-HML0318_v1",
+"ventricles_ml": 36.69,
+"brain_ml": 1643.5
+},
+{
+"scan": "PAN_sub-HML0318_v2",
+"ventricles_ml": 42.55,
+"brain_ml": 1645.0
+},
+{
+"scan": "PAN_sub-HML0325_v1",
+"ventricles_ml": 51.79,
+"brain_ml": 1863.1
+},
+{
+"scan": "PAN_sub-HML0325_v2",
+"ventricles_ml": 55.76,
+"brain_ml": 1873.0
+},
+{
+"scan": "PAN_sub-HML0327_v1",
+"ventricles_ml": 53.73,
+"brain_ml": 1517.2
+},
+{
+"scan": "PAN_sub-HML0330_v1",
+"ventricles_ml": 40.26,
+"brain_ml": 1514.9
+},
+{
+"scan": "PAN_sub-HML0335_v1",
+"ventricles_ml": 8.06,
+"brain_ml": 1342.1
+},
+{
+"scan": "PAN_sub-HML0335_v2",
+"ventricles_ml": 9.33,
+"brain_ml": 1343.1
+},
+{
+"scan": "PAN_sub-HML0341_v1",
+"ventricles_ml": 24.05,
+"brain_ml": 1394.2
+},
+{
+"scan": "PAN_sub-HML0343_v1",
+"ventricles_ml": 17.24,
+"brain_ml": 1322.3
+},
+{
+"scan": "PAN_sub-HML0345_v1",
+"ventricles_ml": 36.95,
+"brain_ml": 1320.2
+},
+{
+"scan": "PAN_sub-HML0350_v1",
+"ventricles_ml": 30.63,
+"brain_ml": 1661.0
+},
+{
+"scan": "PAN_sub-HML0350_v2",
+"ventricles_ml": 34.78,
+"brain_ml": 1673.5
+},
+{
+"scan": "PAN_sub-HML0351_v1",
+"ventricles_ml": 26.04,
+"brain_ml": 1345.5
+},
+{
+"scan": "PAN_sub-HML0356_v1",
+"ventricles_ml": 43.66,
+"brain_ml": 1384.8
+},
+{
+"scan": "PAN_sub-HML0373_v1",
+"ventricles_ml": 31.18,
+"brain_ml": 1461.6
+},
+{
+"scan": "PAN_sub-HML0373_v2",
+"ventricles_ml": 35.18,
+"brain_ml": 1479.4
+},
+{
+"scan": "PAN_sub-HML0379_v1",
+"ventricles_ml": 32.46,
+"brain_ml": 1626.0
+},
+{
+"scan": "PAN_sub-HML0394_v1",
+"ventricles_ml": 18.98,
+"brain_ml": 1400.3
+},
+{
+"scan": "PAN_sub-HML0410_v1",
+"ventricles_ml": 17.66,
+"brain_ml": 1494.1
+},
+{
+"scan": "PAN_sub-HML0413_v1",
+"ventricles_ml": 12.45,
+"brain_ml": 1360.5
+},
+{
+"scan": "PAN_sub-HML0414_v1",
+"ventricles_ml": 27.78,
+"brain_ml": 1494.2
+},
+{
+"scan": "PAN_sub-HML0419_v1",
+"ventricles_ml": 20.68,
+"brain_ml": 1533.0
+},
+{
+"scan": "PAN_sub-HML0426_v1",
+"ventricles_ml": 23.85,
+"brain_ml": 1390.5
+},
+{
+"scan": "PAN_sub-HML0426_v2",
+"ventricles_ml": 26.25,
+"brain_ml": 1404.7
+},
+{
+"scan": "PAN_sub-HML0435_v1",
+"ventricles_ml": 11.83,
+"brain_ml": 1522.0
+},
+{
+"scan": "PAN_sub-HML0435_v2",
+"ventricles_ml": 12.56,
+"brain_ml": 1532.2
+},
+{
+"scan": "PAN_sub-HML0436_v1",
+"ventricles_ml": 43.05,
+"brain_ml": 1537.8
+},
+{
+"scan": "PAN_sub-HML0436_v2",
+"ventricles_ml": 45.78,
+"brain_ml": 1529.3
+},
+{
+"scan": "PAN_sub-HML0437_v1",
+"ventricles_ml": 49.09,
+"brain_ml": 1668.8
+},
+{
+"scan": "PAN_sub-HML0439_v1",
+"ventricles_ml": 26.29,
+"brain_ml": 1169.2
+},
+{
+"scan": "PAN_sub-HML0441_v1",
+"ventricles_ml": 12.25,
+"brain_ml": 1419.7
+},
+{
+"scan": "PAN_sub-HML0447_v1",
+"ventricles_ml": 38.73,
+"brain_ml": 1459.7
+},
+{
+"scan": "PAN_sub-HML0451_v1",
+"ventricles_ml": 40.27,
+"brain_ml": 1535.2
+},
+{
+"scan": "PAN_sub-HML0455_v1",
+"ventricles_ml": 14.93,
+"brain_ml": 1444.9
+},
+{
+"scan": "PAN_sub-HML0455_v2",
+"ventricles_ml": 15.92,
+"brain_ml": 1459.0
+},
+{
+"scan": "PAN_sub-HML0457_v1",
+"ventricles_ml": 13.42,
+"brain_ml": 1293.7
+},
+{
+"scan": "PAN_sub-HML0458_v1",
+"ventricles_ml": 48.56,
+"brain_ml": 1256.5
+},
+{
+"scan": "PAN_sub-HML0463_v1",
+"ventricles_ml": 16.87,
+"brain_ml": 1383.2
+},
+{
+"scan": "PAN_sub-HML0464_v1",
+"ventricles_ml": 25.29,
+"brain_ml": 1315.3
+},
+{
+"scan": "PAN_sub-HML0469_v1",
+"ventricles_ml": 60.21,
+"brain_ml": 1548.8
+},
+{
+"scan": "PAN_sub-HML0477_v1",
+"ventricles_ml": 27.17,
+"brain_ml": 1496.1
+},
+{
+"scan": "PAN_sub-HML0481_v1",
+"ventricles_ml": 26.1,
+"brain_ml": 1499.3
+},
+{
+"scan": "PAN_sub-HML0504_v1",
+"ventricles_ml": 25.22,
+"brain_ml": 1483.7
+},
+{
+"scan": "PAN_sub-HML0511_v1",
+"ventricles_ml": 23.05,
+"brain_ml": 1619.9
+},
+{
+"scan": "PAN_sub-HML0518_v1",
+"ventricles_ml": 16.33,
+"brain_ml": 1482.8
+},
+{
+"scan": "PAN_sub-HML0521_v1",
+"ventricles_ml": 63.2,
+"brain_ml": 1525.1
+},
+{
+"scan": "PAN_sub-HML0524_v1",
+"ventricles_ml": 17.04,
+"brain_ml": 1385.2
+},
+{
+"scan": "PAN_sub-HML0539_v1",
+"ventricles_ml": 18.09,
+"brain_ml": 1468.5
+},
+{
+"scan": "PAN_sub-HML0539_v2",
+"ventricles_ml": 18.85,
+"brain_ml": 1475.8
+},
+{
+"scan": "PAN_sub-HML0541_v1",
+"ventricles_ml": 68.69,
+"brain_ml": 1430.6
+},
+{
+"scan": "PAN_sub-HML0541_v2",
+"ventricles_ml": 72.17,
+"brain_ml": 1438.0
+},
+{
+"scan": "PAN_sub-HML0543_v1",
+"ventricles_ml": 36.74,
+"brain_ml": 1366.2
+},
+{
+"scan": "PAN_sub-HML0546_v1",
+"ventricles_ml": 9.75,
+"brain_ml": 1414.5
+},
+{
+"scan": "PAN_sub-HML0549_v1",
+"ventricles_ml": 19.41,
+"brain_ml": 1579.4
+},
+{
+"scan": "PAN_sub-HML0550_v1",
+"ventricles_ml": 10.84,
+"brain_ml": 1437.9
+},
+{
+"scan": "PAN_sub-HML0552_v1",
+"ventricles_ml": 17.41,
+"brain_ml": 1443.2
+},
+{
+"scan": "PAN_sub-HML0556_v1",
+"ventricles_ml": 12.52,
+"brain_ml": 1174.4
+},
+{
+"scan": "PAN_sub-HML0557_v1",
+"ventricles_ml": 28.18,
+"brain_ml": 1551.2
+},
+{
+"scan": "PAN_sub-HML0558_v1",
+"ventricles_ml": 26.01,
+"brain_ml": 1504.6
+},
+{
+"scan": "PAN_sub-HML0566_v1",
+"ventricles_ml": 13.04,
+"brain_ml": 1440.3
+},
+{
+"scan": "PAN_sub-HML0573_v1",
+"ventricles_ml": 33.4,
+"brain_ml": 1518.5
+},
+{
+"scan": "PAN_sub-HML0576_v1",
+"ventricles_ml": 80.11,
+"brain_ml": 1590.6
+},
+{
+"scan": "PAN_sub-HML0578_v1",
+"ventricles_ml": 30.79,
+"brain_ml": 1638.2
+},
+{
+"scan": "PAN_sub-HML0579_v1",
+"ventricles_ml": 19.32,
+"brain_ml": 1448.3
+},
+{
+"scan": "PAN_sub-HML0584_v1",
+"ventricles_ml": 25.46,
+"brain_ml": 1506.9
+},
+{
+"scan": "PAN_sub-HML0590_v1",
+"ventricles_ml": 15.21,
+"brain_ml": 1548.4
+},
+{
+"scan": "PAN_sub-HML0593_v1",
+"ventricles_ml": 26.53,
+"brain_ml": 1395.8
+},
+{
+"scan": "PAN_sub-HML0601_v1",
+"ventricles_ml": 16.76,
+"brain_ml": 1462.0
+},
+{
+"scan": "PAN_sub-HML0602_v1",
+"ventricles_ml": 21.0,
+"brain_ml": 1644.6
+},
+{
+"scan": "PAN_sub-HML0607_v1",
+"ventricles_ml": 17.8,
+"brain_ml": 1317.6
+},
+{
+"scan": "PAN_sub-HML0611_v1",
+"ventricles_ml": 25.98,
+"brain_ml": 1452.2
+},
+{
+"scan": "PAN_sub-HML0613_v1",
+"ventricles_ml": 19.44,
+"brain_ml": 1725.0
+},
+{
+"scan": "PAN_sub-HML0626_v1",
+"ventricles_ml": 79.84,
+"brain_ml": 1584.2
+},
+{
+"scan": "PAN_sub-HML0635_v1",
+"ventricles_ml": 29.66,
+"brain_ml": 1757.2
+},
+{
+"scan": "PAN_sub-HML0637_v1",
+"ventricles_ml": 46.38,
+"brain_ml": 1533.8
+},
+{
+"scan": "PAN_sub-HML0644_v1",
+"ventricles_ml": 23.4,
+"brain_ml": 1765.9
+},
+{
+"scan": "PAN_sub-HML0645_v1",
+"ventricles_ml": 42.23,
+"brain_ml": 1656.6
+},
+{
+"scan": "PAN_sub-HML0655_v1",
+"ventricles_ml": 9.03,
+"brain_ml": 1334.4
+},
+{
+"scan": "PAN_sub-HML0660_v1",
+"ventricles_ml": 6.86,
+"brain_ml": 1337.4
+},
+{
+"scan": "PAN_sub-HML0671_v1",
+"ventricles_ml": 57.82,
+"brain_ml": 1665.7
+},
+{
+"scan": "PAN_sub-HML0672_v1",
+"ventricles_ml": 30.82,
+"brain_ml": 1518.7
+},
+{
+"scan": "PAN_sub-HML0676_v1",
+"ventricles_ml": 14.2,
+"brain_ml": 1432.0
+},
+{
+"scan": "PAN_sub-HML0681_v1",
+"ventricles_ml": 34.73,
+"brain_ml": 1514.2
+},
+{
+"scan": "PAN_sub-HML0688_v1",
+"ventricles_ml": 47.49,
+"brain_ml": 1722.0
+},
+{
+"scan": "PAN_sub-HML0691_v1",
+"ventricles_ml": 19.27,
+"brain_ml": 1793.8
+},
+{
+"scan": "PAN_sub-HML0698_v1",
+"ventricles_ml": 15.65,
+"brain_ml": 1496.0
+},
+{
+"scan": "PAN_sub-HML0699_v1",
+"ventricles_ml": 38.79,
+"brain_ml": 1644.6
+},
+{
+"scan": "PAN_sub-HML0700_v1",
+"ventricles_ml": 23.5,
+"brain_ml": 1818.2
+},
+{
+"scan": "PAN_sub-HML0706_v1",
+"ventricles_ml": 19.34,
+"brain_ml": 1417.6
+},
+{
+"scan": "PAN_sub-HML0715_v1",
+"ventricles_ml": 36.99,
+"brain_ml": 1627.9
+},
+{
+"scan": "PAN_sub-HML0718_v1",
+"ventricles_ml": 9.48,
+"brain_ml": 1470.0
+},
+{
+"scan": "PAN_sub-HML0723_v1",
+"ventricles_ml": 19.08,
+"brain_ml": 1324.0
+},
+{
+"scan": "PAN_sub-HML0726_v1",
+"ventricles_ml": 46.58,
+"brain_ml": 1592.2
+},
+{
+"scan": "PAN_sub-HML0735_v1",
+"ventricles_ml": 18.62,
+"brain_ml": 1298.0
+},
+{
+"scan": "PAN_sub-HML0737_v1",
+"ventricles_ml": 30.9,
+"brain_ml": 1854.3
+},
+{
+"scan": "PAN_sub-HML0739_v1",
+"ventricles_ml": 31.36,
+"brain_ml": 1528.7
+},
+{
+"scan": "PAN_sub-HML0741_v1",
+"ventricles_ml": 36.21,
+"brain_ml": 1483.9
+},
+{
+"scan": "PAN_sub-HML0744_v1",
+"ventricles_ml": 91.71,
+"brain_ml": 1905.8
+},
+{
+"scan": "PAN_sub-HML0759_v1",
+"ventricles_ml": 63.64,
+"brain_ml": 1696.9
+},
+{
+"scan": "PAN_sub-HML0767_v1",
+"ventricles_ml": 27.23,
+"brain_ml": 1531.4
+},
+{
+"scan": "PAN_sub-HML0784_v1",
+"ventricles_ml": 49.31,
+"brain_ml": 1554.8
+},
+{
+"scan": "PAN_sub-HML0790_v1",
+"ventricles_ml": 20.18,
+"brain_ml": 1732.1
+},
+{
+"scan": "PAN_sub-HML0804_v1",
+"ventricles_ml": 15.18,
+"brain_ml": 1213.3
+},
+{
+"scan": "PAN_sub-HML0808_v1",
+"ventricles_ml": 17.01,
+"brain_ml": 1393.1
+},
+{
+"scan": "PAN_sub-HML0809_v1",
+"ventricles_ml": 61.87,
+"brain_ml": 1673.1
+},
+{
+"scan": "PAN_sub-HML0810_v1",
+"ventricles_ml": 22.43,
+"brain_ml": 1419.4
+},
+{
+"scan": "PAN_sub-HML0817_v1",
+"ventricles_ml": 11.91,
+"brain_ml": 1291.2
+},
+{
+"scan": "PAN_sub-HML0820_v1",
+"ventricles_ml": 24.61,
+"brain_ml": 1354.3
+},
+{
+"scan": "PAN_sub-HML0821_v1",
+"ventricles_ml": 47.73,
+"brain_ml": 1779.0
+},
+{
+"scan": "PAN_sub-HML0822_v1",
+"ventricles_ml": 35.29,
+"brain_ml": 1585.6
+},
+{
+"scan": "PAN_sub-HML0830_v1",
+"ventricles_ml": 49.26,
+"brain_ml": 1409.1
+},
+{
+"scan": "PAN_sub-HML0838_v1",
+"ventricles_ml": 22.09,
+"brain_ml": 1626.9
+},
+{
+"scan": "PAN_sub-HML0842_v1",
+"ventricles_ml": 14.52,
+"brain_ml": 1405.3
+},
+{
+"scan": "PAN_sub-HML0845_v1",
+"ventricles_ml": 46.07,
+"brain_ml": 1323.3
+},
+{
+"scan": "PAN_sub-HML0848_v1",
+"ventricles_ml": 34.62,
+"brain_ml": 1540.3
+},
+{
+"scan": "PAN_sub-HML0853_v1",
+"ventricles_ml": 41.76,
+"brain_ml": 1402.7
+},
+{
+"scan": "PAN_sub-HML0854_v1",
+"ventricles_ml": 18.43,
+"brain_ml": 1511.9
+},
+{
+"scan": "PAN_sub-HML0856_v1",
+"ventricles_ml": 23.31,
+"brain_ml": 1417.2
+},
+{
+"scan": "PAN_sub-HML0864_v1",
+"ventricles_ml": 17.08,
+"brain_ml": 1553.6
+},
+{
+"scan": "PAN_sub-HML0867_v1",
+"ventricles_ml": 27.8,
+"brain_ml": 1682.3
+},
+{
+"scan": "PAN_sub-HML0868_v1",
+"ventricles_ml": 21.23,
+"brain_ml": 1340.9
+},
+{
+"scan": "PAN_sub-HML0872_v1",
+"ventricles_ml": 27.26,
+"brain_ml": 1763.7
+},
+{
+"scan": "PAN_sub-HML0874_v1",
+"ventricles_ml": 16.41,
+"brain_ml": 1471.5
+},
+{
+"scan": "PAN_sub-HML0878_v1",
+"ventricles_ml": 35.95,
+"brain_ml": 1641.3
+},
+{
+"scan": "PAN_sub-HML0880_v1",
+"ventricles_ml": 18.01,
+"brain_ml": 1492.2
+},
+{
+"scan": "PAN_sub-HML0881_v1",
+"ventricles_ml": 21.03,
+"brain_ml": 1690.3
+},
+{
+"scan": "PAN_sub-HML0882_v1",
+"ventricles_ml": 9.72,
+"brain_ml": 1326.7
+},
+{
+"scan": "PAN_sub-HML0886_v1",
+"ventricles_ml": 23.64,
+"brain_ml": 1353.9
+},
+{
+"scan": "PAN_sub-HML0891_v1",
+"ventricles_ml": 24.89,
+"brain_ml": 1282.3
+},
+{
+"scan": "PAN_sub-HML0894_v1",
+"ventricles_ml": 28.15,
+"brain_ml": 1422.8
+},
+{
+"scan": "PAN_sub-HML0895_v1",
+"ventricles_ml": 15.59,
+"brain_ml": 1478.5
+},
+{
+"scan": "PAN_sub-HML0909_v1",
+"ventricles_ml": 35.9,
+"brain_ml": 1438.6
+},
+{
+"scan": "PAN_sub-HML0910_v1",
+"ventricles_ml": 15.88,
+"brain_ml": 1479.5
+},
+{
+"scan": "PAN_sub-HML0921_v1",
+"ventricles_ml": 28.45,
+"brain_ml": 1491.1
+},
+{
+"scan": "PAN_sub-HML0924_v1",
+"ventricles_ml": 32.62,
+"brain_ml": 1382.9
+},
+{
+"scan": "PAN_sub-HML0926_v1",
+"ventricles_ml": 25.14,
+"brain_ml": 1673.2
+},
+{
+"scan": "PAN_sub-HML0927_v1",
+"ventricles_ml": 14.33,
+"brain_ml": 1394.6
+},
+{
+"scan": "PAN_sub-HML0935_v1",
+"ventricles_ml": 10.76,
+"brain_ml": 1430.2
+},
+{
+"scan": "PAN_sub-HML0940_v1",
+"ventricles_ml": 40.42,
+"brain_ml": 1481.9
+},
+{
+"scan": "PAN_sub-HML0949_v1",
+"ventricles_ml": 19.45,
+"brain_ml": 1356.9
+},
+{
+"scan": "PAN_sub-HML0952_v1",
+"ventricles_ml": 35.8,
+"brain_ml": 1478.8
+},
+{
+"scan": "PAN_sub-HML0956_v1",
+"ventricles_ml": 19.42,
+"brain_ml": 1507.3
+},
+{
+"scan": "PAN_sub-HML0971_v1",
+"ventricles_ml": 14.46,
+"brain_ml": 1466.8
+},
+{
+"scan": "PAN_sub-HML0973_v1",
+"ventricles_ml": 27.76,
+"brain_ml": 1421.6
+},
+{
+"scan": "PAN_sub-HML0974_v1",
+"ventricles_ml": 12.6,
+"brain_ml": 1450.2
+},
+{
+"scan": "PAN_sub-HML0981_v1",
+"ventricles_ml": 26.54,
+"brain_ml": 1443.8
+},
+{
+"scan": "PAN_sub-HML0982_v1",
+"ventricles_ml": 18.92,
+"brain_ml": 1261.2
+},
+{
+"scan": "PAN_sub-HML0985_v1",
+"ventricles_ml": 14.37,
+"brain_ml": 1431.8
+},
+{
+"scan": "PAN_sub-HML0986_v1",
+"ventricles_ml": 10.07,
+"brain_ml": 1478.6
+},
+{
+"scan": "PAN_sub-HML0987_v1",
+"ventricles_ml": 10.75,
+"brain_ml": 1258.5
+},
+{
+"scan": "PAN_sub-HML0994_v1",
+"ventricles_ml": 13.96,
+"brain_ml": 1629.6
+},
+{
+"scan": "PAN_sub-HML0998_v1",
+"ventricles_ml": 12.37,
+"brain_ml": 1457.5
+},
+{
+"scan": "PAN_sub-HML1010_v1",
+"ventricles_ml": 12.88,
+"brain_ml": 1286.3
+},
+{
+"scan": "PAN_sub-HML1013_v1",
+"ventricles_ml": 14.02,
+"brain_ml": 1641.5
+},
+{
+"scan": "PAN_sub-HML1015_v1",
+"ventricles_ml": 25.4,
+"brain_ml": 1624.0
+},
+{
+"scan": "PAN_sub-HML1017_v1",
+"ventricles_ml": 21.94,
+"brain_ml": 1574.6
+},
+{
+"scan": "PAN_sub-HML1021_v1",
+"ventricles_ml": 48.9,
+"brain_ml": 1537.0
+},
+{
+"scan": "PAN_sub-HML1029_v1",
+"ventricles_ml": 16.88,
+"brain_ml": 1327.5
+},
+{
+"scan": "PAN_sub-HML1030_v1",
+"ventricles_ml": 22.61,
+"brain_ml": 1298.5
+},
+{
+"scan": "PAN_sub-HML1035_v1",
+"ventricles_ml": 17.51,
+"brain_ml": 1361.2
+},
+{
+"scan": "PAN_sub-HML1038_v1",
+"ventricles_ml": 18.78,
+"brain_ml": 1396.7
+},
+{
+"scan": "PAN_sub-HML1044_v1",
+"ventricles_ml": 32.54,
+"brain_ml": 1668.6
+},
+{
+"scan": "PAN_sub-HML1047_v1",
+"ventricles_ml": 24.58,
+"brain_ml": 1768.9
+},
+{
+"scan": "PAN_sub-HML1050_v1",
+"ventricles_ml": 14.36,
+"brain_ml": 1382.4
+},
+{
+"scan": "PAN_sub-HML1052_v1",
+"ventricles_ml": 38.78,
+"brain_ml": 1315.9
+},
+{
+"scan": "PAN_sub-HML1055_v1",
+"ventricles_ml": 52.73,
+"brain_ml": 1604.7
+},
+{
+"scan": "PAN_sub-HML1066_v1",
+"ventricles_ml": 36.66,
+"brain_ml": 1797.7
+},
+{
+"scan": "PAN_sub-HML1068_v1",
+"ventricles_ml": 28.09,
+"brain_ml": 1344.5
+},
+{
+"scan": "PAN_sub-HML1070_v1",
+"ventricles_ml": 23.11,
+"brain_ml": 1437.6
+},
+{
+"scan": "PAN_sub-HML1074_v1",
+"ventricles_ml": 9.51,
+"brain_ml": 1416.2
+},
+{
+"scan": "PAN_sub-HML1083_v1",
+"ventricles_ml": 16.54,
+"brain_ml": 1503.0
+},
+{
+"scan": "PAN_sub-HML1084_v1",
+"ventricles_ml": 16.14,
+"brain_ml": 1271.3
+},
+{
+"scan": "PAN_sub-HML1089_v1",
+"ventricles_ml": 35.76,
+"brain_ml": 1296.4
+},
+{
+"scan": "PAN_sub-HML1090_v1",
+"ventricles_ml": 18.2,
+"brain_ml": 1514.2
+},
+{
+"scan": "PAN_sub-HML1096_v1",
+"ventricles_ml": 32.49,
+"brain_ml": 1752.8
+},
+{
+"scan": "PAN_sub-HML1098_v1",
+"ventricles_ml": 27.94,
+"brain_ml": 1437.3
+},
+{
+"scan": "PAN_sub-HML1105_v1",
+"ventricles_ml": 22.19,
+"brain_ml": 1393.9
+},
+{
+"scan": "PAN_sub-HML1116_v1",
+"ventricles_ml": 17.13,
+"brain_ml": 1393.2
+},
+{
+"scan": "PAN_sub-HML1118_v1",
+"ventricles_ml": 28.13,
+"brain_ml": 1687.5
+},
+{
+"scan": "PAN_sub-HML1119_v1",
+"ventricles_ml": 18.82,
+"brain_ml": 1375.4
+},
+{
+"scan": "PAN_sub-HML1130_v1",
+"ventricles_ml": 42.8,
+"brain_ml": 1675.0
+},
+{
+"scan": "PAN_sub-HML1133_v1",
+"ventricles_ml": 15.26,
+"brain_ml": 1461.7
+},
+{
+"scan": "PAN_sub-HML1135_v1",
+"ventricles_ml": 19.03,
+"brain_ml": 1437.1
+},
+{
+"scan": "PAN_sub-HML1144_v1",
+"ventricles_ml": 24.01,
+"brain_ml": 1646.7
+},
+{
+"scan": "PAN_sub-HML1151_v1",
+"ventricles_ml": 37.47,
+"brain_ml": 1413.6
+},
+{
+"scan": "PAN_sub-HML1152_v1",
+"ventricles_ml": 27.14,
+"brain_ml": 1403.6
+},
+{
+"scan": "PAN_sub-HML1155_v1",
+"ventricles_ml": 13.75,
+"brain_ml": 1438.3
+},
+{
+"scan": "PAN_sub-HML1163_v1",
+"ventricles_ml": 41.02,
+"brain_ml": 1680.6
+},
+{
+"scan": "PAN_sub-HML1175_v1",
+"ventricles_ml": 14.72,
+"brain_ml": 1470.5
+},
+{
+"scan": "PAN_sub-HML1180_v1",
+"ventricles_ml": 34.53,
+"brain_ml": 1606.1
+},
+{
+"scan": "PAN_sub-HML1190_v1",
+"ventricles_ml": 19.94,
+"brain_ml": 1373.2
+},
+{
+"scan": "PAN_sub-HML1194_v1",
+"ventricles_ml": 41.53,
+"brain_ml": 1491.4
+},
+{
+"scan": "PAN_sub-HML1195_v1",
+"ventricles_ml": 20.52,
+"brain_ml": 1420.8
+},
+{
+"scan": "PAN_sub-HML1200_v1",
+"ventricles_ml": 16.12,
+"brain_ml": 1499.9
+},
+{
+"scan": "PAN_sub-HML1201_v1",
+"ventricles_ml": 18.54,
+"brain_ml": 1384.6
+},
+{
+"scan": "PAN_sub-HML1204_v1",
+"ventricles_ml": 7.53,
+"brain_ml": 1188.3
+},
+{
+"scan": "PAN_sub-HML1210_v1",
+"ventricles_ml": 27.99,
+"brain_ml": 1368.4
+},
+{
+"scan": "PAN_sub-HML1211_v1",
+"ventricles_ml": 11.77,
+"brain_ml": 1368.0
+},
+{
+"scan": "PAN_sub-HML1212_v1",
+"ventricles_ml": 17.27,
+"brain_ml": 1698.9
+},
+{
+"scan": "PAN_sub-HML1213_v1",
+"ventricles_ml": 16.4,
+"brain_ml": 1369.0
+},
+{
+"scan": "PAN_sub-HML1215_v1",
+"ventricles_ml": 22.94,
+"brain_ml": 1402.9
+},
+{
+"scan": "PAN_sub-HML1219_v1",
+"ventricles_ml": 13.61,
+"brain_ml": 1606.7
+},
+{
+"scan": "PAN_sub-HML1223_v1",
+"ventricles_ml": 10.52,
+"brain_ml": 1298.1
+},
+{
+"scan": "PAN_sub-HML1228_v1",
+"ventricles_ml": 57.64,
+"brain_ml": 1573.7
+},
+{
+"scan": "PAN_sub-HML1229_v1",
+"ventricles_ml": 15.22,
+"brain_ml": 1206.5
+},
+{
+"scan": "PAN_sub-HML1230_v1",
+"ventricles_ml": 9.92,
+"brain_ml": 1568.5
+},
+{
+"scan": "PAN_sub-HML1233_v1",
+"ventricles_ml": 16.83,
+"brain_ml": 1475.9
+},
+{
+"scan": "PAN_sub-HML1240_v1",
+"ventricles_ml": 38.95,
+"brain_ml": 1459.8
+},
+{
+"scan": "PAN_sub-HML1241_v1",
+"ventricles_ml": 11.97,
+"brain_ml": 1387.1
+},
+{
+"scan": "PAN_sub-HML1242_v1",
+"ventricles_ml": 12.14,
+"brain_ml": 1304.7
+},
+{
+"scan": "PAN_sub-HML1243_v1",
+"ventricles_ml": 23.43,
+"brain_ml": 1296.0
+},
+{
+"scan": "PAN_sub-HML1244_v1",
+"ventricles_ml": 28.72,
+"brain_ml": 1789.9
+},
+{
+"scan": "PAN_sub-HML1260_v1",
+"ventricles_ml": 13.53,
+"brain_ml": 1343.9
+},
+{
+"scan": "PAN_sub-HML1265_v1",
+"ventricles_ml": 11.39,
+"brain_ml": 1411.6
+},
+{
+"scan": "PAN_sub-HML1277_v1",
+"ventricles_ml": 18.62,
+"brain_ml": 1283.4
+},
+{
+"scan": "PAN_sub-HML1279_v1",
+"ventricles_ml": 21.18,
+"brain_ml": 1500.8
+},
+{
+"scan": "PAN_sub-HML1281_v1",
+"ventricles_ml": 43.63,
+"brain_ml": 1403.5
+},
+{
+"scan": "PAN_sub-HML1284_v1",
+"ventricles_ml": 11.55,
+"brain_ml": 1302.0
+},
+{
+"scan": "PAN_sub-HML1285_v1",
+"ventricles_ml": 50.8,
+"brain_ml": 1522.4
+},
+{
+"scan": "PAN_sub-HML1288_v1",
+"ventricles_ml": 14.9,
+"brain_ml": 1414.1
+},
+{
+"scan": "PAN_sub-HML1297_v1",
+"ventricles_ml": 39.94,
+"brain_ml": 1497.5
+},
+{
+"scan": "PAN_sub-HML1301_v1",
+"ventricles_ml": 39.43,
+"brain_ml": 1565.5
+},
+{
+"scan": "PAN_sub-HML1302_v1",
+"ventricles_ml": 24.77,
+"brain_ml": 1417.7
+},
+{
+"scan": "PAN_sub-HML1309_v1",
+"ventricles_ml": 16.88,
+"brain_ml": 1478.0
+},
+{
+"scan": "PAN_sub-HML1313_v1",
+"ventricles_ml": 25.25,
+"brain_ml": 1633.0
+},
+{
+"scan": "PAN_sub-HML1317_v1",
+"ventricles_ml": 12.73,
+"brain_ml": 1384.6
+},
+{
+"scan": "PAN_sub-HML1319_v1",
+"ventricles_ml": 29.38,
+"brain_ml": 1739.6
+},
+{
+"scan": "PAN_sub-HML1327_v1",
+"ventricles_ml": 26.51,
+"brain_ml": 1587.7
+},
+{
+"scan": "PAN_sub-HML1329_v1",
+"ventricles_ml": 53.96,
+"brain_ml": 1471.9
+},
+{
+"scan": "PAN_sub-HML1331_v1",
+"ventricles_ml": 20.46,
+"brain_ml": 1418.0
+},
+{
+"scan": "PAN_sub-HML1334_v1",
+"ventricles_ml": 26.59,
+"brain_ml": 1661.0
+},
+{
+"scan": "PAN_sub-HML1340_v1",
+"ventricles_ml": 31.59,
+"brain_ml": 1550.6
+},
+{
+"scan": "PAN_sub-HML1341_v1",
+"ventricles_ml": 34.63,
+"brain_ml": 1392.7
+},
+{
+"scan": "PAN_sub-HML1348_v1",
+"ventricles_ml": 32.28,
+"brain_ml": 1537.6
+},
+{
+"scan": "PAN_sub-HML1358_v1",
+"ventricles_ml": 30.02,
+"brain_ml": 1584.0
+},
+{
+"scan": "PAN_sub-HML1363_v1",
+"ventricles_ml": 21.25,
+"brain_ml": 1532.9
+},
+{
+"scan": "PAN_sub-HML1376_v1",
+"ventricles_ml": 18.01,
+"brain_ml": 1614.6
+},
+{
+"scan": "PAN_sub-HML1378_v1",
+"ventricles_ml": 20.86,
+"brain_ml": 1335.0
+},
+{
+"scan": "PAN_sub-HML1383_v1",
+"ventricles_ml": 15.93,
+"brain_ml": 1471.0
+},
+{
+"scan": "PAN_sub-HML1385_v1",
+"ventricles_ml": 65.22,
+"brain_ml": 1422.7
+},
+{
+"scan": "PAN_sub-HML1389_v1",
+"ventricles_ml": 36.17,
+"brain_ml": 1715.5
+},
+{
+"scan": "PAN_sub-HML1393_v1",
+"ventricles_ml": 12.34,
+"brain_ml": 1443.0
+},
+{
+"scan": "PAN_sub-HML1398_v1",
+"ventricles_ml": 21.24,
+"brain_ml": 1483.2
+},
+{
+"scan": "PAN_sub-HML1401_v1",
+"ventricles_ml": 48.25,
+"brain_ml": 1589.9
+},
+{
+"scan": "PAN_sub-HML1403_v1",
+"ventricles_ml": 15.51,
+"brain_ml": 1562.4
+}
+]

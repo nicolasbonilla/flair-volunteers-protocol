@@ -1,0 +1,54 @@
+{
+ "NIMH under_50": {
+  "n": 73,
+  "race": {
+   "Asian": 10,
+   "White/Caucasian": 48,
+   "More than one race": 5,
+   "Black/African American": 8,
+   "Unknown": 2
+  },
+  "ethnicity": {
+   "Not Hispanic or Latino": 62,
+   "Hispanic or Latino": 11
+  }
+ },
+ "NIMH 50_or_more": {
+  "n": 12,
+  "race": {
+   "Black/African American": 1,
+   "White/Caucasian": 9,
+   "Asian": 2
+  },
+  "ethnicity": {
+   "Not Hispanic or Latino": 9,
+   "Hispanic or Latino": 1,
+   "Not answered": 2
+  }
+ },
+ "GRAND under_50": {
+  "n": 25,
+  "race": {
+   "White or Caucasian": 15,
+   "Asian": 1,
+   "Black or African American": 8,
+   "More than One Race": 1
+  },
+  "ethnicity": {
+   "Not Hispanic or Latino": 22,
+   "Hispanic or Latino": 3
+  }
+ },
+ "GRAND 50_or_more": {
+  "n": 78,
+  "race": {
+   "White or Caucasian": 51,
+   "Black or African American": 25,
+   "More than One Race": 2
+  },
+  "ethnicity": {
+   "Declined": 1,
+   "Not Hispanic or Latino": 77
+  }
+ }
+}
