@@ -20,9 +20,10 @@ infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a dia
 pip install numpy scipy statsmodels nibabel pytest
 python reproduce.py        # recomputes nine result files from the per-person rows and compares them with the stored ones
 python -m pytest code      # 111 tests of the region rules, the statistics and the pipeline, on artificial data
+python -m pytest posthoc   # 17 tests of the programs of posthoc/SCANNER_PLAN.md, on artificial data
 ```
 
-Neither command needs an image or a network connection.
+None of them needs an image or a network connection.
 
 ## Result rows
 
@@ -62,6 +63,7 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | `posthoc/POSTHOC_ZONES_2026-12-04.sha256` | The post hoc zone rule and its counts in the study data. |
 | `posthoc/CONFIRMATION_PLAN_v2_*.sha256` | The confirmation plan and its amendments 1 and 2, before any image analyzed under it was downloaded; amendment 3 (process only), before any outcome was read. One set named in the plan, 60 people with MS whose 2D images the author already had from another project, could not be processed and gave no count. |
 | `posthoc/CONFIRMATION_RESULTS_v2_*.sha256` | The confirmation results: the count of December 8, 2026, and its correction the same morning (`posthoc/CONFIRMATION_v2_NOTE_2026-12-08.md`). |
+| `posthoc/SCANNER_PLAN_2026-12-23.sha256` | The plan of one more analysis, the same 20 healthy people on several scanners (`posthoc/SCANNER_PLAN.md`), with the programs that count it and the list of scans. Written after the results of the study were known; timestamped before its images were downloaded, except the nine it names. |
 
 The analyses of December 23, 2026 were added after all results were known and have no earlier timestamp; the paper labels them post hoc,
 except the exploratory figures of protocol section 16 that an earlier draft had left out.
