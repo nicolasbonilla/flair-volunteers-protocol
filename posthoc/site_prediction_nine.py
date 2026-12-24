@@ -10,6 +10,7 @@ def nine(stockholm):
     """stockholm: {tool: {"k": people with the pattern, "n": completed scans}}"""
     out = {}
     for t, met in MET.items():
+        if t not in stockholm: continue          # posthoc/PLANS_CHANGE.md: in Stockholm, of the five tools, only FLAMeS was run
         m, n = (*met, stockholm[t]["k"]), (*N, stockholm[t]["n"]); out[t] = {"eight": fit(met, N), "nine": {**fit(m, n), "check": check(m, n)}}
     return {"groups": [*GROUPS, "Stockholm"], "stockholm": {t: [v["k"], v["n"]] for t, v in stockholm.items() if t in MET}, "result": out}
 

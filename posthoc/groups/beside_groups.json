@@ -1,0 +1,198 @@
+{
+ "Stockholm": {
+  "set_aside": [],
+  "of_them_with_the_outlines_on_the_brain": [],
+  "technical_failures": [],
+  "as_planned": {
+   "k": 35,
+   "n": 45,
+   "pct": 77.8,
+   "ci95": [
+    62.9,
+    88.8
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "each_mark_once": {
+   "k": 25,
+   "n": 45,
+   "pct": 55.6,
+   "ci95": [
+    40.0,
+    70.4
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "with_the_scans_set_aside": {
+   "k": 35,
+   "n": 45,
+   "pct": 77.8,
+   "ci95": [
+    62.9,
+    88.8
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "contact_within_1_mm": {
+   "k": 37,
+   "n": 45,
+   "pct": 82.2,
+   "ci95": [
+    67.9,
+    92.0
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "same_scanner_model": {
+   "as_planned_with_28_of_32_at_NIMH": {
+    "p_holm_against_siemens_sites": 9.888482860930737e-09,
+    "p_holm_against_nimh": 0.37317123326610413,
+    "minus_siemens_sites": {
+     "points": 50.5,
+     "ci95": [
+      34.1,
+      62.5
+     ]
+    },
+    "minus_nimh": {
+     "points": -9.7,
+     "ci95": [
+      -25.7,
+      8.6
+     ]
+    },
+    "read": "On the scanner model of NIMH in another hospital, the proportion was again higher than at the three Siemens sites at the same ages; no difference from NIMH was shown.",
+    "against": {
+     "three_siemens_sites": [
+      33,
+      121
+     ],
+     "NIMH": [
+      28,
+      32
+     ]
+    }
+   },
+   "with_the_scans_set_aside": {
+    "p_holm_against_siemens_sites": 9.888482860930737e-09,
+    "p_holm_against_nimh": 0.37317123326610413,
+    "minus_siemens_sites": {
+     "points": 50.5,
+     "ci95": [
+      34.1,
+      62.5
+     ]
+    },
+    "minus_nimh": {
+     "points": -9.7,
+     "ci95": [
+      -25.7,
+      8.6
+     ]
+    },
+    "read": "On the scanner model of NIMH in another hospital, the proportion was again higher than at the three Siemens sites at the same ages; no difference from NIMH was shown.",
+    "against": {
+     "three_siemens_sites": [
+      33,
+      121
+     ],
+     "NIMH": [
+      28,
+      32
+     ]
+    }
+   },
+   "contact_within_1_mm": {
+    "p_holm_against_siemens_sites": 4.267777582920257e-09,
+    "p_holm_against_nimh": 0.75133209157428,
+    "minus_siemens_sites": {
+     "points": 51.6,
+     "ci95": [
+      35.5,
+      63.0
+     ]
+    },
+    "minus_nimh": {
+     "points": -5.3,
+     "ci95": [
+      -20.8,
+      12.5
+     ]
+    },
+    "read": "On the scanner model of NIMH in another hospital, the proportion was again higher than at the three Siemens sites at the same ages; no difference from NIMH was shown.",
+    "against": {
+     "three_siemens_sites": [
+      37,
+      121
+     ],
+     "NIMH": [
+      28,
+      32
+     ]
+    }
+   }
+  }
+ },
+ "Bonn epilepsy": {
+  "set_aside": [
+   "G_BonnEpilepsy_sub-00014_v1",
+   "G_BonnEpilepsy_sub-00078_v1",
+   "G_BonnEpilepsy_sub-00087_v1",
+   "G_BonnEpilepsy_sub-00098_v1",
+   "G_BonnEpilepsy_sub-00103_v1"
+  ],
+  "of_them_with_the_outlines_on_the_brain": [
+   "G_BonnEpilepsy_sub-00014_v1",
+   "G_BonnEpilepsy_sub-00078_v1",
+   "G_BonnEpilepsy_sub-00087_v1",
+   "G_BonnEpilepsy_sub-00098_v1",
+   "G_BonnEpilepsy_sub-00103_v1"
+  ],
+  "technical_failures": [],
+  "as_planned": {
+   "k": 24,
+   "n": 53,
+   "pct": 45.3,
+   "ci95": [
+    31.6,
+    59.6
+   ],
+   "failed": 5,
+   "reading": "above the margin",
+   "bounds_pct": [
+    41.4,
+    50.0
+   ]
+  },
+  "each_mark_once": {
+   "k": 22,
+   "n": 53,
+   "pct": 41.5,
+   "ci95": [
+    28.1,
+    55.9
+   ],
+   "failed": 5,
+   "reading": "above the margin",
+   "bounds_pct": [
+    37.9,
+    46.6
+   ]
+  },
+  "with_the_scans_set_aside": {
+   "k": 26,
+   "n": 58,
+   "pct": 44.8,
+   "ci95": [
+    31.7,
+    58.5
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  }
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "not_run": [
+  "LST-AI:posthoc/PLANS_CHANGE.md",
+  "MindGlide:posthoc/PLANS_CHANGE.md",
+  "WMH-SynthSeg:posthoc/PLANS_CHANGE.md",
+  "SAMSEG:posthoc/PLANS_CHANGE.md"
+ ],
+ "Stockholm": {
+  "people": 45,
+  "tools": {
+   "FLAMeS": {
+    "k": 35,
+    "n": 45,
+    "pct": 77.8,
+    "ci95": [
+     62.9,
+     88.8
+    ],
+    "failed": 0,
+    "reading": "above the margin"
+   }
+  },
+  "one_region_per_mark": {
+   "k": 34,
+   "n": 45,
+   "pct": 75.6,
+   "ci95": [
+    60.5,
+    87.1
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "zone_rule": {
+   "k": 1,
+   "n": 45,
+   "pct": 2.2,
+   "ci95": [
+    0.1,
+    11.8
+   ],
+   "failed": 0,
+   "reading": "below the margin"
+  },
+  "size_15_mm": {
+   "k": 18,
+   "n": 45,
+   "pct": 40.0,
+   "ci95": [
+    25.7,
+    55.7
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "marks": {
+   "mean_per_person": 4.0,
+   "median_volume_ml": 0.575,
+   "empty_maps": 1
+  },
+  "same_scanner_model": {
+   "p_holm_against_siemens_sites": 9.888482860930737e-09,
+   "p_holm_against_nimh": 0.544806182498585,
+   "minus_siemens_sites": {
+    "points": 50.5,
+    "ci95": [
+     34.1,
+     62.5
+    ]
+   },
+   "minus_nimh": {
+    "points": -7.9,
+    "ci95": [
+     -24.4,
+     11.8
+    ]
+   },
+   "read": "On the scanner model of NIMH in another hospital, the proportion was again higher than at the three Siemens sites at the same ages; no difference from NIMH was shown."
+  }
+ },
+ "Bonn epilepsy": {
+  "people": 58,
+  "tools": {
+   "FLAMeS": {
+    "k": 24,
+    "n": 53,
+    "pct": 45.3,
+    "ci95": [
+     31.6,
+     59.6
+    ],
+    "failed": 5,
+    "reading": "above the margin",
+    "bounds_pct": [
+     41.4,
+     50.0
+    ]
+   }
+  },
+  "one_region_per_mark": {
+   "k": 24,
+   "n": 53,
+   "pct": 45.3,
+   "ci95": [
+    31.6,
+    59.6
+   ],
+   "failed": 5,
+   "reading": "above the margin",
+   "bounds_pct": [
+    41.4,
+    50.0
+   ]
+  },
+  "zone_rule": {
+   "k": 10,
+   "n": 53,
+   "pct": 18.9,
+   "ci95": [
+    9.4,
+    32.0
+   ],
+   "failed": 5,
+   "reading": "inconclusive",
+   "bounds_pct": [
+    17.2,
+    25.9
+   ]
+  },
+  "size_15_mm": {
+   "k": 5,
+   "n": 53,
+   "pct": 9.4,
+   "ci95": [
+    3.1,
+    20.7
+   ],
+   "failed": 5,
+   "reading": "inconclusive",
+   "bounds_pct": [
+    8.6,
+    17.2
+   ]
+  },
+  "marks": {
+   "mean_per_person": 4.9,
+   "median_volume_ml": 0.197,
+   "empty_maps": 2
+  },
+  "without_the_drawn_lesion": {
+   "k": 20,
+   "n": 53,
+   "pct": 37.7,
+   "ci95": [
+    24.8,
+    52.1
+   ],
+   "failed": 5,
+   "reading": "above the margin",
+   "bounds_pct": [
+    34.5,
+    43.1
+   ]
+  },
+  "marks_on_the_drawn_lesion": {
+   "people": 24,
+   "marks": 41
+  },
+  "protocol_of_the_controls": {
+   "every_mark": {
+    "k": 11,
+    "n": 31,
+    "pct": 35.5,
+    "ci95": [
+     19.2,
+     54.6
+    ],
+    "failed": 3,
+    "reading": "above the margin",
+    "bounds_pct": [
+     32.4,
+     41.2
+    ]
+   },
+   "without_the_drawn_lesion": {
+    "k": 8,
+    "n": 31,
+    "pct": 25.8,
+    "ci95": [
+     11.9,
+     44.6
+    ],
+    "failed": 3,
+    "reading": "inconclusive",
+    "bounds_pct": [
+     23.5,
+     32.4
+    ]
+   },
+   "minus_the_controls": {
+    "points": -22.9,
+    "ci95": [
+     -39.3,
+     -2.3
+    ]
+   }
+  },
+  "other_protocol": {
+   "every_mark": {
+    "k": 13,
+    "n": 22,
+    "pct": 59.1,
+    "ci95": [
+     36.4,
+     79.3
+    ],
+    "failed": 2,
+    "reading": "above the margin",
+    "bounds_pct": [
+     54.2,
+     62.5
+    ]
+   },
+   "without_the_drawn_lesion": {
+    "k": 12,
+    "n": 22,
+    "pct": 54.5,
+    "ci95": [
+     32.2,
+     75.6
+    ],
+    "failed": 2,
+    "reading": "above the margin",
+    "bounds_pct": [
+     50.0,
+     58.3
+    ]
+   }
+  },
+  "clinical_reading_without_pathology": {
+   "every_mark": {
+    "k": 2,
+    "n": 5,
+    "pct": 40.0,
+    "ci95": [
+     5.3,
+     85.3
+    ],
+    "failed": 0,
+    "reading": "inconclusive"
+   },
+   "without_the_drawn_lesion": {
+    "k": 2,
+    "n": 5,
+    "pct": 40.0,
+    "ci95": [
+     5.3,
+     85.3
+    ],
+    "failed": 0,
+    "reading": "inconclusive"
+   }
+  },
+  "read": "The excess is not limited to healthy volunteers: it was also found in people examined for epilepsy, without the marks on their own lesion."
+ }
+}

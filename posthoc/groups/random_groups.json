@@ -1,0 +1,32 @@
+{
+ "Stockholm": {
+  "people": 45,
+  "failed": 0,
+  "marks": 178,
+  "marks_in_the_two_zones_pct": 65.7,
+  "as_produced": 35,
+  "as_produced_pct": 77.8,
+  "zone_rule": 1,
+  "zone_rule_pct": 2.2,
+  "at_random_mean_pct": 26.4,
+  "at_random_p2.5_p97.5": [
+   17.8,
+   35.6
+  ]
+ },
+ "Bonn epilepsy": {
+  "people": 53,
+  "failed": 5,
+  "marks": 259,
+  "marks_in_the_two_zones_pct": 44.4,
+  "as_produced": 24,
+  "as_produced_pct": 45.3,
+  "zone_rule": 10,
+  "zone_rule_pct": 18.9,
+  "at_random_mean_pct": 27.0,
+  "at_random_p2.5_p97.5": [
+   20.8,
+   34.0
+  ]
+ }
+}

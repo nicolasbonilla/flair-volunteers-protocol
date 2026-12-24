@@ -1,0 +1,57 @@
+{
+ "groups": [
+  "Leipzig <50",
+  "NIMH <50",
+  "GRAND <50",
+  "Bonn",
+  "ds004712",
+  "ds004332",
+  "ds004958",
+  "Cornell controls",
+  "Stockholm"
+ ],
+ "stockholm": {
+  "FLAMeS": [
+   35,
+   45
+  ]
+ },
+ "result": {
+  "FLAMeS": {
+   "eight": {
+    "sites": 8,
+    "typical_site_pct": 25.6,
+    "ci95": [
+     8.9,
+     55.0
+    ],
+    "tau_logit": 1.61,
+    "prediction95_new_site": [
+     0.5,
+     96.0
+    ]
+   },
+   "nine": {
+    "sites": 9,
+    "typical_site_pct": 31.4,
+    "ci95": [
+     12.0,
+     60.6
+    ],
+    "tau_logit": 1.67,
+    "prediction95_new_site": [
+     0.7,
+     96.8
+    ],
+    "check": {
+     "typical_site_pct": 38.4,
+     "tau_logit": 1.27,
+     "prediction95_new_site": [
+      2.4,
+      94.0
+     ]
+    }
+   }
+  }
+ }
+}
