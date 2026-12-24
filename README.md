@@ -20,7 +20,7 @@ infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a dia
 pip install numpy scipy statsmodels nibabel pytest
 python reproduce.py        # recomputes nine result files from the per-person rows and compares them with the stored ones
 python -m pytest code      # 111 tests of the region rules, the statistics and the pipeline, on artificial data
-python -m pytest posthoc   # 17 tests of the programs of posthoc/SCANNER_PLAN.md, on artificial data
+python -m pytest posthoc   # 56 tests of the programs of the plans in posthoc/, on artificial data
 ```
 
 None of them needs an image or a network connection.
@@ -67,6 +67,9 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | `posthoc/figure_scanners.py` | The figure of that plan and the rule for which person is shown with images, written before those images were downloaded. |
 | `posthoc/SCANNER_NOTE_2026-12-23.sha256` | A note to that plan (`posthoc/SCANNER_NOTE.md`): one more count, in the participants of the ages of the students read by physicians in MRi-Share, on the same scanner model. Written and timestamped before the images of the plan were downloaded. |
 | `posthoc/SCANNER_NOTE_2_2026-12-23.sha256` | A second note to that plan (`posthoc/SCANNER_NOTE_2.md`): three descriptions without a test (pairs of sessions whose decisions differ, LST-AI on the scanner model of its training images, FLAIR contrast) and their programs. Written and timestamped before the images of the plan were downloaded. |
+| `posthoc/SCANNER_NOTE_3_2026-12-23.sha256` | A third note to that plan (`posthoc/SCANNER_NOTE_3.md`): the check of the installation of the five tools on free machines, before any result of the plan. |
+| `posthoc/GROUPS_PLAN_2026-12-23.sha256` | A second plan (`posthoc/GROUPS_PLAN.md`): healthy adults of Stockholm, people with epilepsy of Bonn, regions drawn by experts as normal and as lesion in people with MS, and a tool released in 2026, with their programs and work lists. Timestamped before any of its images was downloaded, except those it names. |
+| `posthoc/PLANS_NOTE_2026-12-24.sha256` | A note to both plans (`posthoc/PLANS_NOTE.md`), written after two critical readings of the draft and before any result of either plan was seen: counts given next to the planned ones (each mark counted once, scans set aside by the registration check, another scanner against a repeat, the place of the marks, contact in millimeters) and one correction, with their programs. |
 
 The analyses of December 23, 2026 were added after all results were known and have no earlier timestamp; the paper labels them post hoc,
 except the exploratory figures of protocol section 16 that an earlier draft had left out.
