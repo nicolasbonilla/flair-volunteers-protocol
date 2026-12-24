@@ -18,7 +18,7 @@ elif que in ("estocolmo", "bonn", "espejo", "lst", "iran"):
     fichero = {"espejo": "mirroring", "lst": "newer_tool"}.get(que, "groups"); filas = [l.rstrip("\r\n").split("\t")[:5] for l in open(P / f"worklists/{fichero}.tsv", encoding="utf-8") if l.strip()] if que != "iran" else [[i] for i in range(100)]
     if que in ("estocolmo", "bonn"): filas = [f for f in filas if f[0].startswith({"estocolmo": "G_Stockholm_", "bonn": "G_BonnEpilepsy_"}[que])]; assert len(filas) == {"estocolmo": 45, "bonn": 58}[que]
     if que == "lst": usadas = {r["scan_id"] for r in csv.DictReader(open(P / "worklists/newer_tool.csv", encoding="utf-8")) if r["analyzed"] == "1"}; filas = [f for f in filas if f[0] in usadas]; assert len(filas) == 147
-    letra = {"estocolmo": "s", "bonn": "e", "espejo": "m", "lst": "l", "iran": "i"}[que] + ("" if que in ("espejo", "lst", "iran") else letra); solo = {"espejo": ["FLAMeS"], "lst": ["LST-AI"], "iran": ["FLAMeS", "MindGlide", "WMH-SynthSeg"]}.get(que, solo)
+    letra = {"estocolmo": "s", "bonn": "e", "espejo": "m", "lst": "l", "iran": "i"}[que] + ("" if que in ("espejo", "lst", "iran") else letra); solo = {"espejo": ["FLAMeS"], "lst": ["LST-AI"], "iran": solo if any(a.startswith("solo=") for a in sys.argv[3:]) else ["FLAMeS", "MindGlide", "WMH-SynthSeg"]}.get(que, solo)
 else:
     aprobado = json.load(open(P / "posthoc/scanners_approval.json", encoding="utf-8"))          # lo escribe la publicacion del plan: sin aprobacion y sello no se baja nada
     assert aprobado["plan_sha256"] and aprobado["timestamp_utc"] and aprobado["approved_in_chat"]

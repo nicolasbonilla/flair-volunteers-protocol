@@ -4,31 +4,19 @@ import json, re, subprocess, sys, time
 from pathlib import Path
 H = Path(__file__).parent; F = H / "cola_estado.json"; MIOS = 4; HORAS = float(sys.argv[1]) if len(sys.argv) > 1 else 100
 E = json.loads(F.read_text(encoding="utf-8")) if F.exists() else {"vivos": {}, "preparados": [], "errores": {}, "terminados": {}}
-ETAPAS = [
-          ("lote.py", "primarias", "flames", "8"),
-          ("etiquetas_ms.py", "etiquetas"),
+ETAPAS = [          # order of 2026-12-24, 21:15; the runs that posthoc/PLANS_CHANGE.md removes are no longer here
           ("tls.py", "mslesseg", "53"),
-          ("lote.py", "estocolmo", "flames", "9"),
           ("lote.py", "bonn", "flames", "10"),
-          ("lote.py", "estocolmo", "otros", "15"),
-          ("lote.py", "bonn", "otros", "15"),
-          ("lote.py", "estocolmo", "samseg", "15"),
-          ("lote.py", "bonn", "samseg", "20"),
-          ("lote.py", "resto", "flames", "9"),
           ("tls.py", "estudio", "33"),
+          ("lote.py", "lst", "otros", "40"),
           ("tls.py", "primarias", "33"),
           ("tls.py", "grupos", "33"),
+          ("lote.py", "resto", "flames", "9"),
+          ("lote.py", "espejo", "flames", "3"),
           ("lote.py", "primarias", "otros", "16"),
           ("lote.py", "primarias", "samseg", "20"),
-          ("lote.py", "resto", "otros", "16"),
-          ("lote.py", "resto", "samseg", "20"),
-          ("lote.py", "mr750", "flames", "9"),
-          ("tls.py", "resto", "33"),
-          ("lote.py", "lst", "otros", "40"),
-          ("lote.py", "iran", "flames", "15"),
-          ("tls.py", "iran", "50"),
-          ("lote.py", "espejo", "flames", "3"),
-          ]          # orden del 24-dic a las 12:25: primero lo que completa las partes A y B
+          ("lote.py", "iran", "flames", "30", "solo=FLAMeS"),
+          ]
 def di(*x): print(time.strftime("%d %H:%M"), *x, flush=True)
 def guarda(): F.write_text(json.dumps(E, indent=1), encoding="utf-8")
 def tls_vale():

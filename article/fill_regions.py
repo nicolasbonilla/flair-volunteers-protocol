@@ -7,11 +7,12 @@ import re
 import sys
 from pathlib import Path
 
-SAME = {"REGION: SUPPLEMENT METHODS", "REGION: SUPPLEMENT", "LABELS: SUPPLEMENT METHODS", "LABELS: SUPPLEMENT"}
+SAME = {"REGION: SUPPLEMENT METHODS", "REGION: SUPPLEMENT FIGURE", "REGION: SUPPLEMENT", "LABELS: SUPPLEMENT METHODS", "LABELS: SUPPLEMENT"}
 NOT_FINISHED = {"REGION: METHODS": "", "REGION: RESULTS": "", "REGION: ABSTRACT": "", "REGION: CONCLUSION": "",
                 "REGION: LIMITS": "Regions were assigned by software and not compared with a human reading; a check by the author was planned and not finished.",
                 "REGION: SUPPLEMENT METHODS": "On December 24, 2026, after the results were known, a plan was timestamped and published in which the author assigns the regions again (posthoc/REGION_CHECK_PLAN.md). The check was not finished when this article was sent.",
-                "REGION: SUPPLEMENT": ""}
+                "REGION: SUPPLEMENT FIGURE": "", "REGION: SUPPLEMENT": ""}
+FIGURE = "Supplementary Fig. 4 shows the view with which each practice component opened."
 
 
 def fill(t, texts, name):
@@ -34,6 +35,8 @@ if __name__ == "__main__":
     if "--not-finished" in sys.argv:
         assert not any(k.startswith("REGION") for k in texts)
         texts |= NOT_FINISHED
+    elif any(k.startswith("REGION") for k in texts):
+        texts["REGION: SUPPLEMENT FIGURE"] = FIGURE
     for name in ("manuscript.md", "supplement_text.md"):
         old = (folder / name).read_text(encoding="utf-8")
         new, n, left = fill(old, texts, name)
