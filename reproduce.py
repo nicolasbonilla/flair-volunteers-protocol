@@ -14,6 +14,7 @@ STEPS = {
     "results/posthoc_2026-12-23.json": "code/posthoc_2026_12_23.py {out}",
     "results/set_aside_scans.json": "code/set_aside_scans.py {out}",
     "results/brightness.json": "code/brightness.py {out}",
+    "results/confirmation_two_runs.json": "posthoc/compare_runs.py posthoc/conf2_run1 posthoc/conf2 {out}",
     "results/prespecified_extra.json": "code/prespecified_extra.py",                # writes in place: run on a copy
 }
 

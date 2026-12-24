@@ -1,0 +1,144 @@
+{
+ "scans_in_the_first_run": 116,
+ "scans_only_in_the_counted_run": [
+  "CH2_Cornell_sub-9001_v1",
+  "CH2_Cornell_sub-9004_v1",
+  "CH2_Cornell_sub-9008_v1",
+  "CH2_FSM_sub-fsm50ww_v1",
+  "CM_Cornell_sub-0040_v1",
+  "CM_Cornell_sub-0106_v1",
+  "CM_Cornell_sub-0241_v1",
+  "CM_Cornell_sub-0422_v1",
+  "CM_Cornell_sub-0571_v1",
+  "CM_Cornell_sub-0620_v1",
+  "CM_Cornell_sub-0623_v1",
+  "CM_Cornell_sub-0655_v1",
+  "CM_Cornell_sub-0708_v1",
+  "CM_Cornell_sub-0858_v1",
+  "CM_Cornell_sub-0896_v1",
+  "CM_Cornell_sub-1231_v1",
+  "CM_Cornell_sub-1567_v1",
+  "CM_Cornell_sub-1985_v1",
+  "CM_Cornell_sub-2063_v1",
+  "CM_Cornell_sub-2449_v1",
+  "CM_Cornell_sub-3188_v1",
+  "CM_Cornell_sub-3801_v1",
+  "CM_Cornell_sub-5000_v1"
+ ],
+ "tools": {
+  "FLAMeS": {
+   "scans": 116,
+   "failed_in_both": 11,
+   "status_differs": [],
+   "completed_in_both": 105,
+   "whole_row_the_same": 105,
+   "decision_differs": [],
+   "pattern": {
+    "Bonn controls": {
+     "first_run": 37,
+     "counted_run": 37,
+     "scans": 76
+    },
+    "other controls": {
+     "first_run": 3,
+     "counted_run": 3,
+     "scans": 28
+    },
+    "people with MS (Cornell)": {
+     "first_run": 1,
+     "counted_run": 1,
+     "scans": 1
+    }
+   }
+  },
+  "LST-AI": {
+   "scans": 115,
+   "failed_in_both": 11,
+   "status_differs": [],
+   "completed_in_both": 104,
+   "whole_row_the_same": 7,
+   "decision_differs": [
+    "CH2_Cornell_sub-9003_v1",
+    "CH_Bonn_sub-00029_v1",
+    "CH_Bonn_sub-00036_v1",
+    "CH_Bonn_sub-00037_v1",
+    "CH_Bonn_sub-00042_v1",
+    "CH_Bonn_sub-00096_v1",
+    "CH_Bonn_sub-00154_v1",
+    "CH_Bonn_sub-00167_v1"
+   ],
+   "pattern": {
+    "Bonn controls": {
+     "first_run": 33,
+     "counted_run": 34,
+     "scans": 76
+    },
+    "other controls": {
+     "first_run": 7,
+     "counted_run": 8,
+     "scans": 28
+    }
+   }
+  },
+  "MindGlide": {
+   "scans": 115,
+   "failed_in_both": 11,
+   "status_differs": [],
+   "completed_in_both": 104,
+   "whole_row_the_same": 104,
+   "decision_differs": [],
+   "pattern": {
+    "Bonn controls": {
+     "first_run": 28,
+     "counted_run": 28,
+     "scans": 76
+    },
+    "other controls": {
+     "first_run": 17,
+     "counted_run": 17,
+     "scans": 28
+    }
+   }
+  },
+  "WMH-SynthSeg": {
+   "scans": 115,
+   "failed_in_both": 11,
+   "status_differs": [],
+   "completed_in_both": 104,
+   "whole_row_the_same": 104,
+   "decision_differs": [],
+   "pattern": {
+    "Bonn controls": {
+     "first_run": 74,
+     "counted_run": 74,
+     "scans": 76
+    },
+    "other controls": {
+     "first_run": 24,
+     "counted_run": 24,
+     "scans": 28
+    }
+   }
+  },
+  "SAMSEG": {
+   "scans": 115,
+   "failed_in_both": 11,
+   "status_differs": [],
+   "completed_in_both": 104,
+   "whole_row_the_same": 104,
+   "decision_differs": [],
+   "pattern": {
+    "Bonn controls": {
+     "first_run": 8,
+     "counted_run": 8,
+     "scans": 76
+    },
+    "other controls": {
+     "first_run": 5,
+     "counted_run": 5,
+     "scans": 28
+    }
+   }
+  }
+ }
+}
