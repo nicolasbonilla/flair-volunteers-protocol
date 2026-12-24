@@ -15,14 +15,21 @@ The protocol is [`work/PROTOCOL_v6.md`](work/PROTOCOL_v6.md). It asks how often 
 tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places marks in at least two of the periventricular, juxtacortical and
 infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a diagnostic study and makes no clinical recommendation.
 
+The question came from the author's own research software for MRI in multiple sclerosis, [MSTool-AI](https://www.mstool-ai.com), whose unreviewed maps met the
+criterion in healthy volunteers. MSTool-AI now assesses the criterion only after a reader has confirmed the map, and it labels the marks in the two zones studied here. The
+author has an interest in it; it produced no estimate of the study, and it is not approved for clinical use.
+
+**To run the same check at your own site,** with your scanner, your protocol, and your program, see [`site_check/README.md`](site_check/README.md).
+
 ## Recompute the results
 
 ```
 pip install -r requirements.txt      # the versions with which the stored files were computed
 python reproduce.py        # recomputes the result files from the per-person rows and compares them with the stored ones
 python -m pytest code      # tests of the region rules, the statistics and the pipeline, on artificial data
-python -m pytest posthoc   # tests of the programs of the two plans of December 23, 2026, on artificial data
-python -m pytest article   # tests of the sentences written before the results of those plans
+python -m pytest posthoc   # tests of the programs of the two plans of December 23, 2026, and of the two checks of the regions, on artificial data
+python -m pytest article   # tests of the sentences written before the results of those plans and of that check
+python -m pytest site_check  # tests of the program that repeats the check at another site, on artificial heads
 ```
 
 None of them needs an image or a network connection. `cloud/kaggle/` holds the programs that ran on free machines for the two plans of
@@ -85,6 +92,8 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | `posthoc/TEXT_BEFORE_SCANNER_RESULT_2026-12-24.sha256` | The article, its supplement, its tables, and its letter as they were before the count of the scanner plan was opened. The texts themselves are not in this repository. |
 | `posthoc/SCANNER_RESULTS_PRIMARY_2026-12-24.sha256` | The rows of the 80 scans of the primary set of the scanner plan and their count with FLAMeS, made once on December 24, 2026, at 10:08 UTC. It also gives, on these 80 scans, the FLAMeS rules and the variances that the plan places among the secondary analyses. |
 | `posthoc/SCANNER_RESULTS_STUDENTS_2026-12-24.sha256` | The count of `posthoc/SCANNER_NOTE.md` (participants aged 19 to 30 years), made once from the same rows on December 24, 2026, at 11:43 UTC. |
+| `posthoc/REGION_CHECK_2026-12-24.sha256` | The plan of a check of the regions given by the software (`posthoc/REGION_CHECK_PLAN.md`): the author, who is not a physician and knew the results, assigns them again, mark by mark, without seeing them. Written after the results of the study were known; timestamped before any mark was shown for it. It covers the programs, their tests, the sentences for each possible result (`article/region_text.py`), and the order of the marks (`region_check_order.csv`), which is published with the answers because it says to which person each mark belongs. |
+| `posthoc/REGION_LABELS_2026-12-24.sha256` | The plan of a second check of the regions (`posthoc/REGION_LABELS_PLAN.md`), without a reader: the regions of every mark are assigned again with the complete anatomical labels of WMH-SynthSeg, drawn on the FLAIR image itself, and of SAMSEG. Written after the results of the study were known; timestamped before any of these regions was looked at. It covers the programs, their tests, and the sentences for each possible result (`article/region_labels_text.py`). |
 
 The analyses of December 23 and 24, 2026 that no plan names were added after the results of the study were known and have no earlier
 timestamp; the paper labels them post hoc, except the exploratory figures of protocol section 16 that an earlier draft had left out.
