@@ -7,23 +7,26 @@ downloaded** (those of 30 people set aside for development had been, 13 minutes 
 and the record of every later change. No MRI scan is redistributed here: all scans come from open data sets named in the protocol.
 `posthoc/images/` holds pictures of three slices of five of them (CC0), made to see where FLAMeS marks lay before the zone rule was written.
 
-The report is "Unreviewed Automated Multiple Sclerosis Lesion Maps Often Place Healthy Adults in the Brain Dissemination-in-Space
-Pattern", a manuscript that has not been peer reviewed.
+The report is "Unreviewed automated lesion segmentation and the 2024 McDonald criteria for multiple sclerosis: dissemination in space in
+healthy adults", a manuscript that has not been peer reviewed. Tables and figures are named below as in that report; the files written
+before December 24, 2026 name those of earlier drafts.
 
 The protocol is [`work/PROTOCOL_v6.md`](work/PROTOCOL_v6.md). It asks how often the unreviewed output of five public lesion-segmentation
-tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places lesions in at least two of the periventricular, juxtacortical and
+tools (FLAMeS, LST-AI, MindGlide, WMH-SynthSeg, SAMSEG) places marks in at least two of the periventricular, juxtacortical and
 infratentorial regions in adult volunteers imaged with 3D FLAIR. It is not a diagnostic study and makes no clinical recommendation.
 
 ## Recompute the results
 
 ```
-pip install numpy scipy statsmodels nibabel pytest
-python reproduce.py        # recomputes ten result files from the per-person rows and compares them with the stored ones
-python -m pytest code      # 111 tests of the region rules, the statistics and the pipeline, on artificial data
-python -m pytest posthoc   # 56 tests of the programs of the plans in posthoc/, on artificial data
+pip install -r requirements.txt      # the versions with which the stored files were computed
+python reproduce.py        # recomputes the result files from the per-person rows and compares them with the stored ones
+python -m pytest code      # tests of the region rules, the statistics and the pipeline, on artificial data
+python -m pytest posthoc   # tests of the programs of the two plans of December 23, 2026, on artificial data
+python -m pytest article   # tests of the sentences written before the results of those plans
 ```
 
-None of them needs an image or a network connection.
+None of them needs an image or a network connection. `cloud/kaggle/` holds the programs that ran on free machines for the two plans of
+December 23, with a description, and lists every package of the environment in which FLAMeS ran.
 
 ## Result rows
 
@@ -31,22 +34,30 @@ None of them needs an image or a network connection.
 |---|---|---|
 | `results/decisions.csv` | scan and tool: status, pattern, regions, component counts, volume | Table 2, main outcomes |
 | `results/exploratory/rows/` | scan and tool: pattern at each minimum lesion size; new components between visits | protocol section 16 |
-| `results/lst3_rows.jsonl` | scan and LST-AI run (three runs) | run-to-run variation |
-| `posthoc/young.jsonl`, `posthoc/ms.jsonl` | scan and tool: pattern with and without the two periventricular zones | Table 3, study data |
-| `posthoc/young_pos.jsonl`, `posthoc/ms_pos.jsonl` | scan: position, distance, size and region of every component of at least 3 mm | Figure 3 |
-| `posthoc/conf2/` | scan and tool: the confirmation data sets | Table 3, confirmation |
-| `results/set_aside_rows.json`, `results/ventricle_volumes.json` | scan: what the 18 scans set aside by the registration check gave, and the ventricle volume of every scan | eMethods, registration check |
-| `results/brightness_healthy.json`, `results/brightness_ms.json` | component of at least 3 mm: brightness against the unmarked white matter, size, regions, zone | eTables 2 and 14 |
+| `results/lst3_rows.jsonl` | scan and LST-AI run (three runs) | run-to-run variation (Supplementary Table 3) |
+| `posthoc/young.jsonl`, `posthoc/ms.jsonl` | scan and tool: pattern with and without the two periventricular zones | Fig. 4, Supplementary Tables 8 and 19, study data |
+| `posthoc/young_pos.jsonl`, `posthoc/ms_pos.jsonl` | scan: position, distance, size and region of every component of at least 3 mm | Fig. 3 |
+| `posthoc/conf2/` | scan and tool: the independent data (called confirmation in the plans and in the code) | Fig. 4, Supplementary Tables 9 and 19 |
+| `posthoc/conf2_run1/` | scan and tool: a run of the same data on December 5 and 6 that was cut short and never counted | `posthoc/CONFIRMATION_v2_NOTE_2026-12-24.md` |
+| `results/set_aside_rows.json`, `results/ventricle_volumes.json` | scan: what the 18 scans set aside by the registration check gave, and the ventricle volume of every scan | Supplementary Methods, registration check |
+| `results/brightness_healthy.json`, `results/brightness_ms.json` | component of at least 3 mm: brightness against the unmarked white matter, size, regions, zone | Supplementary Table 14 |
 | `posthoc/app_equivalence/` | scan: components whose zone differs between the software and the study code | software check |
+| `posthoc/scanners_primary/` | scan: the 80 scans of the primary analysis, FLAMeS (decisions, zone rule, minimum size, FLAIR contrast, marks), and their count | `posthoc/SCANNER_PLAN.md`, primary analysis |
+| `posthoc/scanners_primary/outlines/` | picture: the ventricles and the cortex outlined on the FLAIR image (three levels) of each scan that failed the registration check, viewed without the marks and before its decision was known; what was seen is in the `viewed_` file of the same folder (`on`: the outlines lie on the ventricles) | `posthoc/PLANS_NOTE.md`, item 2 |
 
 The result files computed from them are `results/results.json`, `results/prespecified_extra.json`, `results/lst3_noise.json`,
 `results/exploratory/e_results.json`, `posthoc/conf2/CONFIRMATION_RESULTS_v2.json`, `posthoc/site_adjusted.json`,
-`results/posthoc_2026-12-23.json`, `results/set_aside_scans.json`, `results/brightness.json` and `results/confirmation_two_runs.json`.
+`results/posthoc_2026-12-23.json`, `results/set_aside_scans.json`, `results/brightness.json`, `results/confirmation_two_runs.json`,
+`results/random_exact.json` and `results/deep_gray.json`.
 
-Four more hold totals only and are computed from the providers' public participant tables, so their programs need the network:
+The programs in `posthoc/` also write `results/practical_questions.txt`, `results/site_prediction.json`, `results/volunteers.json`,
+`results/marks_known.json` (`marks_known_data.py`), `results/expert_normal.json`, and `results/contrast_groups.json` (`contrast_groups.py`, which reads the FLAIR
+images from OpenNeuro and needs the stored regions).
+
+Five more hold totals or need files of the providers, so their programs need the network: `results/review_counts.json` (`posthoc/review_counts.py`),
 `results/provider_screening.json` (people kept as healthy by their providers), `results/race_ethnicity.json`,
 `results/people_of_every_set.json` (age, sex and dates of every data set) and `results/pan_visit_interval.json`. The program of the same
-name in `code/` writes each one.
+name in `code/` writes each of these last four.
 
 `posthoc/app_equivalence/SUMMARY.md` gives 9,203 components because it was written on December 4 and includes data sets of the withdrawn
 confirmation (below). The paper counts 4,790, in its own data sets only: `study.jsonl`, `ms.jsonl`, `conf2-h.jsonl` and `conf2-m.jsonl`.
@@ -67,13 +78,16 @@ Each `.sha256` file lists the SHA-256 of the files it covers; the `.ots` file ne
 | `posthoc/figure_scanners.py` | The figure of that plan and the rule for which person is shown with images, written before those images were downloaded. |
 | `posthoc/SCANNER_NOTE_2026-12-23.sha256` | A note to that plan (`posthoc/SCANNER_NOTE.md`): one more count, in the participants of the ages of the students read by physicians in MRi-Share, on the same scanner model. Written and timestamped before the images of the plan were downloaded. |
 | `posthoc/SCANNER_NOTE_2_2026-12-23.sha256` | A second note to that plan (`posthoc/SCANNER_NOTE_2.md`): three descriptions without a test (pairs of sessions whose decisions differ, LST-AI on the scanner model of its training images, FLAIR contrast) and their programs. Written and timestamped before the images of the plan were downloaded. |
-| `posthoc/SCANNER_NOTE_3_2026-12-23.sha256` | A third note to that plan (`posthoc/SCANNER_NOTE_3.md`): the check of the installation of the five tools on free machines, before any result of the plan. |
-| `posthoc/GROUPS_PLAN_2026-12-23.sha256` | A second plan (`posthoc/GROUPS_PLAN.md`): healthy adults of Stockholm, people with epilepsy of Bonn, regions drawn by experts as normal and as lesion in people with MS, and a tool released in 2026, with their programs and work lists. Timestamped before any of its images was downloaded, except those it names. |
+| `posthoc/SCANNER_NOTE_3_2026-12-23.sha256` | A third note to that plan (`posthoc/SCANNER_NOTE_3.md`): the check that the five tools, run on other machines, repeat stored results. Timestamped before any result of the plan. |
+| `posthoc/GROUPS_PLAN_2026-12-23.sha256` | The plan of four more checks (`posthoc/GROUPS_PLAN.md`): healthy adults of Stockholm on the scanner model of NIMH, people with epilepsy of Bonn, expert drawings of normal and lesion hyperintensity, and TimeLesSeg, a tool released in May 2026; with their programs and lists. Timestamped before its images were downloaded, except the expert drawings and the scans of the study that it names. |
 | `posthoc/PLANS_NOTE_2026-12-24.sha256` | A note to both plans (`posthoc/PLANS_NOTE.md`), written after two critical readings of the draft and before any result of either plan was seen, except the count of the expert drawings of part C: counts given next to the planned ones (each mark counted once, scans set aside by the registration check, another scanner against a repeat, the place of the marks, contact in millimeters) and one correction, with their programs. |
-| `posthoc/WORDING_2026-12-24.sha256`, `posthoc/WORDING_2026-12-24b.sha256`, `posthoc/WORDING_2026-12-24c.sha256` | The programs that turn the counts of the scanner plan and of the groups plan into the sentences and tables of the article, with a sentence for each result that the plans allow, the program that draws the figure, and those that join what the machines returned. Written, corrected twice after critical readings of the text, and timestamped each time before any result of either plan was opened (the expert drawings of part C had been counted); the last version is the one used. The programs are published with the results. |
+| `posthoc/WORDING_2026-12-24.sha256`, `posthoc/WORDING_2026-12-24b.sha256`, `posthoc/WORDING_2026-12-24c.sha256` | The programs that turn the counts of the scanner plan and of the groups plan into the sentences and tables of the article (`article/`), with a sentence for each result that the plans allow, the program that draws the figure, and those that join what the machines returned. Written, corrected twice after critical readings of the text, and timestamped each time before any result of either plan was opened (the expert drawings of part C had been counted). The files kept here are those of the last list (c). |
+| `posthoc/TEXT_BEFORE_SCANNER_RESULT_2026-12-24.sha256` | The article, its supplement, its tables, and its letter as they were before the count of the scanner plan was opened. The texts themselves are not in this repository. |
+| `posthoc/SCANNER_RESULTS_PRIMARY_2026-12-24.sha256` | The rows of the 80 scans of the primary set of the scanner plan and their count with FLAMeS, made once on December 24, 2026, at 10:08 UTC. It also gives, on these 80 scans, the FLAMeS rules and the variances that the plan places among the secondary analyses. |
+| `posthoc/SCANNER_RESULTS_STUDENTS_2026-12-24.sha256` | The count of `posthoc/SCANNER_NOTE.md` (participants aged 19 to 30 years), made once from the same rows on December 24, 2026, at 11:43 UTC. |
 
-The analyses of December 23, 2026 were added after all results were known and have no earlier timestamp; the paper labels them post hoc,
-except the exploratory figures of protocol section 16 that an earlier draft had left out.
+The analyses of December 23 and 24, 2026 that no plan names were added after the results of the study were known and have no earlier
+timestamp; the paper labels them post hoc, except the exploratory figures of protocol section 16 that an earlier draft had left out.
 
 ```
 sha256sum -c freeze/MANIFEST_2026-11-27b.sha256      # in a checkout of commit 1161d01, every line must say OK
@@ -89,14 +103,20 @@ present file cut before the heading of the next amendment; the replaced run scri
   5 images could be drawn, and 4 were opened before the rule was written.
 - The confirmation counted under that plan was withdrawn; its counts and the reasons are in
   `posthoc/WITHDRAWN_CONFIRMATION_2026-12-04.md`. The paper does not use them.
+
 - The images of the second confirmation were processed twice, and amendment 2, the commit of December 6, 2026, and an earlier version of this
   page wrongly said that none had been processed when its plan was published here. The plan was closed and sent to be timestamped before the
   first of them was downloaded. The first run was cut short and never counted; four of the five tools gave the same decision for every scan
   completed in both runs. Dates and comparison: `posthoc/CONFIRMATION_v2_NOTE_2026-12-24.md`, `results/confirmation_two_runs.json`.
+- `posthoc/SCANNER_PLAN.md` says that one of the 20 people was imaged on five scanners; all were imaged on six.
+- The same plan says that the providers' table of image-derived measures (`all_idps.csv`) would not be used. On December 24, before the count,
+  two review sessions opened it and read only its column names and the voxel sizes of each scanner, with which Table 1 of the paper was corrected.
+- Section 12 of the protocol says that the logs and the exact record of what was run are public with the study. The scripts, work lists,
+  checksums, and result rows are; the machine logs are not.
 
 ## Licences
 
 Code: MIT (see `LICENSE`). Protocol text and result rows: CC BY 4.0. The participant lists and tables derive from the CC0 participants
-tables of the OpenNeuro data sets named in the protocol; the rows of MSLesSeg derive from a CC BY 4.0 data set. The scripts that draw
-the figures are not included. Code and text were written with an AI system (Claude Code, Anthropic) under the author's direction; see
+tables of the OpenNeuro data sets named in the protocol; the rows of MSLesSeg and MS3SEG derive from CC BY 4.0 data sets. The programs
+that draw the figures with data are in `article/figures/`; those with images need the scans, which are not redistributed. The pictures of brain slices in `posthoc/` come from CC0 images. Code and text were written with an AI system (Claude Code, Anthropic) under the author's direction; see
 section 12 of the protocol.

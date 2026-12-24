@@ -1,0 +1,95 @@
+{
+ "layers": [
+  [
+   "sha256:828c1365039a657352c737a62d13e1932951b5658eb6bd9b9096ea9b73562453",
+   30447990,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "/bin/sh -c #(nop) ADD file:32d41b6329e8f89fa4ac92ef97c04b7cfd5e90fb74e1509c3e27d7c91195b7c7 in / "
+  ],
+  [
+   "sha256:825faa738acfa2f2ccdd0cbb28fd63ec10331441f8f599a2446f9a03d8e1fb17",
+   7200403,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |4 PYTORCH_VERSION=2.9.1 TRITON_VERSION= TARGETPLATFORM=linux/amd64 CUDA_VERSION=12.8.1 /bin/sh -c apt-get update && DEBIAN_FRONTEND=noninteractiv"
+  ],
+  [
+   "sha256:bc33ae154be35495d55162ea31be033bfed5e7d243a8a8085bc060ac182e6eb2",
+   4411066713,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "COPY /opt/conda /opt/conda # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |4 PYTORCH_VERSION=2.9.1 TRITON_VERSION= TARGETPLATFORM=linux/amd64 CUDA_VERSION=12.8.1 /bin/sh -c if test -n \"${TRITON_VERSION}\" -a \"${TARGETPLAT"
+  ],
+  [
+   "sha256:c716667299d8ec2de77b44e619ddb82379ce20c881fe0f8d2117f1c0b33e7de1",
+   99,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /workspace"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /workspace"
+  ],
+  [
+   "sha256:b3c1aed9834a84aec410d98b0d15945f3e5705aa576e689630166a8e2534e8f7",
+   1006113,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |3 MODEL_FILE=_20240404_conjurer_trained_dice_7733.pt MODEL_REVISION=a1969821c0a4a37ae54f649a9a0c6fd1b8a48e26 MODEL_SHA256=881e30efd9444a25ee70c01"
+  ],
+  [
+   "sha256:b5942caed839f4ff990fb878ed4db386655b066362ac9c10e65cea0cf8154f5a",
+   114001579,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |3 MODEL_FILE=_20240404_conjurer_trained_dice_7733.pt MODEL_REVISION=a1969821c0a4a37ae54f649a9a0c6fd1b8a48e26 MODEL_SHA256=881e30efd9444a25ee70c01"
+  ],
+  [
+   "sha256:6db17986d50a4026671ebd74ccd110542875cb462258c06f351565dba0437c76",
+   20290,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "COPY . /workspace/ # buildkit"
+  ],
+  [
+   "sha256:1ebd6c1d6151c0445af56856ee35b5afe66be8c13997730497806b792ed32c0e",
+   99691270,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |3 MODEL_FILE=_20240404_conjurer_trained_dice_7733.pt MODEL_REVISION=a1969821c0a4a37ae54f649a9a0c6fd1b8a48e26 MODEL_SHA256=881e30efd9444a25ee70c01"
+  ],
+  [
+   "sha256:813ee869e3698e26dd2b7e121110204f40ca6d88c9fe4f38675364550e24ca08",
+   4322,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |3 MODEL_FILE=_20240404_conjurer_trained_dice_7733.pt MODEL_REVISION=a1969821c0a4a37ae54f649a9a0c6fd1b8a48e26 MODEL_SHA256=881e30efd9444a25ee70c01"
+  ]
+ ],
+ "config": {
+  "User": "mindglide",
+  "Env": [
+   "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+   "NVIDIA_VISIBLE_DEVICES=all",
+   "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+   "LD_LIBRARY_PATH=/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+   "PYTORCH_VERSION=2.9.1",
+   "PYTHONUNBUFFERED=1",
+   "MODEL_PATH=/workspace/models/_20240404_conjurer_trained_dice_7733.pt"
+  ],
+  "Entrypoint": [
+   "mindglide"
+  ],
+  "Cmd": [
+   "--help"
+  ],
+  "WorkingDir": "/workspace",
+  "Labels": {
+   "com.nvidia.volumes.needed": "nvidia_driver",
+   "org.opencontainers.image.ref.name": "ubuntu",
+   "org.opencontainers.image.version": "22.04"
+  },
+  "ArgsEscaped": true
+ }
+}

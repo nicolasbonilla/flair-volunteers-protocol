@@ -1,0 +1,177 @@
+{
+ "what": "FLAMeS marks counted as periventricular that lie in deep gray matter, and the pattern without them; post hoc, December 24, 2026",
+ "result": {
+  "Leipzig and NIMH, younger than 50": {
+   "scans": 147,
+   "periventricular_marks": 438,
+   "as_produced": {
+    "met": 85,
+    "of": 147,
+    "pct": 57.8,
+    "ci95": [
+     49.4,
+     65.9
+    ]
+   },
+   "without_marks_with_half_or_more": {
+    "marks": 4,
+    "met": 85,
+    "of": 147,
+    "pct": 57.8,
+    "ci95": [
+     49.4,
+     65.9
+    ]
+   },
+   "without_marks_with_a_quarter_or_more": {
+    "marks": 28,
+    "met": 84,
+    "of": 147,
+    "pct": 57.1,
+    "ci95": [
+     48.7,
+     65.3
+    ]
+   },
+   "without_marks_with_any": {
+    "marks": 125,
+    "met": 81,
+    "of": 147,
+    "pct": 55.1,
+    "ci95": [
+     46.7,
+     63.3
+    ]
+   }
+  },
+  "Bonn": {
+   "scans": 76,
+   "periventricular_marks": 130,
+   "as_produced": {
+    "met": 37,
+    "of": 76,
+    "pct": 48.7,
+    "ci95": [
+     37.0,
+     60.4
+    ]
+   },
+   "without_marks_with_half_or_more": {
+    "marks": 3,
+    "met": 36,
+    "of": 76,
+    "pct": 47.4,
+    "ci95": [
+     35.8,
+     59.2
+    ]
+   },
+   "without_marks_with_a_quarter_or_more": {
+    "marks": 12,
+    "met": 36,
+    "of": 76,
+    "pct": 47.4,
+    "ci95": [
+     35.8,
+     59.2
+    ]
+   },
+   "without_marks_with_any": {
+    "marks": 45,
+    "met": 32,
+    "of": 76,
+    "pct": 42.1,
+    "ci95": [
+     30.9,
+     54.0
+    ]
+   }
+  },
+  "Leipzig": {
+   "scans": 74,
+   "periventricular_marks": 71,
+   "as_produced": {
+    "met": 20,
+    "of": 74,
+    "pct": 27.0,
+    "ci95": [
+     17.4,
+     38.6
+    ]
+   },
+   "without_marks_with_half_or_more": {
+    "marks": 0,
+    "met": 20,
+    "of": 74,
+    "pct": 27.0,
+    "ci95": [
+     17.4,
+     38.6
+    ]
+   },
+   "without_marks_with_a_quarter_or_more": {
+    "marks": 3,
+    "met": 20,
+    "of": 74,
+    "pct": 27.0,
+    "ci95": [
+     17.4,
+     38.6
+    ]
+   },
+   "without_marks_with_any": {
+    "marks": 16,
+    "met": 18,
+    "of": 74,
+    "pct": 24.3,
+    "ci95": [
+     15.1,
+     35.7
+    ]
+   }
+  },
+  "NIMH": {
+   "scans": 73,
+   "periventricular_marks": 367,
+   "as_produced": {
+    "met": 65,
+    "of": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ]
+   },
+   "without_marks_with_half_or_more": {
+    "marks": 4,
+    "met": 65,
+    "of": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ]
+   },
+   "without_marks_with_a_quarter_or_more": {
+    "marks": 25,
+    "met": 64,
+    "of": 73,
+    "pct": 87.7,
+    "ci95": [
+     77.9,
+     94.2
+    ]
+   },
+   "without_marks_with_any": {
+    "marks": 109,
+    "met": 63,
+    "of": 73,
+    "pct": 86.3,
+    "ci95": [
+     76.2,
+     93.2
+    ]
+   }
+  }
+ }
+}

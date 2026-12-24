@@ -1,0 +1,429 @@
+{
+ "layers": [
+  [
+   "sha256:aece8493d3972efa43bfd4ee3cdba659c0f787f8f59c82fb3e48c87cbb22a12e",
+   29537387,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "/bin/sh -c #(nop) ADD file:63d5ab3ef0aab308c0e71cb67292c5467f60deafa9b0418cbb220affcd078444 in / "
+  ],
+  [
+   "sha256:45f7ea5367fe9dcee002e55e45a888af03a36523d11d2213ef9c6fc0088f6e96",
+   4622528,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c apt-get update && apt-get install -y --no-install-recommends     gnupg2 curl ca-certificates &&     curl -fsSLO htt"
+  ],
+  [
+   "sha256:3d97a47c3c73a9f0e95e65070cfd89d749b89b490846c2a7ab0b796097d3c12b",
+   55728774,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c apt-get update && apt-get install -y --no-install-recommends     cuda-cudart-12-1=${NV_CUDA_CUDART_VERSION}     ${N"
+  ],
+  [
+   "sha256:12cd4d19752f10fb4ec393dc915c62c18895ce0090f0db7773b2426f9059df16",
+   185,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c echo \"/usr/local/nvidia/lib\" >> /etc/ld.so.conf.d/nvidia.conf     && echo \"/usr/local/nvidia/lib64\" >> /etc/ld.so.c"
+  ],
+  [
+   "sha256:da5a484f9d74b1673c155ea49073a322875f9a48118d0d5656c60224c7f8094e",
+   6886,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "COPY NGC-DL-CONTAINER-LICENSE / # buildkit"
+  ],
+  [
+   "sha256:5e5846364eee50e93288b9e4085bc9e558ed543163636c9ca2e61a528cb4952d",
+   1290798876,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c apt-get update && apt-get install -y --no-install-recommends     cuda-libraries-12-1=${NV_CUDA_LIB_VERSION}     ${N"
+  ],
+  [
+   "sha256:fd355de1d1f25492195368f3c3859f24af856e5d7a2ffb34951776daa50bd3e7",
+   63887,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c apt-mark hold ${NV_LIBCUBLAS_PACKAGE_NAME} ${NV_LIBNCCL_PACKAGE_NAME} # buildkit"
+  ],
+  [
+   "sha256:3480bb79c6384806f3ae4d8854b5e7ea3e51c3e0ed913965790cdb1ac06cb0c4",
+   1685,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "COPY entrypoint.d/ /opt/nvidia/entrypoint.d/ # buildkit"
+  ],
+  [
+   "sha256:e7016935dd60c632d835fe53b96c59b79194151f22ed555675a41525e066a99f",
+   1523,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "COPY nvidia_entrypoint.sh /opt/nvidia/ # buildkit"
+  ],
+  [
+   "sha256:8fea63e3f8460c272e05808353658b865a48b7729ff3fc8817261b3fd7935b9a",
+   724962128,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN |1 TARGETARCH=amd64 /bin/sh -c apt-get update && apt-get install -y --no-install-recommends     ${NV_CUDNN_PACKAGE}     && apt-mark hold ${NV_CUDN"
+  ],
+  [
+   "sha256:d4418c895fedbd695dda3406bd6b6a1d15f2671301ee1cab61885643e4a7a2fc",
+   203044700,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c apt-get update && apt-get install -y     git     wget     libeigen3-dev     python3 python3-dev python3-venv python3-pip     unzip     "
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c python3 --version && pip3 --version # buildkit"
+  ],
+  [
+   "sha256:3e964bb8f786185e9efa5933f7dfb890f148be66bc4d7cf95bff667df56d569e",
+   4692793495,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c pip3 install torch==2.1.0 torchvision==0.16.0 torchaudio==2.1.0 --index-url https://download.pytorch.org/whl/cu121 # buildkit"
+  ],
+  [
+   "sha256:15d4eb25a7e60659f46f0a726c7bc6a0df439b67dd249434bccc45551e221522",
+   1116436126,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c pip3 install tensorflow==2.13.1 # buildkit"
+  ],
+  [
+   "sha256:3c47118953785e1919252963f5f9bf18c73b720ca57ab706735dd416328341f8",
+   68110634,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c apt-get update &&     apt-get install -y cmake g++ git libgl1-mesa-dev libxt-dev libpng-dev # buildkit"
+  ],
+  [
+   "sha256:82f81c66ce72a239b04987c39d0a30f4756bc5b9ee7e869fe905920919f2c8dd",
+   177096608,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c apt-get install -y libexpat1-dev libgtest-dev libhdf5-dev libtiff-dev libvtkgdcm-dev # buildkit"
+  ],
+  [
+   "sha256:2b9ea4e3411669dd587ffe183a0f7751678c47440359fcaecc5c249a8104ad1b",
+   93,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /VTK"
+  ],
+  [
+   "sha256:8292f841c5b3a38ee499dffb8faab8388e16ccdc008af0962e3310015b59d88b",
+   339039603,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git clone https://gitlab.kitware.com/vtk/vtk.git # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /VTK/vtk"
+  ],
+  [
+   "sha256:7434fb259def204d1f6a3485c57cf432d20553db76dcf8aca95ea438a48ef3d1",
+   29215023,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git checkout v9.1.0 # buildkit"
+  ],
+  [
+   "sha256:fb7e7e801f570448d09223cffbda9863d1cdcdb008d5e14692c0597e55414b76",
+   139,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir VTK-build # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /VTK/vtk/VTK-build"
+  ],
+  [
+   "sha256:d3cd02a3ad75088e133dcd570324dc215f468e8c5176e7799bf6bf4643e85c30",
+   2200755,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF .. # buildkit"
+  ],
+  [
+   "sha256:a70deae0ea1bfc995422093781591d41d97cd8e6f60499676f58cee19698798e",
+   130166218,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make -j$(nproc) # buildkit"
+  ],
+  [
+   "sha256:e668dd8bbd849231b52acb803b5b3bf44320ea6c329ecfd34b1b1f54f27ffd1f",
+   74574909,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make install # buildkit"
+  ],
+  [
+   "sha256:aa9117777c6266990eca7c29bc3b72447ec6b7c291849f57e962ba91161d47a6",
+   93,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /ITK"
+  ],
+  [
+   "sha256:7f87101773d4ef89d7109e074b599306524e6209f036f2be4af4660b88f1b059",
+   259284302,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git clone https://github.com/InsightSoftwareConsortium/ITK.git . # buildkit"
+  ],
+  [
+   "sha256:d4f69b4a13b7f4f1348339eea7622e469db1ffc73b6fa75da9b49a63ac6df8f3",
+   16110079,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git checkout v5.2.1 # buildkit"
+  ],
+  [
+   "sha256:f8e73ab5cae955de9fabca21af0d247aa65914c9c0677c3ee07c16e69d7b11ba",
+   116,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir build # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /ITK/build"
+  ],
+  [
+   "sha256:97aa2a289a17e735c883e2871210b3a2ac71fd7260133db5a1cb935e0f31768d",
+   1706137,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c cmake -DModule_ITKPNG=ON           -DBUILD_TESTING=OFF           -DCMAKE_BUILD_TYPE=Release .. # buildkit"
+  ],
+  [
+   "sha256:5565ef1b132e1a435037ea576806f634dd162c59af3adb15a81fd28b3445e83e",
+   43305323,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make -j$(nproc) # buildkit"
+  ],
+  [
+   "sha256:811d3380436199dc2415262037d59eb3c934ee6b20c5ec313989264ccdd9418c",
+   30412013,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make install # buildkit"
+  ],
+  [
+   "sha256:33ac2db6bdeaccdce4a3e81268d19306c83d72e29c6f42137c49fd69349baae5",
+   94,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /greedy"
+  ],
+  [
+   "sha256:720163db2480f8d4facc9670b7c41e7e9c2d6b20809290607968ae158bde828e",
+   19730400,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git clone https://github.com/pyushkevich/greedy . # buildkit"
+  ],
+  [
+   "sha256:5b777229ad2eb148502d67a7e010034f3626813ea780274c75b22b22b44632db",
+   128710,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git checkout 1eafa4c6659b7a669fb299ce98d9531fc23e332a # buildkit"
+  ],
+  [
+   "sha256:aa95f39a7b3d0ecc4530477a601815508c293319e719dd7037c78962d33920c6",
+   118,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir build # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /greedy/build"
+  ],
+  [
+   "sha256:ca0d9acd16e898d9bfa405f053411cd69305ca28239d35b9ad7df6fc99110a7a",
+   89144,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c cmake -DITK_DIR=/ITK/build           -DVTK_DIR=/VTK/vtk/VTK-build           -DCMAKE_BUILD_TYPE=Release           -DBUILD_SHARED_LIBS=OF"
+  ],
+  [
+   "sha256:e04e73caa87308ba85b8af0e5938a5fc109454748925b3cf938367714d25dea0",
+   87852641,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make -j$(nproc) # buildkit"
+  ],
+  [
+   "sha256:102a5ffb72fd12a8f2a8cf3d107a27a9792092859669784e88e4ad6515c0338e",
+   52796969,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c make install # buildkit"
+  ],
+  [
+   "sha256:62cb22a91c0883bad05b06566111099857300b8282037997c2b008972d410bbd",
+   131,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory"
+  ],
+  [
+   "sha256:be12deecb4bbdec715316cd4dc84b7d93fe350846645b488b48a99686995daa9",
+   34561123,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git clone https://github.com/CompImg/LST-AI/ # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory/LST-AI"
+  ],
+  [
+   "sha256:6474ac0437d957972aa8ce99e78b760a66d3c291db4b54f4657c73e2c326f43f",
+   320,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git pull origin main # buildkit"
+  ],
+  [
+   "sha256:dda6f6956f6cb9a6fb3537ab60d56e533e0b638a01c52b838099487115ef331c",
+   2198,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git checkout jqm/old_hd_bet # buildkit"
+  ],
+  [
+   "sha256:dbc4d87b21fbf16729477c2637863142c0cf2823bb054694c3c078ffa2ecd3c9",
+   136384375,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c pip3 install -e . # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory/"
+  ],
+  [
+   "sha256:d5c19e4d9d10297539b83a3365344d8eccded2efb3bf48406164ab40635db304",
+   387843198,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c wget -O /custom_apps/lst_directory/LST-AI/LST_AI/data.zip     https://github.com/CompImg/LST-AI/releases/download/v1.1.0/lst_data.zip #"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory/LST-AI/LST_AI/"
+  ],
+  [
+   "sha256:ae81077e026a99ff0dd6250b3c072c5a19cae4a6d53d4fe9daaf843bf109bd8a",
+   387843982,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c unzip data.zip && rm data.zip # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory"
+  ],
+  [
+   "sha256:d411edc45a118c537c73d35efa5c9ae28bdc8c22917c686990938996c3fce976",
+   106250,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git clone https://github.com/MIC-DKFZ/HD-BET # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory/HD-BET"
+  ],
+  [
+   "sha256:ba8a5b2ba73c00954761816d25a17d0a13bad329cd814aba863d93fe9a2a906d",
+   19056,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c git checkout ae160681324d524db3578e4135bf781f8206e146 # buildkit"
+  ],
+  [
+   "sha256:e8ea93605dfc0d9a28c68bb91ddd8d2ec16a6198caa1b8c588fe579bdc997ef3",
+   103901334,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c pip3 install -e . # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /custom_apps/lst_directory/"
+  ],
+  [
+   "sha256:0bb90c55f42b36031d574c2d50420e2fa10522719e7ad2468c2d7536fab0c3cb",
+   125,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir -p /root/hd-bet_params # buildkit"
+  ],
+  [
+   "sha256:29de5b5086f2740b32650dc9b6effd61b2f40642b06bb3abdaf1faba8b8f031d",
+   293098472,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c wget -O /root/hd-bet_params/data.zip     https://zenodo.org/api/records/2540695/files-archive # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /root/hd-bet_params/"
+  ],
+  [
+   "sha256:10ba85fd301d1c1dca628ef045679b848a2ad2646403ab146a669a555a6e8e7c",
+   293101192,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c unzip data.zip && rm data.zip # buildkit"
+  ],
+  [
+   "sha256:5b6b58bba46fc3090fcadf3ee93d535b538f0b87ddb3e101a3b292224e0bdf06",
+   126,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir -p /custom_apps/lst_input # buildkit"
+  ],
+  [
+   "sha256:fc83f23ae58b3834ea170430bb163d309babfad0a7cdcb8b3cedaa989817e5a7",
+   126,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir -p /custom_apps/lst_output # buildkit"
+  ],
+  [
+   "sha256:3ddc1aeffef5164a5afb8d28238e76be4065eef531bc8d2d3755e9a087be3ca2",
+   125,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c mkdir -p /custom_apps/lst_temp # buildkit"
+  ]
+ ],
+ "config": {
+  "Env": [
+   "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+   "NVARCH=x86_64",
+   "NVIDIA_REQUIRE_CUDA=cuda>=12.1 brand=tesla,driver>=470,driver<471 brand=unknown,driver>=470,driver<471 brand=nvidia,driver>=470,driver<471 brand=nvidiartx,driver>=470,driver<471 brand=geforce,driver>=470,driver<471 brand=geforcertx,driver>=470,driver<471 brand=quadro,driver>=470,driver<471 brand=quadrortx,driver>=470,driver<471 brand=titan,driver>=470,driver<471 brand=titanrtx,driver>=470,driver<471 brand=tesla,driver>=525,driver<526 brand=unknown,driver>=525,driver<526 brand=nvidia,driver>=525,driver<526 brand=nvidiartx,driver>=525,driver<526 brand=geforce,driver>=525,driver<526 brand=geforcertx,driver>=525,driver<526 brand=quadro,driver>=525,driver<526 brand=quadrortx,driver>=525,driver<526 brand=titan,driver>=525,driver<526 brand=titanrtx,driver>=525,driver<526",
+   "NV_CUDA_CUDART_VERSION=12.1.55-1",
+   "NV_CUDA_COMPAT_PACKAGE=cuda-compat-12-1",
+   "CUDA_VERSION=12.1.0",
+   "LD_LIBRARY_PATH=/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+   "NVIDIA_VISIBLE_DEVICES=all",
+   "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+   "NV_CUDA_LIB_VERSION=12.1.0-1",
+   "NV_NVTX_VERSION=12.1.66-1",
+   "NV_LIBNPP_VERSION=12.0.2.50-1",
+   "NV_LIBNPP_PACKAGE=libnpp-12-1=12.0.2.50-1",
+   "NV_LIBCUSPARSE_VERSION=12.0.2.55-1",
+   "NV_LIBCUBLAS_PACKAGE_NAME=libcublas-12-1",
+   "NV_LIBCUBLAS_VERSION=12.1.0.26-1",
+   "NV_LIBCUBLAS_PACKAGE=libcublas-12-1=12.1.0.26-1",
+   "NV_LIBNCCL_PACKAGE_NAME=libnccl2",
+   "NV_LIBNCCL_PACKAGE_VERSION=2.17.1-1",
+   "NCCL_VERSION=2.17.1-1",
+   "NV_LIBNCCL_PACKAGE=libnccl2=2.17.1-1+cuda12.1",
+   "NVIDIA_PRODUCT_NAME=CUDA",
+   "NVIDIA_CUDA_END_OF_LIFE=1",
+   "NV_CUDNN_VERSION=8.9.0.131",
+   "NV_CUDNN_PACKAGE_NAME=libcudnn8",
+   "NV_CUDNN_PACKAGE=libcudnn8=8.9.0.131-1+cuda12.1",
+   "DEBIAN_FRONTEND=noninteractive"
+  ],
+  "Entrypoint": [
+   "lst"
+  ],
+  "WorkingDir": "/root/hd-bet_params/",
+  "Labels": {
+   "com.nvidia.cudnn.version": "8.9.0.131",
+   "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+   "org.opencontainers.image.ref.name": "ubuntu",
+   "org.opencontainers.image.version": "22.04"
+  }
+ }
+}

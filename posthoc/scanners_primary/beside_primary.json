@@ -1,0 +1,327 @@
+{
+ "scans_set_aside_by_the_registration_check": [
+  "SC_NOT2ING_sub-16981_s1",
+  "SC_OXF1PRI_sub-13305_s1",
+  "SC_OXF1PRI_sub-14230_s1",
+  "SC_OXF1PRI_sub-16793_s1",
+  "SC_OXF1PRI_sub-16841_s1",
+  "SC_OXF1PRI_sub-16981_s1",
+  "SC_OXF2PRI_sub-16793_s1",
+  "SC_OXF2PRI_sub-16841_s1",
+  "SC_OXF2PRI_sub-16981_s1"
+ ],
+ "of_them_with_the_outlines_on_the_brain": [
+  "SC_NOT2ING_sub-16981_s1",
+  "SC_OXF1PRI_sub-13305_s1",
+  "SC_OXF1PRI_sub-14230_s1",
+  "SC_OXF1PRI_sub-16793_s1",
+  "SC_OXF1PRI_sub-16841_s1",
+  "SC_OXF1PRI_sub-16981_s1",
+  "SC_OXF2PRI_sub-16793_s1",
+  "SC_OXF2PRI_sub-16841_s1",
+  "SC_OXF2PRI_sub-16981_s1"
+ ],
+ "technical_failures": [],
+ "as_planned": {
+  "changed": {
+   "k": 3,
+   "n": 15,
+   "pct": 20.0,
+   "ci95": [
+    4.3,
+    48.1
+   ],
+   "people_with_a_failed_scan": 5,
+   "bounds": [
+    5,
+    8
+   ],
+   "of": 20,
+   "people_by_number_of_scanners_with_the_pattern": [
+    9,
+    0,
+    2,
+    1,
+    3
+   ]
+  },
+  "exchange_test": {
+   "Q": 0.82,
+   "P": 1.0,
+   "people": 15,
+   "read": "no: too few people changed",
+   "failed_scans_counted_as_met": {
+    "Q": 8.77,
+    "P": 0.0323,
+    "people": 20
+   },
+   "failed_scans_counted_as_not_met": {
+    "Q": 3.35,
+    "P": 0.45243,
+    "people": 20
+   }
+  },
+  "by_scanner_first_sessions": {
+   "NOT1ACH": {
+    "k": 4,
+    "n": 20,
+    "pct": 20.0,
+    "ci95": [
+     5.7,
+     43.7
+    ]
+   },
+   "NOT2ING": {
+    "k": 7,
+    "n": 19,
+    "pct": 36.8,
+    "ci95": [
+     16.3,
+     61.6
+    ]
+   },
+   "OXF1PRI": {
+    "k": 5,
+    "n": 15,
+    "pct": 33.3,
+    "ci95": [
+     11.8,
+     61.6
+    ]
+   },
+   "OXF2PRI": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "ci95": [
+     10.3,
+     56.0
+    ]
+   }
+  }
+ },
+ "each_mark_once": {
+  "changed": {
+   "k": 2,
+   "n": 15,
+   "pct": 13.3,
+   "ci95": [
+    1.7,
+    40.5
+   ],
+   "people_with_a_failed_scan": 5,
+   "bounds": [
+    2,
+    7
+   ],
+   "of": 20,
+   "people_by_number_of_scanners_with_the_pattern": [
+    11,
+    0,
+    2,
+    0,
+    2
+   ]
+  },
+  "exchange_test": {
+   "Q": 6.0,
+   "P": 0.16612,
+   "people": 15,
+   "read": "no: too few people changed",
+   "failed_scans_counted_as_met": {
+    "Q": 11.88,
+    "P": 0.00397,
+    "people": 20
+   },
+   "failed_scans_counted_as_not_met": {
+    "Q": 6.0,
+    "P": 0.16758,
+    "people": 20
+   }
+  },
+  "by_scanner_first_sessions": {
+   "NOT1ACH": {
+    "k": 2,
+    "n": 20,
+    "pct": 10.0,
+    "ci95": [
+     1.2,
+     31.7
+    ]
+   },
+   "NOT2ING": {
+    "k": 4,
+    "n": 19,
+    "pct": 21.1,
+    "ci95": [
+     6.1,
+     45.6
+    ]
+   },
+   "OXF1PRI": {
+    "k": 4,
+    "n": 15,
+    "pct": 26.7,
+    "ci95": [
+     7.8,
+     55.1
+    ]
+   },
+   "OXF2PRI": {
+    "k": 2,
+    "n": 17,
+    "pct": 11.8,
+    "ci95": [
+     1.5,
+     36.4
+    ]
+   }
+  }
+ },
+ "with_the_scans_set_aside": {
+  "changed": {
+   "k": 5,
+   "n": 20,
+   "pct": 25.0,
+   "ci95": [
+    8.7,
+    49.1
+   ],
+   "people_with_a_failed_scan": 0,
+   "bounds": [
+    5,
+    5
+   ],
+   "of": 20,
+   "people_by_number_of_scanners_with_the_pattern": [
+    12,
+    2,
+    2,
+    1,
+    3
+   ]
+  },
+  "exchange_test": {
+   "Q": 3.35,
+   "P": 0.45243,
+   "people": 20,
+   "read": "yes"
+  },
+  "by_scanner_first_sessions": {
+   "NOT1ACH": {
+    "k": 4,
+    "n": 20,
+    "pct": 20.0,
+    "ci95": [
+     5.7,
+     43.7
+    ]
+   },
+   "NOT2ING": {
+    "k": 7,
+    "n": 20,
+    "pct": 35.0,
+    "ci95": [
+     15.4,
+     59.2
+    ]
+   },
+   "OXF1PRI": {
+    "k": 5,
+    "n": 20,
+    "pct": 25.0,
+    "ci95": [
+     8.7,
+     49.1
+    ]
+   },
+   "OXF2PRI": {
+    "k": 5,
+    "n": 20,
+    "pct": 25.0,
+    "ci95": [
+     8.7,
+     49.1
+    ]
+   }
+  }
+ },
+ "each_mark_once_with_the_scans_set_aside": {
+  "changed": {
+   "k": 2,
+   "n": 20,
+   "pct": 10.0,
+   "ci95": [
+    1.2,
+    31.7
+   ],
+   "people_with_a_failed_scan": 0,
+   "bounds": [
+    2,
+    2
+   ],
+   "of": 20,
+   "people_by_number_of_scanners_with_the_pattern": [
+    16,
+    0,
+    2,
+    0,
+    2
+   ]
+  },
+  "exchange_test": {
+   "Q": 6.0,
+   "P": 0.16758,
+   "people": 20,
+   "read": "no: too few people changed"
+  },
+  "by_scanner_first_sessions": {
+   "NOT1ACH": {
+    "k": 2,
+    "n": 20,
+    "pct": 10.0,
+    "ci95": [
+     1.2,
+     31.7
+    ]
+   },
+   "NOT2ING": {
+    "k": 4,
+    "n": 20,
+    "pct": 20.0,
+    "ci95": [
+     5.7,
+     43.7
+    ]
+   },
+   "OXF1PRI": {
+    "k": 4,
+    "n": 20,
+    "pct": 20.0,
+    "ci95": [
+     5.7,
+     43.7
+    ]
+   },
+   "OXF2PRI": {
+    "k": 2,
+    "n": 20,
+    "pct": 10.0,
+    "ci95": [
+     1.2,
+     31.7
+    ]
+   }
+  }
+ },
+ "read_in": "as_planned",
+ "read": "not read",
+ "scanner_against_repeat": {
+  "decision": {
+   "people": 0
+  },
+  "log_1_plus_marks": {
+   "people": 0
+  }
+ }
+}

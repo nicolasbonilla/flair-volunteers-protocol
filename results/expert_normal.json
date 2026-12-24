@@ -1,0 +1,2670 @@
+{
+ "summary": {
+  "people": 100,
+  "used": 100,
+  "left_out": {},
+  "regions": {
+   "normal": {
+    "in_zones": 1002.0,
+    "all": 2545.0,
+    "pct": 39.4,
+    "ci95": [
+     37.2,
+     41.7
+    ],
+    "people_with_any": 100
+   },
+   "lesion": {
+    "in_zones": 840.0,
+    "all": 2794.0,
+    "pct": 30.1,
+    "ci95": [
+     27.7,
+     32.6
+    ],
+    "people_with_any": 100
+   },
+   "difference_points": {
+    "value": 9.3,
+    "ci95": [
+     6.1,
+     12.5
+    ]
+   },
+   "read": "The two zones held a larger share of what the experts drew as normal than of what they drew as lesion."
+  },
+  "mm3": {
+   "normal": {
+    "in_zones": 376766.8,
+    "all": 851013.7,
+    "pct": 44.3,
+    "ci95": [
+     42.6,
+     45.9
+    ],
+    "people_with_any": 100
+   },
+   "lesion": {
+    "in_zones": 480849.6,
+    "all": 1272726.4,
+    "pct": 37.8,
+    "ci95": [
+     35.2,
+     40.3
+    ],
+    "people_with_any": 100
+   },
+   "difference_points": {
+    "value": 6.5,
+    "ci95": [
+     3.9,
+     9.0
+    ]
+   },
+   "read": "The two zones held a larger share of what the experts drew as normal than of what they drew as lesion."
+  },
+  "voxels_drawn_in_two_files": 238
+ },
+ "per_person": {
+  "001": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 6,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 768.3807253277098,
+     "posterior": 2030.7204883660902,
+     "other": 4736.518328270096
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 4,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 1317.2241005617882,
+     "other": 4023.0219404657946
+    }
+   }
+  },
+  "002": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 621.0807975654175,
+     "posterior": 2804.670127953306,
+     "other": 6485.391065104148
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 274.583089449974,
+     "posterior": 2052.8354782688534,
+     "other": 2203.2024082057437
+    }
+   }
+  },
+  "003": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 4,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 1337.4828373271152,
+     "posterior": 3929.9605836880437,
+     "other": 7011.473904930693
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 9,
+     "other": 27
+    },
+    "mm3": {
+     "cap": 406.54764658841833,
+     "posterior": 3105.081300755021,
+     "other": 9085.456102019436
+    }
+   }
+  },
+  "004": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 11,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 732.2215123815901,
+     "posterior": 3649.4849982193537,
+     "other": 4736.194703103142
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 9,
+     "other": 35
+    },
+    "mm3": {
+     "cap": 557.88305705264,
+     "posterior": 6241.3167007764105,
+     "other": 15272.04868681602
+    }
+   }
+  },
+  "005": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 11,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 1085.9834126615756,
+     "posterior": 1899.1593979878764,
+     "other": 4307.209573889631
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 230.83705389907888,
+     "posterior": 1657.8297507297484,
+     "other": 5650.261523847908
+    }
+   }
+  },
+  "006": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 822.5384887191301,
+     "posterior": 2053.158088120619,
+     "other": 3768.37400645741
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1504.7990956411993,
+     "posterior": 5649.372876008909,
+     "other": 9213.706327125139
+    }
+   }
+  },
+  "007": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 13,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 1531.9185642485297,
+     "posterior": 2754.3056377756097,
+     "other": 5498.118682645408
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 3
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 1479.4555997194705,
+     "other": 655.7870566132405
+    }
+   }
+  },
+  "008": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 6,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1120.6089082885892,
+     "posterior": 2278.9911505644345,
+     "other": 2417.4933751843723
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 2,
+     "other": 32
+    },
+    "mm3": {
+     "cap": 742.8755684160311,
+     "posterior": 17873.082531636544,
+     "other": 21115.293698876
+    }
+   }
+  },
+  "009": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 12,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 813.5796057895645,
+     "posterior": 1940.9684880979612,
+     "other": 4439.820134451624
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 63.924111883465784,
+     "posterior": 325.4318423158258,
+     "other": 2132.7408237483587
+    }
+   }
+  },
+  "010": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 9,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1498.019540699824,
+     "posterior": 1508.3507099460296,
+     "other": 6291.6820709392605
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 1,
+     "other": 1
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 113.6428617082625,
+     "other": 201.45780030101082
+    }
+   }
+  },
+  "011": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 8
+    },
+    "mm3": {
+     "cap": 573.3798158896319,
+     "posterior": 716.7247698620399,
+     "other": 2831.0628409550577
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 1,
+     "other": 0
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 209.04472454309496,
+     "other": 59.72706415516999
+    }
+   }
+  },
+  "012": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 7,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 987.9180026969511,
+     "posterior": 3155.526326261438,
+     "other": 4887.2884721655055
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 4,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 708.9764489942826,
+     "posterior": 8507.717387931392,
+     "other": 7880.098892100387
+    }
+   }
+  },
+  "013": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 18
+    },
+    "mm3": {
+     "cap": 1984.6336762981305,
+     "posterior": 7505.917010086662,
+     "other": 7614.071433863127
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 29
+    },
+    "mm3": {
+     "cap": 1838.6252041999028,
+     "posterior": 15676.983726398583,
+     "other": 13535.52613562458
+    }
+   }
+  },
+  "014": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 7,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 790.3344282768478,
+     "posterior": 6328.486708775642,
+     "other": 5619.510236350822
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 8,
+     "other": 22
+    },
+    "mm3": {
+     "cap": 2806.8494768949818,
+     "posterior": 12383.843137190903,
+     "other": 17561.695898916427
+    }
+   }
+  },
+  "015": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 116.22565606825557,
+     "posterior": 767.0893300504868,
+     "other": 2417.4936462197156
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 3,
+     "other": 6
+    },
+    "mm3": {
+     "cap": 92.98052485460445,
+     "posterior": 5456.794552404599,
+     "other": 6938.671667274857
+    }
+   }
+  },
+  "016": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 15,
+     "other": 8
+    },
+    "mm3": {
+     "cap": 929.805288935084,
+     "posterior": 2102.3930699809953,
+     "other": 6002.40969856982
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 371.92211557403357,
+     "posterior": 392.5844553281466,
+     "other": 1973.2534465177894
+    }
+   }
+  },
+  "017": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1534.1786660653702,
+     "posterior": 1906.1007669297023,
+     "other": 6281.9967349116105
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 4,
+     "other": 24
+    },
+    "mm3": {
+     "cap": 2307.0792819240605,
+     "posterior": 6433.090088387745,
+     "other": 18654.21787147666
+    }
+   }
+  },
+  "018": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 1946.6183018553802,
+     "posterior": 1506.2522078623892,
+     "other": 5029.180959806316
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 1,
+     "other": 29
+    },
+    "mm3": {
+     "cap": 180.14976572440537,
+     "posterior": 35.029121113078816,
+     "other": 5299.4056083929245
+    }
+   }
+  },
+  "019": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 277.6501608397596,
+     "posterior": 1091.2297019051018,
+     "other": 1769.212652792887
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 27
+    },
+    "mm3": {
+     "cap": 1026.659897058646,
+     "posterior": 2950.840081483027,
+     "other": 10976.866823897475
+    }
+   }
+  },
+  "020": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 11,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 1254.5914150511817,
+     "posterior": 2638.968148900761,
+     "other": 3104.0322079283546
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 35
+    },
+    "mm3": {
+     "cap": 113.56215394859834,
+     "posterior": 1622.3164849799762,
+     "other": 6181.02580777371
+    }
+   }
+  },
+  "021": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 6,
+     "other": 23
+    },
+    "mm3": {
+     "cap": 1118.6718807712905,
+     "posterior": 3014.1992343004217,
+     "other": 4561.69533603404
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 478.5429712188298,
+     "posterior": 5139.675807765873,
+     "other": 9365.769579568527
+    }
+   }
+  },
+  "022": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 569.5056442327322,
+     "posterior": 1371.462571825763,
+     "other": 4399.140537593656
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 10,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 377.7333354604856,
+     "posterior": 1324.9723151537032,
+     "other": 1813.1200102103307
+    }
+   }
+  },
+  "023": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 4,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 743.844214684492,
+     "posterior": 5129.425730428476,
+     "other": 3879.3542029725936
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 9,
+     "other": 40
+    },
+    "mm3": {
+     "cap": 878.1494201136363,
+     "posterior": 5754.461494156417,
+     "other": 14479.134262226604
+    }
+   }
+  },
+  "024": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 26
+    },
+    "mm3": {
+     "cap": 1523.8474853495245,
+     "posterior": 2970.2112002575477,
+     "other": 6059.230848525398
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 6,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 1477.357223084624,
+     "other": 2556.9644245695413
+    }
+   }
+  },
+  "025": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1115.7661857811527,
+     "posterior": 2458.172378049102,
+     "other": 5799.65965317495
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 761.2779705069323,
+     "posterior": 1028.596952517,
+     "other": 2760.3590533648307
+    }
+   }
+  },
+  "026": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1104.1435335032963,
+     "posterior": 1964.2132332848116,
+     "other": 4695.5156582666505
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 749.6553464311855,
+     "posterior": 1040.2194341952109,
+     "other": 3986.5392841224284
+    }
+   }
+  },
+  "027": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 8,
+     "other": 27
+    },
+    "mm3": {
+     "cap": 1270.733812862857,
+     "posterior": 578.5454757749592,
+     "other": 5232.7372050003005
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 2,
+     "other": 7
+    },
+    "mm3": {
+     "cap": 408.0811838055516,
+     "posterior": 103.31169210267129,
+     "other": 1100.2695208934492
+    }
+   }
+  },
+  "028": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 9,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1208.7468328488733,
+     "posterior": 4204.785991192234,
+     "other": 4173.792482657647
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 4,
+     "other": 26
+    },
+    "mm3": {
+     "cap": 599.2078316686722,
+     "posterior": 12108.13066751179,
+     "other": 22403.14108575027
+    }
+   }
+  },
+  "029": {
+   "normal": {
+    "regions": {
+     "cap": 6,
+     "posterior": 4,
+     "other": 27
+    },
+    "mm3": {
+     "cap": 1064.7560988382656,
+     "posterior": 4588.3304053030415,
+     "other": 7365.477755881198
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 2,
+     "other": 35
+    },
+    "mm3": {
+     "cap": 2030.7203946915376,
+     "posterior": 14215.042762840763,
+     "other": 31679.238157187985
+    }
+   }
+  },
+  "030": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 6,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1441.5209736015795,
+     "posterior": 3717.2838723513073,
+     "other": 5275.353350201525
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 2,
+     "other": 4
+    },
+    "mm3": {
+     "cap": 55.207186223039216,
+     "posterior": 588.8766530457516,
+     "other": 490.73054420479303
+    }
+   }
+  },
+  "031": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 4,
+     "other": 11
+    },
+    "mm3": {
+     "cap": 1948.3940988196862,
+     "posterior": 5942.602001400043,
+     "other": 7495.586709576911
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 257.87568954966434,
+     "posterior": 1289.3784477483218,
+     "other": 3438.342527328858
+    }
+   }
+  },
+  "032": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 15,
+     "other": 8
+    },
+    "mm3": {
+     "cap": 883.3149879294838,
+     "posterior": 2324.835975175516,
+     "other": 3643.6743252091205
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 40
+    },
+    "mm3": {
+     "cap": 251.49940628547802,
+     "posterior": 1380.1796686398184,
+     "other": 6900.898343199092
+    }
+   }
+  },
+  "033": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 11,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 430.03488900966585,
+     "posterior": 4079.5201633079114,
+     "other": 5741.546896507431
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 1319.1610784485695,
+     "posterior": 7833.608518716615,
+     "other": 8560.018804205916
+    }
+   }
+  },
+  "034": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 696.1432761482536,
+     "posterior": 744.5706344890016,
+     "other": 3032.763316089348
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 163.44233440002475,
+     "posterior": 2863.2675618967296,
+     "other": 3650.212134933886
+    }
+   }
+  },
+  "035": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 778.7118126887574,
+     "posterior": 784.5230948730018,
+     "other": 5090.683193398146
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 319.6205201334452,
+     "posterior": 1987.4585070116048,
+     "other": 2748.7364731476287
+    }
+   }
+  },
+  "036": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1383.6501444817097,
+     "posterior": 2901.201915848746,
+     "other": 6318.881535398038
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 11,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 2027.653207120662,
+     "other": 3149.8763657786385
+    }
+   }
+  },
+  "037": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 14,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 1441.197981574985,
+     "posterior": 3094.1849138473694,
+     "other": 6219.363332674846
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1420.5356449215803,
+     "posterior": 7174.996402894818,
+     "other": 10625.60662401342
+    }
+   }
+  },
+  "038": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 17,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 649.8951294142593,
+     "posterior": 2402.481175129762,
+     "other": 2913.874063849179
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 6,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 266.35046287469646,
+     "posterior": 2652.8506102319766,
+     "other": 2855.276962016746
+    }
+   }
+  },
+  "039": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 11,
+     "other": 11
+    },
+    "mm3": {
+     "cap": 923.9939591113059,
+     "posterior": 1423.76427661805,
+     "other": 3306.6198914109
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 1
+    },
+    "mm3": {
+     "cap": 435.8462071279745,
+     "posterior": 1016.9744832986072,
+     "other": 970.4842212049566
+    }
+   }
+  },
+  "040": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 11,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 751.834663229693,
+     "posterior": 3654.5702325686816,
+     "other": 4151.434879572653
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 46
+    },
+    "mm3": {
+     "cap": 444.5631052140793,
+     "posterior": 11924.751528095305,
+     "other": 26902.605558175535
+    }
+   }
+  },
+  "041": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 5,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 739.5664228024183,
+     "posterior": 2473.507867860189,
+     "other": 3958.855557354121
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 5,
+     "posterior": 2,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 453.6836039040045,
+     "posterior": 292.0976627875097,
+     "other": 7091.136877458481
+    }
+   }
+  },
+  "042": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 14,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 706.7972762322897,
+     "posterior": 1383.0853175193006,
+     "other": 3030.58400456435
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 132.20668476287432,
+     "posterior": 1220.3693978111478,
+     "other": 2237.343895987104
+    }
+   }
+  },
+  "043": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 13,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 589.8451987272852,
+     "posterior": 1835.6389374185342,
+     "other": 4464.51796967721
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 1,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 132.20668247335703,
+     "posterior": 96.61257565360705,
+     "other": 1077.992949398142
+    }
+   }
+  },
+  "044": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 4,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 421.802193371544,
+     "posterior": 2417.493167980192,
+     "other": 2851.886471601633
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 0,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1668.3221081113306,
+     "posterior": 12628.883580646525,
+     "other": 33989.702119596506
+    }
+   }
+  },
+  "045": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 10,
+     "other": 23
+    },
+    "mm3": {
+     "cap": 1077.3472432321132,
+     "posterior": 3977.0158872504603,
+     "other": 5724.839872281282
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 11
+    },
+    "mm3": {
+     "cap": 418.33164231885246,
+     "posterior": 750.7047279968448,
+     "other": 2143.2333455787784
+    }
+   }
+  },
+  "046": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 7,
+     "other": 18
+    },
+    "mm3": {
+     "cap": 1606.3353012527195,
+     "posterior": 3552.9534700605323,
+     "other": 7476.2147665780785
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 13,
+     "other": 36
+    },
+    "mm3": {
+     "cap": 635.5282967573065,
+     "posterior": 6015.000100017972,
+     "other": 16388.623400631328
+    }
+   }
+  },
+  "047": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1219.0778943503428,
+     "posterior": 1518.681783639834,
+     "other": 4721.344048458532
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 335.7629793761538,
+     "posterior": 2066.2337192378695,
+     "other": 5444.525850191786
+    }
+   }
+  },
+  "048": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 11,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 571.8462790542224,
+     "posterior": 1615.8592105385364,
+     "other": 3415.3387859109976
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 4,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 314.7777682867279,
+     "posterior": 4501.322086500209,
+     "other": 1280.0962576993602
+    }
+   }
+  },
+  "049": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 4,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 1923.534538041449,
+     "posterior": 5671.811810055753,
+     "other": 8763.41414914352
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 17,
+     "other": 46
+    },
+    "mm3": {
+     "cap": 331.2431077594036,
+     "posterior": 1946.77966841053,
+     "other": 9472.390625400489
+    }
+   }
+  },
+  "050": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 598.2392002747183,
+     "posterior": 4105.347906472379,
+     "other": 4500.515084635495
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 153.67612484121204,
+     "posterior": 1706.9026723434624,
+     "other": 3968.137080721297
+    }
+   }
+  },
+  "051": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1080.8985819260204,
+     "posterior": 3550.6937287999917,
+     "other": 6421.467381872325
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 14,
+     "other": 42
+    },
+    "mm3": {
+     "cap": 464.9026158821593,
+     "posterior": 6456.335078063487,
+     "other": 14080.7379785309
+    }
+   }
+  },
+  "052": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 4,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 952.3239889101375,
+     "posterior": 2316.7647917346035,
+     "other": 3853.8491247123693
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 378.70193711046403,
+     "posterior": 2283.349914930739,
+     "other": 4405.194591976133
+    }
+   }
+  },
+  "053": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 12,
+     "other": 22
+    },
+    "mm3": {
+     "cap": 1074.4415872709237,
+     "posterior": 1260.4026312216606,
+     "other": 4297.766349083695
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 8,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 3104.5163170664673,
+     "other": 6529.298876492537
+    }
+   }
+  },
+  "054": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 10,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 883.3149603168728,
+     "posterior": 2667.378728851609,
+     "other": 5666.000567822046
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 4
+    },
+    "mm3": {
+     "cap": 145.2820658415909,
+     "posterior": 168.52719637624546,
+     "other": 685.7313507723092
+    }
+   }
+  },
+  "055": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 9,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 1219.0778938772282,
+     "posterior": 1513.5161987543554,
+     "other": 4814.324563955834
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 4,
+     "posterior": 5,
+     "other": 8
+    },
+    "mm3": {
+     "cap": 433.9090808715558,
+     "posterior": 697.3538799721432,
+     "other": 1689.1460648214136
+    }
+   }
+  },
+  "056": {
+   "normal": {
+    "regions": {
+     "cap": 5,
+     "posterior": 5,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 413.2467584340826,
+     "posterior": 423.57792739493465,
+     "other": 2789.4156194300576
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 0,
+     "other": 1
+    },
+    "mm3": {
+     "cap": 30.993506882556193,
+     "posterior": 0.0,
+     "other": 903.9772840745557
+    }
+   }
+  },
+  "057": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 19,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 687.0227015295,
+     "posterior": 1942.2596674818947,
+     "other": 3135.5096227699737
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 9,
+     "other": 23
+    },
+    "mm3": {
+     "cap": 351.25972709778944,
+     "posterior": 919.4739915206842,
+     "other": 3357.629744317105
+    }
+   }
+  },
+  "058": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 713.4963621003167,
+     "posterior": 2654.62617075559,
+     "other": 3494.0336555794916
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 13,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 157.3889034044816,
+     "posterior": 1941.129808655273,
+     "other": 4768.883773155792
+    }
+   }
+  },
+  "059": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1075.7328626947835,
+     "posterior": 2853.9851459249358,
+     "other": 4648.702728073886
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 329.3059783759541,
+     "posterior": 3841.903081052798,
+     "other": 4418.188543210717
+    }
+   }
+  },
+  "060": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 1051.84220787468,
+     "posterior": 778.7119108022493,
+     "other": 3690.1646519360324
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 9,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 575.3170087270349,
+     "posterior": 1429.5755974429353,
+     "other": 2376.8147128217906
+    }
+   }
+  },
+  "061": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 10,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1065.4017768210292,
+     "posterior": 2130.8035536420584,
+     "other": 5785.131648138189
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 2,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 149.1562487549441,
+     "posterior": 628.5870483244073,
+     "other": 3345.361579218032
+    }
+   }
+  },
+  "062": {
+   "normal": {
+    "regions": {
+     "cap": 5,
+     "posterior": 9,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 452.79575614746386,
+     "posterior": 2919.2008749271786,
+     "other": 2194.7276650912368
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 319.62053375115096,
+     "posterior": 8464.617135509649,
+     "other": 7132.864911546519
+    }
+   }
+  },
+  "063": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 5,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1785.8393599994795,
+     "posterior": 5124.582511302854,
+     "other": 8045.236180332104
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 15,
+     "other": 85
+    },
+    "mm3": {
+     "cap": 668.943171638601,
+     "posterior": 7459.910905148327,
+     "other": 24332.807868354113
+    }
+   }
+  },
+  "064": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 6,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 848.4471503923102,
+     "posterior": 1220.369188920446,
+     "other": 4050.4634508454806
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 220.82871037608072,
+     "posterior": 755.4666407602762,
+     "other": 2835.9055437770367
+    }
+   }
+  },
+  "065": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 3,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 1661.5426199964556,
+     "posterior": 2339.1220572290526,
+     "other": 5420.635497860777
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 4,
+     "posterior": 8,
+     "other": 29
+    },
+    "mm3": {
+     "cap": 382.97968191407665,
+     "posterior": 2315.554076803571,
+     "other": 7636.025657856051
+    }
+   }
+  },
+  "066": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 1179.6902549074077,
+     "posterior": 4160.877943417261,
+     "other": 4991.891275691938
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 35
+    },
+    "mm3": {
+     "cap": 865.8810245379497,
+     "posterior": 6177.392812643225,
+     "other": 14127.2266486695
+    }
+   }
+  },
+  "067": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1152.732422262318,
+     "posterior": 2203.928828055935,
+     "other": 3888.232160066161
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 5,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 119.45413702200187,
+     "posterior": 1009.3874578359159,
+     "other": 5064.85540973288
+    }
+   }
+  },
+  "068": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 14,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 965.9643191309609,
+     "posterior": 3197.496863861309,
+     "other": 4561.211196752078
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 14,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 687.0227510396675,
+     "posterior": 2794.5812655072186,
+     "other": 3910.347537872393
+    }
+   }
+  },
+  "069": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 2161.7972622202537,
+     "posterior": 5311.512628143311,
+     "other": 5979.810168883444
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 9,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1900.2895288871584,
+     "posterior": 9855.935905176211,
+     "other": 16259.969730355564
+    }
+   }
+  },
+  "070": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 1,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 2115.3069010428594,
+     "posterior": 5108.117489056795,
+     "other": 6148.337091492707
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 35
+    },
+    "mm3": {
+     "cap": 877.5036869710764,
+     "posterior": 12500.069077316459,
+     "other": 21571.48136448103
+    }
+   }
+  },
+  "071": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 825.2020094937023,
+     "posterior": 2969.564977825929,
+     "other": 4579.290024514348
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 8
+    },
+    "mm3": {
+     "cap": 133.65948041095177,
+     "posterior": 1040.2194345026248,
+     "other": 1650.4040189874047
+    }
+   }
+  },
+  "072": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 7,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 490.3269606553524,
+     "posterior": 889.8526323004544,
+     "other": 2863.2673134565644
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 3,
+     "other": 2
+    },
+    "mm3": {
+     "cap": 66.58761194085034,
+     "posterior": 514.5406377247525,
+     "other": 986.7073405780549
+    }
+   }
+  },
+  "073": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 20,
+     "other": 14
+    },
+    "mm3": {
+     "cap": 1505.1225277810333,
+     "posterior": 2008.524994842933,
+     "other": 5135.722138712309
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 3,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 0.0,
+     "posterior": 462.72347982457444,
+     "other": 4011.9651162812
+    }
+   }
+  },
+  "074": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 1247.0043323661705,
+     "posterior": 1374.1261332384502,
+     "other": 4170.8057524286
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 9,
+     "other": 39
+    },
+    "mm3": {
+     "cap": 242.1367635662467,
+     "posterior": 2009.7351375998476,
+     "other": 14770.342577541049
+    }
+   }
+  },
+  "075": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 7,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 1091.8754136239968,
+     "posterior": 4852.098045935851,
+     "other": 5085.195044349963
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 4,
+     "posterior": 13,
+     "other": 29
+    },
+    "mm3": {
+     "cap": 644.0838114074138,
+     "posterior": 3036.395110920665,
+     "other": 9483.367356532017
+    }
+   }
+  },
+  "076": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 5,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 941.4277705822451,
+     "posterior": 1632.9703921827831,
+     "other": 5079.060935116557
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 36
+    },
+    "mm3": {
+     "cap": 836.8246849619956,
+     "posterior": 4968.646566961849,
+     "other": 14859.44944060988
+    }
+   }
+  },
+  "077": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 4,
+     "other": 11
+    },
+    "mm3": {
+     "cap": 999.5406373696852,
+     "posterior": 5265.022194517062,
+     "other": 5869.395603159198
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 836.8247196583411,
+     "posterior": 4771.063158607625,
+     "other": 6299.430528539179
+    }
+   }
+  },
+  "078": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 10
+    },
+    "mm3": {
+     "cap": 662.4862172200953,
+     "posterior": 2514.9939727799915,
+     "other": 4079.197541216328
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 22
+    },
+    "mm3": {
+     "cap": 901.7173512162409,
+     "posterior": 10317.609420038892,
+     "other": 12286.665676776398
+    }
+   }
+  },
+  "079": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 703.1651610586076,
+     "posterior": 3765.71094517337,
+     "other": 4986.080232961036
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 10,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 767.0892666093902,
+     "posterior": 1824.7426493587009,
+     "other": 3446.0904174194575
+    }
+   }
+  },
+  "080": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 697.3538780306201,
+     "posterior": 3602.995036491537,
+     "other": 3329.8647675962106
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1720.139565808863,
+     "posterior": 6909.614674820061,
+     "other": 6921.237239453904
+    }
+   }
+  },
+  "081": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1188.0845315993242,
+     "posterior": 2949.548989318322,
+     "other": 5325.718052516971
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 12,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 723.1818887995886,
+     "posterior": 2856.568460758375,
+     "other": 5398.03624139693
+    }
+   }
+  },
+  "082": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 10,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1689.1460832198807,
+     "posterior": 3212.9934671644214,
+     "other": 6193.535638472896
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 9,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 1374.0454377262638,
+     "posterior": 6756.584332879523,
+     "other": 10480.970650927027
+    }
+   }
+  },
+  "083": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 6,
+     "other": 18
+    },
+    "mm3": {
+     "cap": 464.90258497489344,
+     "posterior": 2115.3067616357653,
+     "other": 3231.0729655755094
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 6,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 290.5641156093084,
+     "posterior": 1034.408251569138,
+     "other": 1632.9703297243132
+    }
+   }
+  },
+  "084": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1058.9448886910113,
+     "posterior": 1002.1234556392985,
+     "other": 5181.0815773516315
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 1,
+     "other": 6
+    },
+    "mm3": {
+     "cap": 191.12663844667034,
+     "posterior": 692.1883662663196,
+     "other": 1875.1072907065225
+    }
+   }
+  },
+  "085": {
+   "normal": {
+    "regions": {
+     "cap": 5,
+     "posterior": 11,
+     "other": 7
+    },
+    "mm3": {
+     "cap": 674.7544740435844,
+     "posterior": 2570.201132947835,
+     "other": 1981.3245010552525
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 5,
+     "other": 13
+    },
+    "mm3": {
+     "cap": 478.4622634127235,
+     "posterior": 3594.6011071776406,
+     "other": 4085.331633754793
+    }
+   }
+  },
+  "086": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 5,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 881.3779065125211,
+     "posterior": 271.19320200385266,
+     "other": 3617.523605301392
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 0,
+     "other": 3
+    },
+    "mm3": {
+     "cap": 140.43933675199514,
+     "posterior": 0.0,
+     "other": 610.1847045086685
+    }
+   }
+  },
+  "087": {
+   "normal": {
+    "regions": {
+     "cap": 0,
+     "posterior": 5,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 1755.0073032606888,
+     "posterior": 4149.255677245469,
+     "other": 7025.840495503883
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 7,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1400.5190731318742,
+     "posterior": 6985.161518275986,
+     "other": 11564.452097644937
+    }
+   }
+  },
+  "088": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 7,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 1280.2577130316158,
+     "posterior": 5183.1792847979,
+     "other": 5692.79643270369
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 3,
+     "posterior": 16,
+     "other": 25
+    },
+    "mm3": {
+     "cap": 770.6405651258269,
+     "posterior": 4480.901995610655,
+     "other": 6351.569819020929
+    }
+   }
+  },
+  "089": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 8,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 1150.633903609657,
+     "posterior": 2516.2852538534416,
+     "other": 4404.952014828889
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 0,
+     "posterior": 3,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 1522.5559734632836,
+     "posterior": 16974.755719413173,
+     "other": 25802.09359609534
+    }
+   }
+  },
+  "090": {
+   "normal": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 1621.3478302578844,
+     "posterior": 6047.365899147351,
+     "other": 5498.1996985761325
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 27
+    },
+    "mm3": {
+     "cap": 1346.7647299722748,
+     "posterior": 17887.127675748274,
+     "other": 18482.057726367093
+    }
+   }
+  },
+  "091": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 5,
+     "other": 18
+    },
+    "mm3": {
+     "cap": 633.4298233591339,
+     "posterior": 2161.7971953174115,
+     "other": 4683.893923187725
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 47
+    },
+    "mm3": {
+     "cap": 1098.3324460080396,
+     "posterior": 10477.742857949712,
+     "other": 18904.102893461128
+    }
+   }
+  },
+  "092": {
+   "normal": {
+    "regions": {
+     "cap": 5,
+     "posterior": 3,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 790.334484942467,
+     "posterior": 2050.7371929552905,
+     "other": 1673.6494975252244
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 4,
+     "posterior": 9,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 351.25977108554093,
+     "posterior": 3724.386690480515,
+     "other": 4297.766610928971
+    }
+   }
+  },
+  "093": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 3,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 909.142816454669,
+     "posterior": 2185.042110001846,
+     "other": 3140.675184116129
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 8,
+     "other": 21
+    },
+    "mm3": {
+     "cap": 712.8506174474109,
+     "posterior": 13580.320820791616,
+     "other": 14820.061025047984
+    }
+   }
+  },
+  "094": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 1007.2889735919467,
+     "posterior": 4251.276027006011,
+     "other": 5129.42538859899
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 13,
+     "other": 36
+    },
+    "mm3": {
+     "cap": 991.7922201520706,
+     "posterior": 5651.149421074819,
+     "other": 9003.613748568016
+    }
+   }
+  },
+  "095": {
+   "normal": {
+    "regions": {
+     "cap": 3,
+     "posterior": 5,
+     "other": 16
+    },
+    "mm3": {
+     "cap": 732.2216043435699,
+     "posterior": 1109.9549716636654,
+     "other": 4736.195297936583
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 3,
+     "other": 6
+    },
+    "mm3": {
+     "cap": 110.41436890895102,
+     "posterior": 831.0134081042103,
+     "other": 9065.600815682294
+    }
+   }
+  },
+  "096": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 15
+    },
+    "mm3": {
+     "cap": 708.4921611210592,
+     "posterior": 2144.121013918995,
+     "other": 3921.5662602402485
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 1,
+     "posterior": 6,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 304.52733241168335,
+     "posterior": 1479.1327574281763,
+     "other": 4692.2068565473655
+    }
+   }
+  },
+  "097": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 6,
+     "other": 20
+    },
+    "mm3": {
+     "cap": 1275.8993740561084,
+     "posterior": 1714.9740574357406,
+     "other": 5749.29556001801
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 4,
+     "posterior": 6,
+     "other": 9
+    },
+    "mm3": {
+     "cap": 454.57143691067824,
+     "posterior": 2185.042247877465,
+     "other": 1766.6299025392268
+    }
+   }
+  },
+  "098": {
+   "normal": {
+    "regions": {
+     "cap": 4,
+     "posterior": 7,
+     "other": 17
+    },
+    "mm3": {
+     "cap": 605.3419583457087,
+     "posterior": 886.2206270181175,
+     "other": 2581.1781103861017
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 0,
+     "other": 6
+    },
+    "mm3": {
+     "cap": 232.45131200475214,
+     "posterior": 0.0,
+     "other": 983.0753403534309
+    }
+   }
+  },
+  "099": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 12,
+     "other": 12
+    },
+    "mm3": {
+     "cap": 1308.7491548168548,
+     "posterior": 4733.773538699263,
+     "other": 6716.389279613306
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 13,
+     "other": 30
+    },
+    "mm3": {
+     "cap": 1358.8714628736707,
+     "posterior": 4923.124480247233,
+     "other": 11695.205213257
+    }
+   }
+  },
+  "100": {
+   "normal": {
+    "regions": {
+     "cap": 2,
+     "posterior": 7,
+     "other": 19
+    },
+    "mm3": {
+     "cap": 993.7292740932843,
+     "posterior": 825.2020872587507,
+     "other": 5195.286380347346
+    }
+   },
+   "lesion": {
+    "regions": {
+     "cap": 2,
+     "posterior": 14,
+     "other": 29
+    },
+    "mm3": {
+     "cap": 697.3538765566907,
+     "posterior": 1656.2154568221404,
+     "other": 4073.7088955520016
+    }
+   }
+  }
+ }
+}

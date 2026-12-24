@@ -1,0 +1,81 @@
+{
+ "what": "Exact removal of FLAMeS marks at random, as many per person as the zone rule sets aside; post hoc, December 24, 2026",
+ "healthy adults younger than 50": {
+  "people": 147,
+  "as_produced": 85,
+  "zone_rule": 23,
+  "zone_rule_pct": 15.6,
+  "at_random_people_mean": 39.5,
+  "at_random_pct_mean": 26.8,
+  "at_random_pct_2.5_to_97.5": [
+   22.4,
+   31.3
+  ],
+  "probability_of_so_few_or_fewer": 2.8e-07
+ },
+ "Leipzig": {
+  "people": 74,
+  "as_produced": 20,
+  "zone_rule": 2,
+  "zone_rule_pct": 2.7,
+  "at_random_people_mean": 6.7,
+  "at_random_pct_mean": 9.1,
+  "at_random_pct_2.5_to_97.5": [
+   5.4,
+   12.2
+  ],
+  "probability_of_so_few_or_fewer": 0.0012
+ },
+ "NIMH": {
+  "people": 73,
+  "as_produced": 65,
+  "zone_rule": 21,
+  "zone_rule_pct": 28.8,
+  "at_random_people_mean": 32.7,
+  "at_random_pct_mean": 44.9,
+  "at_random_pct_2.5_to_97.5": [
+   37.0,
+   52.1
+  ],
+  "probability_of_so_few_or_fewer": 4.2e-05
+ },
+ "Bonn controls": {
+  "people": 76,
+  "as_produced": 37,
+  "zone_rule": 7,
+  "zone_rule_pct": 9.2,
+  "at_random_people_mean": 15.1,
+  "at_random_pct_mean": 19.9,
+  "at_random_pct_2.5_to_97.5": [
+   15.8,
+   25.0
+  ],
+  "probability_of_so_few_or_fewer": 9.2e-07
+ },
+ "MSLesSeg, FLAMeS": {
+  "people": 53,
+  "as_produced": 49,
+  "zone_rule": 42,
+  "zone_rule_pct": 79.2,
+  "at_random_people_mean": 47.5,
+  "at_random_pct_mean": 89.7,
+  "at_random_pct_2.5_to_97.5": [
+   84.9,
+   92.5
+  ],
+  "probability_of_so_few_or_fewer": 1.3e-05
+ },
+ "MSLesSeg, expert": {
+  "people": 53,
+  "as_produced": 51,
+  "zone_rule": 46,
+  "zone_rule_pct": 86.8,
+  "at_random_people_mean": 49.3,
+  "at_random_pct_mean": 93.1,
+  "at_random_pct_2.5_to_97.5": [
+   88.7,
+   96.2
+  ],
+  "probability_of_so_few_or_fewer": 0.0022
+ }
+}

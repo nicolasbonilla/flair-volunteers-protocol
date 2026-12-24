@@ -1,0 +1,133 @@
+{
+ "seed": 20261224,
+ "people": [
+  {
+   "cohort": "Leipzig",
+   "person": "sub-010162",
+   "slice": 369,
+   "marks": 7,
+   "marks_on_slice": 3,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "c1904f8e6a1c98ec9d5bfe8265510ad94488fb027d87d7de89da6cd0c12b9b0f",
+   "mm": [
+    145.0000655879844,
+    172.85156233173444
+   ]
+  },
+  {
+   "cohort": "Leipzig",
+   "person": "sub-010262",
+   "slice": 283,
+   "marks": 2,
+   "marks_on_slice": 1,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "8a61946cf3fab3817b7279cdd9ebd2d50a8c32d72f4366f89cb9b3a156db8a32",
+   "mm": [
+    149.99970338999438,
+    192.87110219157944
+   ]
+  },
+  {
+   "cohort": "Leipzig",
+   "person": "sub-010312",
+   "slice": 224,
+   "marks": 2,
+   "marks_on_slice": 1,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "88edfe64ad0d435af3eb134b550634a1c59ee274fa10542c5fcfda1984f6bab1",
+   "mm": [
+    142.99922567998684,
+    166.01562257948697
+   ]
+  },
+  {
+   "cohort": "Leipzig",
+   "person": "sub-010313",
+   "slice": 329,
+   "marks": 2,
+   "marks_on_slice": 1,
+   "regions": [
+    "IT",
+    "PV"
+   ],
+   "flair_sha256": "ee6a6e7a329be0d4260350e3d67ef941e2ad8660afd85806c7e51c406aa96afe",
+   "mm": [
+    141.99905148093188,
+    183.10546857845017
+   ]
+  },
+  {
+   "cohort": "NIMH",
+   "person": "sub-ON06421",
+   "slice": 123,
+   "marks": 5,
+   "marks_on_slice": 2,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "210655503db3e6c8559e6bdeaa283d47efd4e573d8fda6a05cd7be0025bca41e",
+   "mm": [
+    145.0,
+    175.0
+   ]
+  },
+  {
+   "cohort": "NIMH",
+   "person": "sub-ON66243",
+   "slice": 130,
+   "marks": 5,
+   "marks_on_slice": 3,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "7478f4d48bdaa611a998e5898e3cb66d49883f1b76b4d045b0c7ec6870f0777c",
+   "mm": [
+    145.0,
+    167.0
+   ]
+  },
+  {
+   "cohort": "NIMH",
+   "person": "sub-ON87550",
+   "slice": 144,
+   "marks": 19,
+   "marks_on_slice": 5,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "7e4cf7d5dc5278fc7fcda078b6af59c1dc6766b6d54aea3030e60ee4e8cde2ae",
+   "mm": [
+    146.0,
+    183.0
+   ]
+  },
+  {
+   "cohort": "NIMH",
+   "person": "sub-ON88700",
+   "slice": 128,
+   "marks": 5,
+   "marks_on_slice": 2,
+   "regions": [
+    "JC",
+    "PV"
+   ],
+   "flair_sha256": "810b2d5d35847642ce2840997fe52713a7328b45b8f934feca5ebc855e1d0e9b",
+   "mm": [
+    159.03275299072266,
+    187.0
+   ]
+  }
+ ]
+}

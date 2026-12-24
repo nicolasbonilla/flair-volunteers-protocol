@@ -1,0 +1,1177 @@
+{
+ "what": "Counts added on December 24, 2026, in the last review of the text; all post hoc. FLAMeS maps, marks of 3 mm or more, unless another tool or size is named.",
+ "ways_of_counting": {
+  "Leipzig": {
+   "as_planned": {
+    "k": 20,
+    "n": 74,
+    "pct": 27.0,
+    "ci95": [
+     17.4,
+     38.6
+    ],
+    "reading": "above the margin"
+   },
+   "two_different_marks": {
+    "k": 15,
+    "n": 74,
+    "pct": 20.3,
+    "ci95": [
+     11.8,
+     31.2
+    ],
+    "reading": "inconclusive"
+   },
+   "strict_count": {
+    "k": 11,
+    "n": 74,
+    "pct": 14.9,
+    "ci95": [
+     7.7,
+     25.0
+    ],
+    "reading": "inconclusive"
+   },
+   "three_or_more_periventricular_marks": {
+    "k": 3,
+    "n": 74,
+    "pct": 4.1,
+    "ci95": [
+     0.8,
+     11.4
+    ],
+    "reading": "below the margin"
+   }
+  },
+  "NIMH": {
+   "as_planned": {
+    "k": 65,
+    "n": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ],
+    "reading": "above the margin"
+   },
+   "two_different_marks": {
+    "k": 65,
+    "n": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ],
+    "reading": "above the margin"
+   },
+   "strict_count": {
+    "k": 46,
+    "n": 73,
+    "pct": 63.0,
+    "ci95": [
+     50.9,
+     74.0
+    ],
+    "reading": "above the margin"
+   },
+   "three_or_more_periventricular_marks": {
+    "k": 58,
+    "n": 73,
+    "pct": 79.5,
+    "ci95": [
+     68.4,
+     88.0
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "both": {
+   "as_planned": {
+    "k": 85,
+    "n": 147,
+    "pct": 57.8,
+    "ci95": [
+     49.4,
+     65.9
+    ],
+    "reading": "above the margin"
+   },
+   "two_different_marks": {
+    "k": 80,
+    "n": 147,
+    "pct": 54.4,
+    "ci95": [
+     46.0,
+     62.6
+    ],
+    "reading": "above the margin"
+   },
+   "strict_count": {
+    "k": 57,
+    "n": 147,
+    "pct": 38.8,
+    "ci95": [
+     30.9,
+     47.2
+    ],
+    "reading": "above the margin"
+   },
+   "three_or_more_periventricular_marks": {
+    "k": 61,
+    "n": 147,
+    "pct": 41.5,
+    "ci95": [
+     33.4,
+     49.9
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "Bonn": {
+   "as_planned": {
+    "k": 37,
+    "n": 76,
+    "pct": 48.7,
+    "ci95": [
+     37.0,
+     60.4
+    ],
+    "reading": "above the margin"
+   },
+   "two_different_marks": {
+    "k": 37,
+    "n": 76,
+    "pct": 48.7,
+    "ci95": [
+     37.0,
+     60.4
+    ],
+    "reading": "above the margin"
+   },
+   "strict_count": {
+    "k": 32,
+    "n": 76,
+    "pct": 42.1,
+    "ci95": [
+     30.9,
+     54.0
+    ],
+    "reading": "above the margin"
+   },
+   "three_or_more_periventricular_marks": {
+    "k": 19,
+    "n": 76,
+    "pct": 25.0,
+    "ci95": [
+     15.8,
+     36.3
+    ],
+    "reading": "above the margin"
+   }
+  }
+ },
+ "pattern_rests_on_one_mark": {
+  "Leipzig": 5,
+  "NIMH": 0,
+  "both": 5,
+  "Bonn": 0
+ },
+ "two_different_marks_by_site_every_tool": {
+  "FLAMeS": {
+   "Leipzig": {
+    "k": 15,
+    "n": 74,
+    "pct": 20.3,
+    "ci95": [
+     11.8,
+     31.2
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 65,
+    "n": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 80,
+    "n": 147,
+    "pct": 54.4,
+    "ci95": [
+     46.0,
+     62.6
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "LST-AI": {
+   "Leipzig": {
+    "k": 16,
+    "n": 74,
+    "pct": 21.6,
+    "ci95": [
+     12.9,
+     32.7
+    ],
+    "reading": "above the margin"
+   },
+   "NIMH": {
+    "k": 46,
+    "n": 73,
+    "pct": 63.0,
+    "ci95": [
+     50.9,
+     74.0
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 62,
+    "n": 147,
+    "pct": 42.2,
+    "ci95": [
+     34.1,
+     50.6
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "MindGlide": {
+   "Leipzig": {
+    "k": 25,
+    "n": 74,
+    "pct": 33.8,
+    "ci95": [
+     23.2,
+     45.7
+    ],
+    "reading": "above the margin"
+   },
+   "NIMH": {
+    "k": 70,
+    "n": 73,
+    "pct": 95.9,
+    "ci95": [
+     88.5,
+     99.1
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 95,
+    "n": 147,
+    "pct": 64.6,
+    "ci95": [
+     56.3,
+     72.3
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "WMH-SynthSeg": {
+   "Leipzig": {
+    "k": 72,
+    "n": 74,
+    "pct": 97.3,
+    "ci95": [
+     90.6,
+     99.7
+    ],
+    "reading": "above the margin"
+   },
+   "NIMH": {
+    "k": 44,
+    "n": 73,
+    "pct": 60.3,
+    "ci95": [
+     48.1,
+     71.5
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 116,
+    "n": 147,
+    "pct": 78.9,
+    "ci95": [
+     71.4,
+     85.2
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "SAMSEG": {
+   "Leipzig": {
+    "k": 10,
+    "n": 74,
+    "pct": 13.5,
+    "ci95": [
+     6.7,
+     23.5
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 17,
+    "n": 73,
+    "pct": 23.3,
+    "ci95": [
+     14.2,
+     34.6
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 27,
+    "n": 147,
+    "pct": 18.4,
+    "ci95": [
+     12.5,
+     25.6
+    ],
+    "reading": "above the margin"
+   }
+  }
+ },
+ "volume_rule_by_site_every_tool": {
+  "FLAMeS": {
+   "Leipzig": {
+    "k": 15,
+    "n": 74,
+    "pct": 20.3,
+    "ci95": [
+     11.8,
+     31.2
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 65,
+    "n": 73,
+    "pct": 89.0,
+    "ci95": [
+     79.5,
+     95.1
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 80,
+    "n": 147,
+    "pct": 54.4,
+    "ci95": [
+     46.0,
+     62.6
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "LST-AI": {
+   "Leipzig": {
+    "k": 14,
+    "n": 74,
+    "pct": 18.9,
+    "ci95": [
+     10.7,
+     29.7
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 38,
+    "n": 73,
+    "pct": 52.1,
+    "ci95": [
+     40.0,
+     63.9
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 52,
+    "n": 147,
+    "pct": 35.4,
+    "ci95": [
+     27.7,
+     43.7
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "MindGlide": {
+   "Leipzig": {
+    "k": 15,
+    "n": 74,
+    "pct": 20.3,
+    "ci95": [
+     11.8,
+     31.2
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 69,
+    "n": 73,
+    "pct": 94.5,
+    "ci95": [
+     86.6,
+     98.5
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 84,
+    "n": 147,
+    "pct": 57.1,
+    "ci95": [
+     48.7,
+     65.3
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "WMH-SynthSeg": {
+   "Leipzig": {
+    "k": 71,
+    "n": 74,
+    "pct": 95.9,
+    "ci95": [
+     88.6,
+     99.2
+    ],
+    "reading": "above the margin"
+   },
+   "NIMH": {
+    "k": 42,
+    "n": 73,
+    "pct": 57.5,
+    "ci95": [
+     45.4,
+     69.0
+    ],
+    "reading": "above the margin"
+   },
+   "both": {
+    "k": 113,
+    "n": 147,
+    "pct": 76.9,
+    "ci95": [
+     69.2,
+     83.4
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "SAMSEG": {
+   "Leipzig": {
+    "k": 6,
+    "n": 74,
+    "pct": 8.1,
+    "ci95": [
+     3.0,
+     16.8
+    ],
+    "reading": "inconclusive"
+   },
+   "NIMH": {
+    "k": 14,
+    "n": 73,
+    "pct": 19.2,
+    "ci95": [
+     10.9,
+     30.1
+    ],
+    "reading": "inconclusive"
+   },
+   "both": {
+    "k": 20,
+    "n": 147,
+    "pct": 13.6,
+    "ci95": [
+     8.5,
+     20.2
+    ],
+    "reading": "inconclusive"
+   }
+  }
+ },
+ "ages_19_to_30_three_Siemens_sites": {
+  "as_planned": {
+   "k": 33,
+   "n": 121,
+   "pct": 27.3,
+   "ci95": [
+    19.6,
+    36.1
+   ],
+   "reading": "above the margin"
+  },
+  "two_different_marks": {
+   "k": 28,
+   "n": 121,
+   "pct": 23.1,
+   "ci95": [
+    16.0,
+    31.7
+   ],
+   "reading": "above the margin"
+  },
+  "strict_count": {
+   "k": 22,
+   "n": 121,
+   "pct": 18.2,
+   "ci95": [
+    11.8,
+    26.2
+   ],
+   "reading": "inconclusive"
+  },
+  "three_or_more_periventricular_marks": {
+   "k": 7,
+   "n": 121,
+   "pct": 5.8,
+   "ci95": [
+    2.4,
+    11.6
+   ],
+   "reading": "below the margin"
+  }
+ },
+ "ages_21_to_30_Bonn": {
+  "as_planned": {
+   "k": 14,
+   "n": 44,
+   "pct": 31.8,
+   "ci95": [
+    18.6,
+    47.6
+   ],
+   "reading": "above the margin"
+  },
+  "two_different_marks": {
+   "k": 14,
+   "n": 44,
+   "pct": 31.8,
+   "ci95": [
+    18.6,
+    47.6
+   ],
+   "reading": "above the margin"
+  },
+  "strict_count": {
+   "k": 12,
+   "n": 44,
+   "pct": 27.3,
+   "ci95": [
+    15.0,
+    42.8
+   ],
+   "reading": "above the margin"
+  },
+  "three_or_more_periventricular_marks": {
+   "k": 4,
+   "n": 44,
+   "pct": 9.1,
+   "ci95": [
+    2.5,
+    21.7
+   ],
+   "reading": "inconclusive"
+  }
+ },
+ "ages_19_to_30_NIMH": {
+  "as_planned": {
+   "k": 28,
+   "n": 32,
+   "pct": 87.5,
+   "ci95": [
+    71.0,
+    96.5
+   ],
+   "reading": "above the margin"
+  },
+  "two_different_marks": {
+   "k": 28,
+   "n": 32,
+   "pct": 87.5,
+   "ci95": [
+    71.0,
+    96.5
+   ],
+   "reading": "above the margin"
+  },
+  "strict_count": {
+   "k": 19,
+   "n": 32,
+   "pct": 59.4,
+   "ci95": [
+    40.6,
+    76.3
+   ],
+   "reading": "above the margin"
+  },
+  "three_or_more_periventricular_marks": {
+   "k": 23,
+   "n": 32,
+   "pct": 71.9,
+   "ci95": [
+    53.3,
+    86.3
+   ],
+   "reading": "above the margin"
+  }
+ },
+ "marks_per_person": {
+  "Leipzig": {
+   "all": 1.97,
+   "in_the_regions_that_count": 1.38
+  },
+  "NIMH": {
+   "all": 8.81,
+   "in_the_regions_that_count": 6.82
+  },
+  "both": {
+   "all": 5.37,
+   "in_the_regions_that_count": 4.08
+  },
+  "Bonn": {
+   "all": 4.97,
+   "in_the_regions_that_count": 2.97
+  }
+ },
+ "marks_that_touch_a_ventricle_and_lie_in_the_two_zones": {
+  "Leipzig": {
+   "k": 64,
+   "n": 71,
+   "pct": 90.1,
+   "ci95_people_resampled": [
+    82.5,
+    96.5
+   ]
+  },
+  "NIMH": {
+   "k": 304,
+   "n": 367,
+   "pct": 82.8,
+   "ci95_people_resampled": [
+    77.9,
+    87.6
+   ]
+  },
+  "both": {
+   "k": 368,
+   "n": 438,
+   "pct": 84.0,
+   "ci95_people_resampled": [
+    79.6,
+    88.2
+   ]
+  },
+  "Bonn": {
+   "k": 116,
+   "n": 130,
+   "pct": 89.2,
+   "ci95_people_resampled": [
+    82.8,
+    95.2
+   ]
+  },
+  "MSLesSeg_FLAMeS": {
+   "k": 219,
+   "n": 363,
+   "pct": 60.3,
+   "ci95_people_resampled": [
+    55.4,
+    65.6
+   ]
+  },
+  "MSLesSeg_expert": {
+   "k": 186,
+   "n": 339,
+   "pct": 54.9,
+   "ci95_people_resampled": [
+    49.4,
+    60.2
+   ]
+  }
+ },
+ "marks_in_the_two_zones": {
+  "Leipzig": {
+   "k": 82,
+   "n": 146,
+   "pct": 56.2,
+   "ci95_people_resampled": [
+    46.6,
+    65.6
+   ]
+  },
+  "NIMH": {
+   "k": 409,
+   "n": 643,
+   "pct": 63.6,
+   "ci95_people_resampled": [
+    56.5,
+    70.4
+   ]
+  },
+  "both": {
+   "k": 491,
+   "n": 789,
+   "pct": 62.2,
+   "ci95_people_resampled": [
+    56.0,
+    67.9
+   ]
+  },
+  "Bonn": {
+   "k": 168,
+   "n": 378,
+   "pct": 44.4,
+   "ci95_people_resampled": [
+    38.2,
+    53.4
+   ]
+  },
+  "MSLesSeg_FLAMeS": {
+   "k": 344,
+   "n": 1389,
+   "pct": 24.8,
+   "ci95_people_resampled": [
+    20.2,
+    29.6
+   ]
+  },
+  "MSLesSeg_expert": {
+   "k": 310,
+   "n": 1443,
+   "pct": 21.5,
+   "ci95_people_resampled": [
+    17.5,
+    25.7
+   ]
+  }
+ },
+ "study_marks": {
+  "all": 789,
+  "touching_a_ventricle_and_the_cortex": 115,
+  "of_these_in_the_posterior_zone": 109,
+  "in_the_two_zones": 491,
+  "in_the_two_zones_without_touching_a_ventricle": 123
+ },
+ "MSLesSeg": {
+  "scale_of_the_template": {
+   "what": "length in the template / length in the person (cube root of the determinant of the published matrix of the FLAIR image, first visit)",
+   "people": 53,
+   "median": 1.118,
+   "range": [
+    1.028,
+    1.525
+   ],
+   "3_mm_in_the_template_are": 2.7,
+   "15_mm_in_the_template_are": 13.4,
+   "sha256_of_mat_files.zip": "645b0fdfc0591d973db8a1bc612d6ef1cd688b486804c578d2c553813b60ffce"
+  },
+  "FLAMeS": {
+   "in_the_template_as_analyzed": {
+    "people": 53,
+    "pattern": 49,
+    "strict_count": {
+     "met": 49,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 42,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 7
+    },
+    "at_least_15_mm": {
+     "met": 39,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 10
+    },
+    "marks": 1389,
+    "marks_under_15_mm_pct": 83.5,
+    "marks_in_the_two_zones_pct": 24.8
+   },
+   "scale_of_the_person_mean": {
+    "people": 53,
+    "pattern": 49,
+    "strict_count": {
+     "met": 49,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 42,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 7
+    },
+    "at_least_15_mm": {
+     "met": 35,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 14
+    },
+    "marks": 1373,
+    "marks_under_15_mm_pct": 86.5,
+    "marks_in_the_two_zones_pct": 26.0
+   },
+   "scale_of_the_person_smallest_axis": {
+    "people": 53,
+    "pattern": 49,
+    "strict_count": {
+     "met": 49,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 42,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 7
+    },
+    "at_least_15_mm": {
+     "met": 36,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 13
+    },
+    "marks": 1383,
+    "marks_under_15_mm_pct": 85.3,
+    "marks_in_the_two_zones_pct": 25.6
+   },
+   "scale_of_the_person_largest_axis": {
+    "people": 53,
+    "pattern": 49,
+    "strict_count": {
+     "met": 49,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 42,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 7
+    },
+    "at_least_15_mm": {
+     "met": 33,
+     "of_those_who_met_the_pattern_as_produced": 49,
+     "lost_it": 16
+    },
+    "marks": 1346,
+    "marks_under_15_mm_pct": 87.6,
+    "marks_in_the_two_zones_pct": 26.9
+   }
+  },
+  "expert": {
+   "in_the_template_as_analyzed": {
+    "people": 53,
+    "pattern": 51,
+    "strict_count": {
+     "met": 51,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 46,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 5
+    },
+    "at_least_15_mm": {
+     "met": 39,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 12
+    },
+    "marks": 1443,
+    "marks_under_15_mm_pct": 84.5,
+    "marks_in_the_two_zones_pct": 21.5
+   },
+   "scale_of_the_person_mean": {
+    "people": 53,
+    "pattern": 51,
+    "strict_count": {
+     "met": 51,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 46,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 5
+    },
+    "at_least_15_mm": {
+     "met": 39,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 12
+    },
+    "marks": 1435,
+    "marks_under_15_mm_pct": 87.6,
+    "marks_in_the_two_zones_pct": 22.7
+   },
+   "scale_of_the_person_smallest_axis": {
+    "people": 53,
+    "pattern": 51,
+    "strict_count": {
+     "met": 51,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 46,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 5
+    },
+    "at_least_15_mm": {
+     "met": 39,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 12
+    },
+    "marks": 1441,
+    "marks_under_15_mm_pct": 86.1,
+    "marks_in_the_two_zones_pct": 22.4
+   },
+   "scale_of_the_person_largest_axis": {
+    "people": 53,
+    "pattern": 51,
+    "strict_count": {
+     "met": 51,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 0
+    },
+    "zone_rule": {
+     "met": 46,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 5
+    },
+    "at_least_15_mm": {
+     "met": 38,
+     "of_those_who_met_the_pattern_as_produced": 51,
+     "lost_it": 13
+    },
+    "marks": 1423,
+    "marks_under_15_mm_pct": 88.3,
+    "marks_in_the_two_zones_pct": 22.8
+   }
+  },
+  "people_with_16_or_fewer_expert_marked_lesions": {
+   "people": 18,
+   "FLAMeS": {
+    "pattern": 15,
+    "strict_count": 15
+   },
+   "expert": {
+    "pattern": 16,
+    "strict_count": 16
+   }
+  }
+ },
+ "failed_scans": {
+  "younger_than_50": {
+   "FLAMeS": {
+    "k": 85,
+    "n": 147,
+    "pct": 57.8,
+    "ci95": [
+     49.4,
+     65.9
+    ],
+    "reading": "above the margin",
+    "failed": 7,
+    "failed_counted_as_negative_pct": 55.2,
+    "failed_counted_as_positive_pct": 59.7
+   },
+   "LST-AI": {
+    "k": 67,
+    "n": 147,
+    "pct": 45.6,
+    "ci95": [
+     37.4,
+     54.0
+    ],
+    "reading": "above the margin",
+    "failed": 7,
+    "failed_counted_as_negative_pct": 43.5,
+    "failed_counted_as_positive_pct": 48.1
+   },
+   "MindGlide": {
+    "k": 95,
+    "n": 147,
+    "pct": 64.6,
+    "ci95": [
+     56.3,
+     72.3
+    ],
+    "reading": "above the margin",
+    "failed": 7,
+    "failed_counted_as_negative_pct": 61.7,
+    "failed_counted_as_positive_pct": 66.2
+   },
+   "WMH-SynthSeg": {
+    "k": 116,
+    "n": 147,
+    "pct": 78.9,
+    "ci95": [
+     71.4,
+     85.2
+    ],
+    "reading": "above the margin",
+    "failed": 7,
+    "failed_counted_as_negative_pct": 75.3,
+    "failed_counted_as_positive_pct": 79.9
+   },
+   "SAMSEG": {
+    "k": 28,
+    "n": 147,
+    "pct": 19.0,
+    "ci95": [
+     13.0,
+     26.3
+    ],
+    "reading": "above the margin",
+    "failed": 7,
+    "failed_counted_as_negative_pct": 18.2,
+    "failed_counted_as_positive_pct": 22.7
+   }
+  },
+  "50_or_older": {
+   "FLAMeS": {
+    "k": 288,
+    "n": 329,
+    "pct": 87.5,
+    "ci95": [
+     83.5,
+     90.9
+    ],
+    "reading": "above the margin",
+    "failed": 11,
+    "failed_counted_as_negative_pct": 84.7,
+    "failed_counted_as_positive_pct": 87.9
+   },
+   "LST-AI": {
+    "k": 285,
+    "n": 329,
+    "pct": 86.6,
+    "ci95": [
+     82.5,
+     90.1
+    ],
+    "reading": "above the margin",
+    "failed": 11,
+    "failed_counted_as_negative_pct": 83.8,
+    "failed_counted_as_positive_pct": 87.1
+   },
+   "MindGlide": {
+    "k": 288,
+    "n": 329,
+    "pct": 87.5,
+    "ci95": [
+     83.5,
+     90.9
+    ],
+    "reading": "above the margin",
+    "failed": 11,
+    "failed_counted_as_negative_pct": 84.7,
+    "failed_counted_as_positive_pct": 87.9
+   },
+   "WMH-SynthSeg": {
+    "k": 320,
+    "n": 329,
+    "pct": 97.3,
+    "ci95": [
+     94.9,
+     98.7
+    ],
+    "reading": "above the margin",
+    "failed": 11,
+    "failed_counted_as_negative_pct": 94.1,
+    "failed_counted_as_positive_pct": 97.4
+   },
+   "SAMSEG": {
+    "k": 214,
+    "n": 329,
+    "pct": 65.0,
+    "ci95": [
+     59.6,
+     70.2
+    ],
+    "reading": "above the margin",
+    "failed": 11,
+    "failed_counted_as_negative_pct": 62.9,
+    "failed_counted_as_positive_pct": 66.2
+   }
+  }
+ },
+ "NIMH_vascular_risk": {
+  "people": 73,
+  "reported_high_blood_pressure": 0,
+  "reported_neurological_illness": 0,
+  "answered_no_to_both": 70,
+  "no_answer": 3,
+  "none_of_these": "neither reported, measured blood pressure below 140/90 mm Hg, body mass index below 30, and no significant medical condition",
+  "pattern_in_those_with_none": {
+   "FLAMeS": {
+    "k": 48,
+    "n": 54,
+    "pct": 88.9,
+    "ci95": [
+     77.4,
+     95.8
+    ],
+    "reading": "above the margin"
+   },
+   "LST-AI": {
+    "k": 36,
+    "n": 54,
+    "pct": 66.7,
+    "ci95": [
+     52.5,
+     78.9
+    ],
+    "reading": "above the margin"
+   },
+   "MindGlide": {
+    "k": 52,
+    "n": 54,
+    "pct": 96.3,
+    "ci95": [
+     87.3,
+     99.5
+    ],
+    "reading": "above the margin"
+   },
+   "WMH-SynthSeg": {
+    "k": 32,
+    "n": 54,
+    "pct": 59.3,
+    "ci95": [
+     45.0,
+     72.4
+    ],
+    "reading": "above the margin"
+   },
+   "SAMSEG": {
+    "k": 15,
+    "n": 54,
+    "pct": 27.8,
+    "ci95": [
+     16.5,
+     41.6
+    ],
+    "reading": "above the margin"
+   }
+  },
+  "pattern_with_the_limit_of_130_80": {
+   "k": 37,
+   "n": 43,
+   "pct": 86.0,
+   "ci95": [
+    72.1,
+    94.7
+   ],
+   "reading": "above the margin"
+  }
+ }
+}

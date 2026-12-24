@@ -1,0 +1,94 @@
+A. Ages 19-30, three sites with nearly the same FLAIR sequence on Siemens 3 T, and NIMH
+  three Siemens sites                FLAMeS        33/121, 27.3 (19.6-36.1); failed 17, bounds 23.9-36.2
+  NIMH                               FLAMeS        28/32, 87.5 (71.0-96.5); failed 0, bounds 87.5-87.5
+     by site [(18, 68), (14, 44), (1, 9)] exact P across the three = 0.535
+     zone rule: three Siemens sites 3/121, 2.5 (0.5-7.1); without Leipzig 2/53, 3.8 (0.5-13.0); NIMH 4/32, 12.5 (3.5-29.0)
+     15 mm: three Siemens sites 0/121, 0.0 (0.0-3.0); without Leipzig 0/53, 0.0 (0.0-6.7); NIMH 20/32, 62.5 (43.7-78.9)
+  three Siemens sites                LST-AI        31/121, 25.6 (18.1-34.4); failed 17, bounds 22.5-34.8
+  NIMH                               LST-AI        19/32, 59.4 (40.6-76.3); failed 0, bounds 59.4-59.4
+     by site [(16, 68), (14, 44), (1, 9)] exact P across the three = 0.436
+     zone rule: three Siemens sites 10/121, 8.3 (4.0-14.7); without Leipzig 6/53, 11.3 (4.3-23.0); NIMH 8/32, 25.0 (11.5-43.4)
+     15 mm: three Siemens sites 1/121, 0.8 (0.0-4.5); without Leipzig 0/53, 0.0 (0.0-6.7); NIMH 2/32, 6.2 (0.8-20.8)
+  three Siemens sites                MindGlide     42/121, 34.7 (26.3-43.9); failed 17, bounds 30.4-42.8
+  NIMH                               MindGlide     29/32, 90.6 (75.0-98.0); failed 0, bounds 90.6-90.6
+     by site [(24, 68), (13, 44), (5, 9)] exact P across the three = 0.335
+     zone rule: three Siemens sites 21/121, 17.4 (11.1-25.3); without Leipzig 9/53, 17.0 (8.1-29.8); NIMH 19/32, 59.4 (40.6-76.3)
+     15 mm: three Siemens sites 4/121, 3.3 (0.9-8.2); without Leipzig 2/53, 3.8 (0.5-13.0); NIMH 19/32, 59.4 (40.6-76.3)
+  three Siemens sites                WMH-SynthSeg  117/121, 96.7 (91.8-99.1); failed 17, bounds 84.8-97.1
+  NIMH                               WMH-SynthSeg  20/32, 62.5 (43.7-78.9); failed 0, bounds 62.5-62.5
+     by site [(66, 68), (42, 44), (9, 9)] exact P across the three = 0.740
+     zone rule: three Siemens sites 52/121, 43.0 (34.0-52.3); without Leipzig 23/53, 43.4 (29.8-57.7); NIMH 3/32, 9.4 (2.0-25.0)
+     15 mm: three Siemens sites 103/121, 85.1 (77.5-90.9); without Leipzig 44/53, 83.0 (70.2-91.9); NIMH 13/32, 40.6 (23.7-59.4)
+  three Siemens sites                SAMSEG        11/121, 9.1 (4.6-15.7); failed 17, bounds 8.0-20.3
+  NIMH                               SAMSEG        8/32, 25.0 (11.5-43.4); failed 0, bounds 25.0-25.0
+     by site [(9, 68), (2, 44), (0, 9)] exact P across the three = 0.224
+     zone rule: three Siemens sites 4/121, 3.3 (0.9-8.2); without Leipzig 0/53, 0.0 (0.0-6.7); NIMH 2/32, 6.2 (0.8-20.8)
+     15 mm: three Siemens sites 1/121, 0.8 (0.0-4.5); without Leipzig 0/53, 0.0 (0.0-6.7); NIMH 0/32, 0.0 (0.0-10.9)
+B. At least one brain region marked (enough for DIS when the optic nerve or the spinal cord supplies the other)
+  Leipzig and NIMH, younger than 50  FLAMeS        121/147, 82.3 (75.2-88.1); failed 7, bounds 78.6-83.1
+  Bonn                               FLAMeS        56/76, 73.7 (62.3-83.1); failed 9, bounds 65.9-76.5
+  Leipzig and NIMH, younger than 50  LST-AI        115/147, 78.2 (70.7-84.6); failed 7, bounds 74.7-79.2
+  Bonn                               LST-AI        60/76, 78.9 (68.1-87.5); failed 9, bounds 70.6-81.2
+  Leipzig and NIMH, younger than 50  MindGlide     147/147, 100.0 (97.5-100.0); failed 7, bounds 95.5-100.0
+  Bonn                               MindGlide     76/76, 100.0 (95.3-100.0); failed 9, bounds 89.4-100.0
+  Leipzig and NIMH, younger than 50  WMH-SynthSeg  147/147, 100.0 (97.5-100.0); failed 7, bounds 95.5-100.0
+  Bonn                               WMH-SynthSeg  76/76, 100.0 (95.3-100.0); failed 9, bounds 89.4-100.0
+  Leipzig and NIMH, younger than 50  SAMSEG        83/147, 56.5 (48.0-64.6); failed 7, bounds 53.9-58.4
+  Bonn                               SAMSEG        42/76, 55.3 (43.4-66.7); failed 9, bounds 49.4-60.0
+C. Age within one scanner and protocol
+  Leipzig, younger than 50           FLAMeS        20/74, 27.0 (17.4-38.6); failed 7, bounds 24.7-33.3
+  Leipzig, 55-75                     FLAMeS        28/28, 100.0 (87.7-100.0); failed 0, bounds 100.0-100.0
+  Bonn, 21-30                        FLAMeS        14/44, 31.8 (18.6-47.6); failed 9, bounds 26.4-43.4
+  Bonn, 31-45                        FLAMeS        9/13, 69.2 (38.6-90.9); failed 0, bounds 69.2-69.2
+  Bonn, 46-65                        FLAMeS        14/19, 73.7 (48.8-90.9); failed 0, bounds 73.7-73.7
+  Leipzig, younger than 50           LST-AI        19/74, 25.7 (16.2-37.2); failed 7, bounds 23.5-32.1
+  Leipzig, 55-75                     LST-AI        25/28, 89.3 (71.8-97.7); failed 0, bounds 89.3-89.3
+  Bonn, 21-30                        LST-AI        14/44, 31.8 (18.6-47.6); failed 9, bounds 26.4-43.4
+  Bonn, 31-45                        LST-AI        7/13, 53.8 (25.1-80.8); failed 0, bounds 53.8-53.8
+  Bonn, 46-65                        LST-AI        13/19, 68.4 (43.4-87.4); failed 0, bounds 68.4-68.4
+  Leipzig, younger than 50           MindGlide     25/74, 33.8 (23.2-45.7); failed 7, bounds 30.9-39.5
+  Leipzig, 55-75                     MindGlide     22/28, 78.6 (59.0-91.7); failed 0, bounds 78.6-78.6
+  Bonn, 21-30                        MindGlide     13/44, 29.5 (16.8-45.2); failed 9, bounds 24.5-41.5
+  Bonn, 31-45                        MindGlide     5/13, 38.5 (13.9-68.4); failed 0, bounds 38.5-38.5
+  Bonn, 46-65                        MindGlide     10/19, 52.6 (28.9-75.6); failed 0, bounds 52.6-52.6
+  Leipzig, younger than 50           WMH-SynthSeg  72/74, 97.3 (90.6-99.7); failed 7, bounds 88.9-97.5
+  Leipzig, 55-75                     WMH-SynthSeg  28/28, 100.0 (87.7-100.0); failed 0, bounds 100.0-100.0
+  Bonn, 21-30                        WMH-SynthSeg  42/44, 95.5 (84.5-99.4); failed 9, bounds 79.2-96.2
+  Bonn, 31-45                        WMH-SynthSeg  13/13, 100.0 (75.3-100.0); failed 0, bounds 100.0-100.0
+  Bonn, 46-65                        WMH-SynthSeg  19/19, 100.0 (82.4-100.0); failed 0, bounds 100.0-100.0
+  Leipzig, younger than 50           SAMSEG        10/74, 13.5 (6.7-23.5); failed 7, bounds 12.3-21.0
+  Leipzig, 55-75                     SAMSEG        23/28, 82.1 (63.1-93.9); failed 0, bounds 82.1-82.1
+  Bonn, 21-30                        SAMSEG        2/44, 4.5 (0.6-15.5); failed 9, bounds 3.8-20.8
+  Bonn, 31-45                        SAMSEG        0/13, 0.0 (0.0-24.7); failed 0, bounds 0.0-0.0
+  Bonn, 46-65                        SAMSEG        6/19, 31.6 (12.6-56.6); failed 0, bounds 31.6-31.6
+D. Share of the FLAMeS components of 3 mm or more that lie in the two zones (interval: people resampled)
+  Leipzig and NIMH, younger than 50  491/789, 62.2 (56.2-68.0); 147 people
+  Bonn                               168/378, 44.4 (38.1-53.2); 76 people
+  four other healthy sets            47/84, 56.0 (40.4-81.0); 32 people
+  MS, Cornell, 3D FLAIR              177/689, 25.7 (18.5-35.9); 20 people
+  MS, MSLesSeg, FLAMeS               344/1389, 24.8 (20.1-29.5); 53 people
+  MS, MSLesSeg, expert               310/1443, 21.5 (17.5-25.7); 53 people
+E. People with MS by number of expert-marked lesions of 3 mm or more (MSLesSeg)
+  0-10 lesions, n = 9: expert as produced 7, zone rule 4, 15 mm 2; FLAMeS as produced 6, zone rule 3, 15 mm 2
+  0-16 lesions, n = 18: expert as produced 16, zone rule 12, 15 mm 9; FLAMeS as produced 15, zone rule 9, 15 mm 9
+  17-29 lesions, n = 17: expert as produced 17, zone rule 16, 15 mm 13; FLAMeS as produced 16, zone rule 16, 15 mm 13
+  30-999 lesions, n = 18: expert as produced 18, zone rule 18, 15 mm 17; FLAMeS as produced 18, zone rule 17, 15 mm 17
+F. Stricter counts, and dependence on one component (FLAMeS in healthy adults younger than 50; MS)
+  Leipzig      as produced 20/74, 27.0 (17.4-38.6); 3 or more periventricular 3/74, 4.1 (0.8-11.4); Barkhof 3 of 4 without contrast 1/74, 1.4 (0.0-7.3); undone by removing one component 17/20, 85.0 (62.1-96.8)
+  NIMH         as produced 65/73, 89.0 (79.5-95.1); 3 or more periventricular 58/73, 79.5 (68.4-88.0); Barkhof 3 of 4 without contrast 29/73, 39.7 (28.5-51.9); undone by removing one component 13/65, 20.0 (11.1-31.8)
+  both         as produced 85/147, 57.8 (49.4-65.9); 3 or more periventricular 61/147, 41.5 (33.4-49.9); Barkhof 3 of 4 without contrast 30/147, 20.4 (14.2-27.8); undone by removing one component 30/85, 35.3 (25.2-46.4)
+  MS, expert   as produced 51/53, 96.2 (87.0-99.5); 3 or more periventricular 45/53, 84.9 (72.4-93.3); Barkhof 3 of 4 without contrast 42/53, 79.2 (65.9-89.2); undone by removing one component 4/51, 7.8 (2.2-18.9)
+  MS, FLAMeS   as produced 49/53, 92.5 (81.8-97.9); 3 or more periventricular 43/53, 81.1 (68.0-90.6); Barkhof 3 of 4 without contrast 43/53, 81.1 (68.0-90.6); undone by removing one component 4/49, 8.2 (2.3-19.6)
+G. Two tools at once
+  FLAMeS + LST-AI, Leipzig and NIMH, younger than 50: 58/147, 39.5 (31.5-47.8)
+  FLAMeS + LST-AI, Bonn: 28/76, 36.8 (26.1-48.7)
+  FLAMeS + MindGlide, Leipzig and NIMH, younger than 50: 74/147, 50.3 (42.0-58.7)
+  FLAMeS + MindGlide, Bonn: 19/76, 25.0 (15.8-36.3)
+  FLAMeS + SAMSEG, Leipzig and NIMH, younger than 50: 23/147, 15.6 (10.2-22.5)
+  FLAMeS + SAMSEG, Bonn: 7/76, 9.2 (3.8-18.1)
+  LST-AI + SAMSEG, Leipzig and NIMH, younger than 50: 17/147, 11.6 (6.9-17.9)
+  LST-AI + SAMSEG, Bonn: 7/76, 9.2 (3.8-18.1)
+H. Marked volume of the FLAMeS maps that met the pattern, mL
+  Leipzig, younger than 50: all 74 maps, median 0.06; the 20 with the pattern, median 0.161, smallest 0.019, under 1 mL 19
+  NIMH, younger than 50: all 73 maps, median 0.93; the 65 with the pattern, median 1.071, smallest 0.158, under 1 mL 30
+  Bonn: all 76 maps, median 0.11; the 37 with the pattern, median 0.295, smallest 0.028, under 1 mL 31

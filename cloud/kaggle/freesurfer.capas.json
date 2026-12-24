@@ -1,0 +1,62 @@
+{
+ "layers": [
+  [
+   "sha256:9088cdb84e397c480d4c5f1675d1aa6928c3e8b5b30c57b68a756d5d1fda4d80",
+   72820450,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "ADD layer.tar.xz / # buildkit"
+  ],
+  [
+   "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   32,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "WORKDIR /root"
+  ],
+  [
+   "sha256:b26fc25c2d3798c792a3903114bacde1c6fa46fb23362cb33790aca343e0c7bc",
+   200195090,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c dnf -y update &&     dnf -y install wget findutils libgomp procps-ng libXt libXext ncurses-compat-libs unzip python3 # buildkit"
+  ],
+  [
+   "sha256:eddf405cbe60861b1a0b485a7aa8123f7198ae6909a9c64ff067d79d41221b2d",
+   11326435196,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c wget --progress=bar:force:noscroll https://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/8.2.0/freesurfer-Rocky8-8.2.0-1.x86_64.rpm &&"
+  ],
+  [
+   "sha256:269ef4a49c549ad23228ad0732bb9ffee267d3172118317ead91d0fc41152de8",
+   2694032969,
+   "application/vnd.docker.image.rootfs.diff.tar.gzip",
+   "RUN /bin/sh -c FREESURFER_HOME=$FREESURFER_HOME $FREESURFER_HOME/bin/fs_install_mcr R2019b # buildkit"
+  ]
+ ],
+ "config": {
+  "Env": [
+   "PATH=/usr/local/freesurfer/8.2.0-1/bin:/usr/local/freesurfer/8.2.0-1/fsfast/bin:/usr/local/freesurfer/8.2.0-1/tktools:/usr/local/freesurfer/8.2.0-1/mni/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+   "FREESURFER_HOME=/usr/local/freesurfer/8.2.0-1",
+   "SUBJECTS_DIR=/usr/local/freesurfer/8.2.0-1/subjects",
+   "FIX_VERTEX_AREA=",
+   "FMRI_ANALYSIS_DIR=/usr/local/freesurfer/8.2.0-1/fsfast",
+   "FREESURFER_HOME_FSPYTHON=/usr/local/freesurfer/8.2.0-1",
+   "FREESURFER=/usr/local/freesurfer/8.2.0-1",
+   "FSFAST_HOME=/usr/local/freesurfer/8.2.0-1/fsfast",
+   "FSF_OUTPUT_FORMAT=nii.gz",
+   "FS_OVERRIDE=0",
+   "FUNCTIONALS_DIR=/usr/local/freesurfer/8.2.0-1/sessions",
+   "LOCAL_DIR=/usr/local/freesurfer/8.2.0-1/local",
+   "MINC_BIN_DIR=/usr/local/freesurfer/8.2.0-1/mni/bin",
+   "MINC_LIB_DIR=/usr/local/freesurfer/8.2.0-1/mni/lib",
+   "MNI_DATAPATH=/usr/local/freesurfer/8.2.0-1/mni/data",
+   "MNI_DIR=/usr/local/freesurfer/8.2.0-1/mni",
+   "MNI_PERL5LIB=/usr/local/freesurfer/8.2.0-1/mni/share/perl5",
+   "OS=Linux",
+   "PERL5LIB=/usr/local/freesurfer/8.2.0-1/mni/share/perl5"
+  ],
+  "Cmd": [
+   "/bin/bash"
+  ],
+  "WorkingDir": "/root",
+  "ArgsEscaped": true
+ }
+}

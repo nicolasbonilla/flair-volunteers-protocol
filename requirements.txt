@@ -1,0 +1,7 @@
+# Python 3.11.4; the versions with which the stored result files were computed
+numpy==2.2.6
+scipy==1.13.1
+statsmodels==0.15.0
+nibabel==5.3.3
+matplotlib==3.9.0
+pytest==8.4.2

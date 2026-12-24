@@ -1,0 +1,72 @@
+{
+ "Leipzig, younger than 50": {
+  "measured": 74,
+  "cortex_to_white_matter": 1.2333,
+  "ventricles_to_white_matter": 0.4021,
+  "pattern": {
+   "k": 20,
+   "n": 74,
+   "pct": 27.0
+  }
+ },
+ "NIMH, younger than 50": {
+  "measured": 73,
+  "cortex_to_white_matter": 1.0755,
+  "ventricles_to_white_matter": 0.428,
+  "pattern": {
+   "k": 65,
+   "n": 73,
+   "pct": 89.0
+  }
+ },
+ "Bonn": {
+  "measured": 76,
+  "cortex_to_white_matter": 1.23075,
+  "ventricles_to_white_matter": 0.38115,
+  "pattern": {
+   "k": 37,
+   "n": 76,
+   "pct": 48.7
+  }
+ },
+ "Copenhagen": {
+  "measured": 9,
+  "cortex_to_white_matter": 1.219,
+  "ventricles_to_white_matter": 0.5425,
+  "pattern": {
+   "k": 1,
+   "n": 9,
+   "pct": 11.1
+  }
+ },
+ "ds004958": {
+  "measured": 6,
+  "cortex_to_white_matter": 1.19095,
+  "ventricles_to_white_matter": 0.40145,
+  "pattern": {
+   "k": 1,
+   "n": 7,
+   "pct": 14.3
+  }
+ },
+ "Cornell, controls": {
+  "measured": 4,
+  "cortex_to_white_matter": 1.07015,
+  "ventricles_to_white_matter": 0.2236,
+  "pattern": {
+   "k": 3,
+   "n": 7,
+   "pct": 42.9
+  }
+ },
+ "ON-Harmony, GE MR750": {
+  "measured": 9,
+  "cortex_to_white_matter": 1.0987,
+  "ventricles_to_white_matter": 0.3108,
+  "pattern": {
+   "k": 0,
+   "n": 9,
+   "pct": 0.0
+  }
+ }
+}

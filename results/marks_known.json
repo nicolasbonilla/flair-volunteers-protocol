@@ -1,0 +1,187 @@
+{
+ "note": "post hoc, computed on 2026-12-24 with marks.py",
+ "at_random": {
+  "Bonn": {
+   "people": 76,
+   "failed": 0,
+   "marks": 378,
+   "marks_in_the_two_zones_pct": 44.4,
+   "as_produced": 37,
+   "as_produced_pct": 48.7,
+   "zone_rule": 7,
+   "zone_rule_pct": 9.2,
+   "at_random_mean_pct": 19.9,
+   "at_random_p2.5_p97.5": [
+    15.8,
+    23.7
+   ],
+   "each_mark_once": 32
+  },
+  "Leipzig, younger than 50": {
+   "people": 74,
+   "failed": 0,
+   "marks": 146,
+   "marks_in_the_two_zones_pct": 56.2,
+   "as_produced": 20,
+   "as_produced_pct": 27.0,
+   "zone_rule": 2,
+   "zone_rule_pct": 2.7,
+   "at_random_mean_pct": 9.0,
+   "at_random_p2.5_p97.5": [
+    5.4,
+    12.2
+   ],
+   "each_mark_once": 11
+  },
+  "NIMH, younger than 50": {
+   "people": 73,
+   "failed": 0,
+   "marks": 643,
+   "marks_in_the_two_zones_pct": 63.6,
+   "as_produced": 65,
+   "as_produced_pct": 89.0,
+   "zone_rule": 21,
+   "zone_rule_pct": 28.8,
+   "at_random_mean_pct": 45.0,
+   "at_random_p2.5_p97.5": [
+    37.0,
+    52.1
+   ],
+   "each_mark_once": 46
+  },
+  "Leipzig and NIMH, younger than 50": {
+   "people": 147,
+   "failed": 0,
+   "marks": 789,
+   "marks_in_the_two_zones_pct": 62.2,
+   "as_produced": 85,
+   "as_produced_pct": 57.8,
+   "zone_rule": 23,
+   "zone_rule_pct": 15.6,
+   "at_random_mean_pct": 26.8,
+   "at_random_p2.5_p97.5": [
+    22.4,
+    31.3
+   ],
+   "each_mark_once": 57
+  }
+ },
+ "same_place_pan": {
+  "one_person_two_visits": {
+   "pairs_listed": 58,
+   "pairs_with_a_failed_scan": 0,
+   "pairs_poorly_aligned": 0,
+   "median_distance_left_mm": 0.44,
+   "largest_distance_left_mm": 0.58,
+   "over_people": {
+    "people": 29,
+    "mean_pct": 92.8,
+    "ci95": [
+     90.1,
+     95.2
+    ]
+   },
+   "over_people_5_mm": {
+    "people": 29,
+    "mean_pct": 94.1,
+    "ci95": [
+     91.8,
+     96.2
+    ]
+   },
+   "people_without_marks": 0,
+   "all_marks": {
+    "marks": 1214,
+    "marked_again": 1135,
+    "pct": 93.5
+   },
+   "by_zone": {
+    "cap": {
+     "marks": 104,
+     "marked_again": 100,
+     "pct": 96.2
+    },
+    "posterior": {
+     "marks": 235,
+     "marked_again": 207,
+     "pct": 88.1
+    },
+    "other": {
+     "marks": 875,
+     "marked_again": 828,
+     "pct": 94.6
+    }
+   },
+   "by_size": {
+    "under_15_mm": {
+     "marks": 1066,
+     "marked_again": 988,
+     "pct": 92.7
+    },
+    "15_mm_or_more": {
+     "marks": 148,
+     "marked_again": 147,
+     "pct": 99.3
+    }
+   }
+  },
+  "another_person": {
+   "pairs_listed": 145,
+   "pairs_with_a_failed_scan": 0,
+   "pairs_poorly_aligned": 0,
+   "median_distance_left_mm": 1.67,
+   "largest_distance_left_mm": 2.8,
+   "over_people": {
+    "people": 29,
+    "mean_pct": 38.1,
+    "ci95": [
+     30.4,
+     46.5
+    ]
+   },
+   "over_people_5_mm": {
+    "people": 29,
+    "mean_pct": 48.0,
+    "ci95": [
+     39.3,
+     57.3
+    ]
+   },
+   "people_without_marks": 0,
+   "all_marks": {
+    "marks": 2765,
+    "marked_again": 779,
+    "pct": 28.2
+   },
+   "by_zone": {
+    "cap": {
+     "marks": 270,
+     "marked_again": 187,
+     "pct": 69.3
+    },
+    "posterior": {
+     "marks": 505,
+     "marked_again": 180,
+     "pct": 35.6
+    },
+    "other": {
+     "marks": 1990,
+     "marked_again": 412,
+     "pct": 20.7
+    }
+   },
+   "by_size": {
+    "under_15_mm": {
+     "marks": 2410,
+     "marked_again": 549,
+     "pct": 22.8
+    },
+    "15_mm_or_more": {
+     "marks": 355,
+     "marked_again": 230,
+     "pct": 64.8
+    }
+   }
+  }
+ }
+}

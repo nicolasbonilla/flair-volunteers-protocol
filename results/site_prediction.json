@@ -1,0 +1,197 @@
+{
+ "groups": {
+  "Leipzig <50": 74,
+  "NIMH <50": 73,
+  "GRAND <50": 25,
+  "Bonn": 76,
+  "ds004712": 9,
+  "ds004332": 9,
+  "ds004958": 7,
+  "Cornell controls": 7
+ },
+ "met": {
+  "FLAMeS": [
+   20,
+   65,
+   2,
+   37,
+   0,
+   1,
+   1,
+   3
+  ],
+  "LST-AI": [
+   19,
+   48,
+   4,
+   34,
+   4,
+   1,
+   1,
+   4
+  ],
+  "MindGlide": [
+   25,
+   70,
+   16,
+   28,
+   8,
+   5,
+   4,
+   2
+  ],
+  "WMH-SynthSeg": [
+   72,
+   44,
+   9,
+   74,
+   8,
+   9,
+   7,
+   4
+  ],
+  "SAMSEG": [
+   10,
+   18,
+   0,
+   8,
+   4,
+   0,
+   1,
+   2
+  ]
+ },
+ "result": {
+  "FLAMeS": {
+   "sites": 8,
+   "typical_site_pct": 25.6,
+   "ci95": [
+    8.9,
+    55.0
+   ],
+   "tau_logit": 1.61,
+   "prediction95_new_site": [
+    0.5,
+    96.0
+   ],
+   "check": {
+    "typical_site_pct": 32.6,
+    "tau_logit": 1.28,
+    "prediction95_new_site": [
+     1.6,
+     93.4
+    ]
+   }
+  },
+  "LST-AI": {
+   "sites": 8,
+   "typical_site_pct": 34.6,
+   "ci95": [
+    21.4,
+    50.6
+   ],
+   "tau_logit": 0.77,
+   "prediction95_new_site": [
+    6.4,
+    80.4
+   ],
+   "check": {
+    "typical_site_pct": 36.6,
+    "tau_logit": 0.76,
+    "prediction95_new_site": [
+     7.1,
+     81.5
+    ]
+   }
+  },
+  "MindGlide": {
+   "sites": 8,
+   "typical_site_pct": 62.2,
+   "ci95": [
+    38.8,
+    81.1
+   ],
+   "tau_logit": 1.24,
+   "prediction95_new_site": [
+    5.9,
+    97.7
+   ],
+   "check": {
+    "typical_site_pct": 60.0,
+    "tau_logit": 1.04,
+    "prediction95_new_site": [
+     8.8,
+     95.9
+    ]
+   }
+  },
+  "WMH-SynthSeg": {
+   "sites": 8,
+   "typical_site_pct": 89.4,
+   "ci95": [
+    66.3,
+    97.3
+   ],
+   "tau_logit": 1.78,
+   "prediction95_new_site": [
+    7.0,
+    99.9
+   ],
+   "check": {
+    "typical_site_pct": 83.3,
+    "tau_logit": 1.44,
+    "prediction95_new_site": [
+     10.1,
+     99.6
+    ]
+   }
+  },
+  "SAMSEG": {
+   "sites": 8,
+   "typical_site_pct": 13.9,
+   "ci95": [
+    7.4,
+    24.4
+   ],
+   "tau_logit": 0.71,
+   "prediction95_new_site": [
+    2.3,
+    52.8
+   ],
+   "check": {
+    "typical_site_pct": 18.3,
+    "tau_logit": 0.53,
+    "prediction95_new_site": [
+     4.9,
+     49.2
+    ]
+   }
+  },
+  "FLAMeS, without GRAND": {
+   "sites": 7,
+   "typical_site_pct": 30.4,
+   "ci95": [
+    10.3,
+    62.5
+   ],
+   "tau_logit": 1.58,
+   "prediction95_new_site": [
+    0.5,
+    97.3
+   ]
+  },
+  "FLAMeS, without GRAND and ds004712": {
+   "sites": 6,
+   "typical_site_pct": 39.9,
+   "ci95": [
+    17.0,
+    68.4
+   ],
+   "tau_logit": 1.32,
+   "prediction95_new_site": [
+    1.2,
+    97.4
+   ]
+  }
+ }
+}

@@ -15,6 +15,12 @@ STEPS = {
     "results/set_aside_scans.json": "code/set_aside_scans.py {out}",
     "results/brightness.json": "code/brightness.py {out}",
     "results/confirmation_two_runs.json": "posthoc/compare_runs.py posthoc/conf2_run1 posthoc/conf2 {out}",
+    "posthoc/scanners_primary/scanners_primary.json": "posthoc/scanners.py worklists/scanners_people.csv posthoc/scanners_primary {out} --primary --not-run LST-AI,MindGlide,WMH-SynthSeg,SAMSEG",
+    "posthoc/scanners_primary/beside_primary.json": "posthoc/beside.py scanners worklists/scanners_people.csv posthoc/scanners_primary {out} --primary",
+    "results/random_exact.json": "posthoc/random_exact.py . {out}",
+    "results/deep_gray.json": "posthoc/deep_gray_summary.py . {out}",
+    "results/marks_known.json": "posthoc/marks_known_data.py posthoc/marks_confirm.jsonl.gz posthoc/marks_pan.jsonl.gz posthoc {out}",
+    "posthoc/scanners_primary/students.json": "posthoc/scanners_students.py worklists/scanners_people.csv posthoc/scanners_primary/rows_scanners.jsonl {out}",
     "results/prespecified_extra.json": "code/prespecified_extra.py",                # writes in place: run on a copy
 }
 
