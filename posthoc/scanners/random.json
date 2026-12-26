@@ -1,0 +1,122 @@
+{
+ "NOT1ACH": {
+  "people": 20,
+  "failed": 0,
+  "marks": 30,
+  "marks_in_the_two_zones_pct": 53.3,
+  "as_produced": 4,
+  "as_produced_pct": 20.0,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 2.9,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   10.0
+  ]
+ },
+ "NOT2ING": {
+  "people": 19,
+  "failed": 1,
+  "marks": 41,
+  "marks_in_the_two_zones_pct": 53.7,
+  "as_produced": 7,
+  "as_produced_pct": 36.8,
+  "zone_rule": 1,
+  "zone_rule_pct": 5.3,
+  "at_random_mean_pct": 10.6,
+  "at_random_p2.5_p97.5": [
+   5.3,
+   15.8
+  ]
+ },
+ "OXF1PRI": {
+  "people": 15,
+  "failed": 5,
+  "marks": 22,
+  "marks_in_the_two_zones_pct": 45.5,
+  "as_produced": 5,
+  "as_produced_pct": 33.3,
+  "zone_rule": 1,
+  "zone_rule_pct": 6.7,
+  "at_random_mean_pct": 14.2,
+  "at_random_p2.5_p97.5": [
+   6.7,
+   20.0
+  ]
+ },
+ "OXF2PRI": {
+  "people": 17,
+  "failed": 3,
+  "marks": 23,
+  "marks_in_the_two_zones_pct": 65.2,
+  "as_produced": 5,
+  "as_produced_pct": 29.4,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 6.3,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   11.8
+  ]
+ },
+ "OXF3TRI": {
+  "people": 10,
+  "failed": 0,
+  "marks": 24,
+  "marks_in_the_two_zones_pct": 33.3,
+  "as_produced": 2,
+  "as_produced_pct": 20.0,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 12.6,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   20.0
+  ]
+ },
+ "NOT3GEM": {
+  "people": 9,
+  "failed": 0,
+  "marks": 1,
+  "marks_in_the_two_zones_pct": 0.0,
+  "as_produced": 0,
+  "as_produced_pct": 0.0,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 0.0,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   0.0
+  ]
+ },
+ "NOT4GEP": {
+  "people": 9,
+  "failed": 1,
+  "marks": 14,
+  "marks_in_the_two_zones_pct": 85.7,
+  "as_produced": 3,
+  "as_produced_pct": 33.3,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 2.0,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   11.1
+  ]
+ },
+ "OXF4GEP": {
+  "people": 8,
+  "failed": 2,
+  "marks": 17,
+  "marks_in_the_two_zones_pct": 64.7,
+  "as_produced": 3,
+  "as_produced_pct": 37.5,
+  "zone_rule": 0,
+  "zone_rule_pct": 0.0,
+  "at_random_mean_pct": 9.2,
+  "at_random_p2.5_p97.5": [
+   0.0,
+   25.0
+  ]
+ }
+}

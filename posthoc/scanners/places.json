@@ -1,0 +1,177 @@
+{
+ "note": "PLANS_NOTE.md, item 4",
+ "same_person_two_scanners": {
+  "pairs_listed": 240,
+  "pairs_with_a_failed_scan": 44,
+  "pairs_poorly_aligned": 0,
+  "median_distance_left_mm": 0.29,
+  "largest_distance_left_mm": 0.53,
+  "over_people": {
+   "people": 15,
+   "mean_pct": 86.2,
+   "ci95": [
+    71.8,
+    96.3
+   ]
+  },
+  "over_people_5_mm": {
+   "people": 15,
+   "mean_pct": 86.2,
+   "ci95": [
+    71.8,
+    96.3
+   ]
+  },
+  "people_without_marks": 4,
+  "all_marks": {
+   "marks": 333,
+   "marked_again": 311,
+   "pct": 93.4
+  },
+  "by_zone": {
+   "cap": {
+    "marks": 42,
+    "marked_again": 42,
+    "pct": 100.0
+   },
+   "posterior": {
+    "marks": 136,
+    "marked_again": 126,
+    "pct": 92.6
+   },
+   "other": {
+    "marks": 155,
+    "marked_again": 143,
+    "pct": 92.3
+   }
+  },
+  "by_size": {
+   "under_15_mm": {
+    "marks": 333,
+    "marked_again": 311,
+    "pct": 93.4
+   },
+   "15_mm_or_more": {
+    "marks": 0,
+    "marked_again": 0,
+    "pct": null
+   }
+  }
+ },
+ "same_person_same_scanner": {
+  "pairs_listed": 270,
+  "pairs_with_a_failed_scan": 0,
+  "pairs_poorly_aligned": 0,
+  "median_distance_left_mm": 0.21,
+  "largest_distance_left_mm": 0.45,
+  "over_people": {
+   "people": 7,
+   "mean_pct": 87.8,
+   "ci95": [
+    64.9,
+    99.7
+   ]
+  },
+  "over_people_5_mm": {
+   "people": 7,
+   "mean_pct": 87.8,
+   "ci95": [
+    64.9,
+    99.7
+   ]
+  },
+  "people_without_marks": 2,
+  "all_marks": {
+   "marks": 540,
+   "marked_again": 527,
+   "pct": 97.6
+  },
+  "by_zone": {
+   "cap": {
+    "marks": 130,
+    "marked_again": 122,
+    "pct": 93.8
+   },
+   "posterior": {
+    "marks": 225,
+    "marked_again": 225,
+    "pct": 100.0
+   },
+   "other": {
+    "marks": 185,
+    "marked_again": 180,
+    "pct": 97.3
+   }
+  },
+  "by_size": {
+   "under_15_mm": {
+    "marks": 540,
+    "marked_again": 527,
+    "pct": 97.6
+   },
+   "15_mm_or_more": {
+    "marks": 0,
+    "marked_again": 0,
+    "pct": null
+   }
+  }
+ },
+ "other_people_two_scanners": {
+  "pairs_listed": 4560,
+  "pairs_with_a_failed_scan": 990,
+  "pairs_poorly_aligned": 0,
+  "median_distance_left_mm": 1.45,
+  "largest_distance_left_mm": 2.76,
+  "over_people": {
+   "people": 16,
+   "mean_pct": 21.6,
+   "ci95": [
+    15.6,
+    27.5
+   ]
+  },
+  "over_people_5_mm": {
+   "people": 16,
+   "mean_pct": 28.3,
+   "ci95": [
+    21.4,
+    35.0
+   ]
+  },
+  "people_without_marks": 4,
+  "all_marks": {
+   "marks": 5803,
+   "marked_again": 975,
+   "pct": 16.8
+  },
+  "by_zone": {
+   "cap": {
+    "marks": 751,
+    "marked_again": 33,
+    "pct": 4.4
+   },
+   "posterior": {
+    "marks": 2401,
+    "marked_again": 644,
+    "pct": 26.8
+   },
+   "other": {
+    "marks": 2651,
+    "marked_again": 298,
+    "pct": 11.2
+   }
+  },
+  "by_size": {
+   "under_15_mm": {
+    "marks": 5803,
+    "marked_again": 975,
+    "pct": 16.8
+   },
+   "15_mm_or_more": {
+    "marks": 0,
+    "marked_again": 0,
+    "pct": null
+   }
+  }
+ }
+}
