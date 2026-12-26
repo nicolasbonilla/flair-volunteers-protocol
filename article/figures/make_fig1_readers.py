@@ -1,7 +1,7 @@
 """Fig. 1 of the article.
-A  healthy people placed in the brain DIS pattern: published human readings, unreviewed FLAMeS maps at 19 to 30 years on three Siemens scanners, and in the eight groups of the study, on one scale
+A  healthy people placed in the brain DIS pattern: published human readings, unreviewed FLAMeS maps at 19 to 30 years on three Siemens scanners, and in the nine groups of healthy adults of the study (Stockholm: posthoc/GROUPS_PLAN.md), on one scale
 B  the five tools at the two sites of the primary analysis 
-Numbers: numbers.json (B), posthoc/site_prediction.py, results/site_prediction.json, and results/practical_questions.txt (A); the two readings are typed from their articles. The referrals of students that an
+Numbers: numbers.json (B), posthoc/site_prediction.py, posthoc/groups/groups.json, posthoc/groups/site_prediction_nine.json, and results/practical_questions.txt (A); the two readings are typed from their articles. The referrals of students that an
 earlier version showed were taken out on 2026-12-24: they are not a count of the pattern.
 Usage: python make_fig1_readers.py -> Fig1.png, Fig1.pdf"""
 import json, re, sys
@@ -16,17 +16,17 @@ from matplotlib.patches import Patch
 from statistics_p1 import exact_interval
 
 N = json.load(open(P1 / "article/numbers.json", encoding="utf-8")); R, BC = N["registered"], N["by_cohort_tool"]
-NEW = json.load(open(P1 / "results/site_prediction.json", encoding="utf-8"))["result"]["FLAMeS"]
+NEW = json.load(open(P1 / "posthoc/groups/site_prediction_nine.json", encoding="utf-8"))["result"]["FLAMeS"]["nine"]; LATER = json.load(open(P1 / "posthoc/groups/groups.json", encoding="utf-8"))["Stockholm"]["tools"]["FLAMeS"]
 READERS = [("Hagens 2018, 3D FLAIR, consensus", 0, 26, ""), ("Gabelic 2014, 2D FLAIR, blinded", 4, 82, "≤")]
 LABEL = {"NIMH <50": "NIMH, GE MR750", "Bonn": "Bonn, Siemens Trio", "Cornell controls": "New York, Siemens Prisma Fit", "Leipzig <50": "Leipzig, Siemens Verio", "ds004958": "Boston, Siemens Prisma Fit", "ds004332": "Copenhagen, Siemens Prisma",
-         "GRAND <50": "GRAND, brain-only images", "ds004712": "Nottingham, GE MR750"}
+         "GRAND <50": "GRAND, brain-only images", "ds004712": "Nottingham, GE MR750", "Stockholm": "Stockholm, GE MR750"}
 EMPTY = {"ds004712": 7}          # completed scans on which FLAMeS marked nothing (posthoc/conf2/rows_conf2-h.jsonl)
-groups = sorted(((g, k, n) for g, k, n in zip(SP.GROUPS, SP.MET["FLAMeS"], SP.N)), key=lambda v: -v[1] / v[2])
+groups = sorted([*zip(SP.GROUPS, SP.MET["FLAMeS"], SP.N), ("Stockholm", LATER["k"], LATER["n"])], key=lambda v: -v[1] / v[2])
 assert {g for g, *_ in groups} == set(LABEL) and (R["tools_under_50"]["FLAMeS"]["x"], R["tools_under_50"]["FLAMeS"]["n"]) == (85, 147)
 
 same = re.search(r"three Siemens sites\s+FLAMeS\s+(\d+)/(\d+),", (P1 / "results/practical_questions.txt").read_text(encoding="utf-8")); same = tuple(int(v) for v in same.groups()); assert same == (33, 121)
 S.setup(); BLUE, GREY = S.COLOUR["FLAMeS"], "#555555"
-fig, (ax, bx) = S.plt.subplots(1, 2, figsize=(S.WIDTH, 3.8), gridspec_kw={"wspace": .60, "width_ratios": [1.18, 1], "left": .235, "right": .985, "top": .93, "bottom": .12})
+fig, (ax, bx) = S.plt.subplots(1, 2, figsize=(S.WIDTH, 4.0), gridspec_kw={"wspace": .60, "width_ratios": [1.18, 1], "left": .235, "right": .985, "top": .93, "bottom": .12})
 
 
 def row(a, y, k, n, colour, marker="o", less="", ms=4.6, bold=False, hollow=False, extra=""):
@@ -48,7 +48,7 @@ for g, k, n in groups:
 y -= 1.35; ax.axhspan(y - .45, y + .45, color=S.SHADE_BLUE, lw=0, zorder=0); row(ax, y, 85, 147, BLUE, "D", ms=4.4, bold=True); ticks.append((y, "Primary analysis: Leipzig + NIMH", S.INK))
 y -= 1.05; row(ax, y, 57, 147, BLUE, "D", ms=4.2, hollow=True); ticks.append((y, "The same, strict count†", S.INK))
 y -= 1.05; low, high = NEW["prediction95_new_site"]; ax.barh(y, high - low, left=low, height=.5, color="white", edgecolor=BLUE, lw=.9, hatch="////", zorder=2)
-ax.text(50, y, " 0.5% to 96% ", ha="center", va="center", fontsize=6.3, color=S.INK, zorder=4, bbox=dict(facecolor="white", edgecolor="none", pad=.8)); ticks.append((y, "Range to expect at a new site", S.INK)); assert (low, high) == (.5, 96.0)
+ax.text(50, y, " 0.7% to 97% ", ha="center", va="center", fontsize=6.3, color=S.INK, zorder=4, bbox=dict(facecolor="white", edgecolor="none", pad=.8)); ticks.append((y, "Range to expect at a new site", S.INK)); assert (low, high) == (.7, 96.8) and NEW["sites"] == 9
 ax.set_ylim(y - .8, .15); ax.set_yticks([t[0] for t in ticks], [t[1] for t in ticks]); ax.tick_params(axis="y", labelsize=6.6)
 for yy, text, colour in ((-.12, "Human readers", GREY), (head - .62, "FLAMeS maps, unreviewed", BLUE)):
     ax.text(-.02, yy, text, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=7, fontweight="bold", color=colour)

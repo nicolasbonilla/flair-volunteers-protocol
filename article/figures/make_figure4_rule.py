@@ -31,6 +31,10 @@ healthy = [("Study: Leipzig and NIMH, <50 y", "n = 147", False,
             {"as": sh(C["CH"]["pattern"]), "mm15": sh(C["CH"]["pattern_15mm"]), "zone": sh(C["CH"]["without_both"])}),
            ("Confirmation: four other data sets", f"n = {C['CH2']['pattern']['n']}", True,
             {"as": sh(C["CH2"]["pattern"]), "mm15": sh(C["CH2"]["pattern_15mm"]), "zone": sh(C["CH2"]["without_both"])})]
+LATER = HERE.parents[1] / "posthoc/groups/groups.json"          # one of the nine groups of healthy adults, counted later under posthoc/GROUPS_PLAN.md; there the rule and the size were descriptive
+if LATER.exists():
+    G = json.load(open(LATER, encoding="utf-8"))["Stockholm"]; iv = lambda d: (d["pct"], *d["ci95"])
+    healthy.append(("Later plan: Stockholm", f"n = {G['tools']['FLAMeS']['n']}", True, {"as": iv(G["tools"]["FLAMeS"]), "mm15": iv(G["size_15_mm"]), "zone": iv(G["zone_rule"])}))
 ms = [("Study: MSLesSeg", "n = 53", False,
        {"as": sh(PS["mslesseg"]["FLAMeS"]["pattern"]), "mm15": ex(E["MSLesSeg"]["FLAMeS"]["curve"]["15"]),
         "zone": sh(PS["mslesseg"]["FLAMeS"]["without_both"])}),
@@ -41,7 +45,8 @@ STYLE = {"as": dict(marker="o", color=S.MUTED, mfc=S.MUTED, label="As produced")
          "zone": dict(marker="D", color=S.COLOUR["FLAMeS"], mfc=S.COLOUR["FLAMeS"], label="Zone rule")}
 
 S.setup()
-fig, axes = S.plt.subplots(1, 2, figsize=(S.WIDTH, 2.7), gridspec_kw={"wspace": 0.12})
+HIGH = .621 + 2.079 * len(healthy) / 3          # inches: the margins stay, each data set has the same room
+fig, axes = S.plt.subplots(1, 2, figsize=(S.WIDTH, HIGH), gridspec_kw={"wspace": 0.12, "top": 1 - .324 / HIGH, "bottom": .297 / HIGH})
 OFFSET = {"as": 0.16, "mm15": -0.06, "zone": -0.28}
 for ax, rows, title, sub, target in ((axes[0], healthy, "Healthy adults", "with the brain DIS pattern · lower is better", 12),
                                      (axes[1], ms, "People with MS", "with the brain DIS pattern · higher is better", None)):
@@ -76,8 +81,8 @@ for ax, rows, title, sub, target in ((axes[0], healthy, "Healthy adults", "with 
 fig.legend(handles=[Line2D([], [], ls="", marker=STYLE[k]["marker"], color=STYLE[k]["color"], mfc=STYLE[k]["mfc"], ms=4.5,
                            label=STYLE[k]["label"]) for k in ("as", "mm15", "zone")]
            + [Line2D([], [], color=S.INK, lw=1.1, label="Exact 95% CI")],
-           loc="upper left", bbox_to_anchor=(0.12, 1.1), ncol=4, frameon=False, handletextpad=0.3, columnspacing=1.8)
-fig.text(0.125, -0.03, "Shaded rows: data not used to make the rule, analyzed under a plan timestamped before their images were downloaded.",
+           loc="upper left", bbox_to_anchor=(0.12, 1 + .27 / HIGH), ncol=4, frameon=False, handletextpad=0.3, columnspacing=1.8)
+fig.text(0.125, -.081 / HIGH, "Shaded rows: data not used to make the rule, analyzed under a plan timestamped before their images were downloaded.",
          fontsize=6.2, color=S.MUTED)
 S.save(fig, str(HERE / "figure4_base"))
 print("ok figure4_base")

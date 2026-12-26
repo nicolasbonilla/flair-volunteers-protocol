@@ -1,0 +1,23 @@
+{
+ "people": 53,
+ "met_on_the_expert_map": 51,
+ "of_them_met_with_TimeLesSeg": {
+  "k": 51,
+  "n": 51,
+  "pct": 100.0,
+  "ci95": [
+   93.0,
+   100.0
+  ]
+ },
+ "of_them_met_with_FLAMeS": {
+  "k": 49,
+  "n": 51,
+  "pct": 96.1,
+  "ci95": [
+   86.5,
+   99.5
+  ]
+ },
+ "kept_75_percent": true
+}

@@ -1,0 +1,166 @@
+{
+ "tool": "TimeLesSeg",
+ "healthy_adults_younger_than_50": {
+  "k": 139,
+  "n": 147,
+  "pct": 94.6,
+  "ci95": [
+   89.6,
+   97.6
+  ],
+  "failed": 7,
+  "reading": "above the margin",
+  "bounds_pct": [
+   90.3,
+   94.8
+  ],
+  "read": "The excess was also found with a tool released in 2026 that was designed to work whatever the scanner and the contrast."
+ },
+ "by_site": {
+  "Leipzig": {
+   "k": 68,
+   "n": 74,
+   "pct": 91.9,
+   "ci95": [
+    83.2,
+    97.0
+   ],
+   "failed": 7,
+   "reading": "above the margin",
+   "bounds_pct": [
+    84.0,
+    92.6
+   ]
+  },
+  "NIMH": {
+   "k": 71,
+   "n": 73,
+   "pct": 97.3,
+   "ci95": [
+    90.5,
+    99.7
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  }
+ },
+ "NIMH_minus_Leipzig": {
+  "points": 5.4,
+  "ci95": [
+   -2.6,
+   14.1
+  ],
+  "read": "No difference between NIMH and Leipzig was shown."
+ },
+ "marks": {
+  "mean_per_person": 10.7,
+  "median_volume_ml": 1.553,
+  "empty_maps": 0
+ },
+ "same_people_on_four_scanners": {
+  "changed": {
+   "k": 0,
+   "n": 15,
+   "pct": 0.0,
+   "ci95": [
+    0.0,
+    21.8
+   ],
+   "people_with_a_failed_scan": 5,
+   "bounds": [
+    1,
+    5
+   ],
+   "of": 20,
+   "people_by_number_of_scanners_with_the_pattern": [
+    0,
+    0,
+    0,
+    0,
+    15
+   ]
+  },
+  "exchange_test_outside_the_family_of_the_plan": {
+   "Q": 0.0,
+   "P": 1.0,
+   "people": 15,
+   "read": "no: too few people changed",
+   "failed_scans_counted_as_met": {
+    "Q": 3.0,
+    "P": 1.0,
+    "people": 20
+   },
+   "failed_scans_counted_as_not_met": {
+    "Q": 9.0,
+    "P": 0.03152,
+    "people": 20
+   }
+  },
+  "by_scanner_first_sessions": {
+   "NOT1ACH": {
+    "k": 19,
+    "n": 20,
+    "pct": 95.0,
+    "ci95": [
+     75.1,
+     99.9
+    ]
+   },
+   "NOT2ING": {
+    "k": 19,
+    "n": 19,
+    "pct": 100.0,
+    "ci95": [
+     82.4,
+     100.0
+    ]
+   },
+   "OXF1PRI": {
+    "k": 15,
+    "n": 15,
+    "pct": 100.0,
+    "ci95": [
+     78.2,
+     100.0
+    ]
+   },
+   "OXF2PRI": {
+    "k": 16,
+    "n": 17,
+    "pct": 94.1,
+    "ci95": [
+     71.3,
+     99.9
+    ]
+   }
+  }
+ },
+ "new_groups": {
+  "Stockholm": {
+   "k": 43,
+   "n": 45,
+   "pct": 95.6,
+   "ci95": [
+    84.9,
+    99.5
+   ],
+   "failed": 0,
+   "reading": "above the margin"
+  },
+  "Bonn epilepsy": {
+   "k": 52,
+   "n": 53,
+   "pct": 98.1,
+   "ci95": [
+    89.9,
+    100.0
+   ],
+   "failed": 5,
+   "reading": "above the margin",
+   "bounds_pct": [
+    89.7,
+    98.3
+   ]
+  }
+ }
+}

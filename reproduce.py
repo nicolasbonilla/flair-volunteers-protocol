@@ -25,6 +25,7 @@ STEPS = {
     "posthoc/scanners_primary/students.json": "posthoc/scanners_students.py worklists/scanners_people.csv posthoc/scanners_primary/rows_scanners.jsonl {out}",
     "posthoc/groups/groups.json": "posthoc/groups.py worklists/groups_people.csv posthoc/groups/planned {out} --not-run LST-AI:posthoc/PLANS_CHANGE.md MindGlide:posthoc/PLANS_CHANGE.md WMH-SynthSeg:posthoc/PLANS_CHANGE.md SAMSEG:posthoc/PLANS_CHANGE.md",
     "posthoc/groups/site_prediction_nine.json": "posthoc/site_prediction_nine.py posthoc/groups/groups.json {out}",
+    "posthoc/groups/newer_tool.json": "posthoc/newer_tool.py count worklists/newer_tool.csv posthoc/groups/scanners_people_primary.csv worklists/groups_people.csv posthoc/groups/rows_newer_tool.jsonl {out}",
     "results/prespecified_extra.json": "code/prespecified_extra.py",                # writes in place: run on a copy
 }
 

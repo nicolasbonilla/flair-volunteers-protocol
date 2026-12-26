@@ -9,7 +9,7 @@ P = SOURCE.parents[1]
 WORDS = {"make_figure3_where.py": (('"components ≥ 3 mm"', '("marks", "lesions")[i] + " ≥ 3 mm"'), ("{len(leipzig)} components", "{len(leipzig)} marks"), ("{len(ms_all):,} components", "{len(ms_all):,} lesions"),
                                    ("Position of the component center along its nearest lateral ventricle", "Position of the center along the nearest lateral ventricle"), ("FLAMeS components outlined by zone", "FLAMeS marks outlined by zone"),
                                    ("figsize=(S.WIDTH, 6.0)", "figsize=(S.WIDTH, 5.6)"), ("figsize=(S.WIDTH, 2.95)", "figsize=(S.WIDTH, 2.6)")),
-         "make_figure4_rule.py": (("Confirmation: Bonn controls (primary)", "Independent data: Bonn (primary)"), ("Confirmation: four other data sets", "Independent data: four other sets"), ("Confirmation: Cornell", "Independent data: Cornell"),
+         "make_figure4_rule.py": (("Confirmation: Bonn controls (primary)", "Independent data: Bonn (primary)"), ("Confirmation: four other data sets", "Independent data: four other sets"), ("Confirmation: Cornell", "Independent data: Cornell"), ("Later plan: Stockholm", "Independent data: Stockholm"),
                                   ("15-mm minimum lesion size", "15-mm minimum size"), ('"C" if target else "D"', '"A" if target else "B"'),
                                   ("Shaded rows: data not used to make the rule, analyzed under a plan timestamped before their images were downloaded.", "Shaded rows: data not used to write the rule, analyzed under a plan timestamped before their images were downloaded."))}
 which = sys.argv[1:] or ["3", "4"]
