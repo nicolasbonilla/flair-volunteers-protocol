@@ -42,7 +42,7 @@ def image():
     import csv
     row = next(r for r in csv.DictReader(open(ROOT / "code/cohort_list.csv", encoding="utf-8"))
                if f"{r['cohort']}_{r['person']}_v{r['visit']}" == SCAN)
-    raise SystemExit("needs the FLAIR image of this person (OpenNeuro) and its FLAMeS map and regions, which are not redistributed")
+    raise SystemExit("needs the FLAIR image of this person (OpenNeuro) and its FLAMeS map and regions, which are in the archives of maps/")
         for m in t.getmembers():
             if m.isfile() and Path(m.name).name in ("labels_on_flair.nii.gz", "flames.nii.gz"):
                 files[Path(m.name).name] = t.extractfile(m).read()

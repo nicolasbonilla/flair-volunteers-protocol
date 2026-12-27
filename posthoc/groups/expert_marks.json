@@ -1,0 +1,3627 @@
+{
+ "summary": {
+  "FLAMeS": {
+   "people": 100,
+   "people_without_a_map": 0,
+   "half": {
+    "normal": {
+     "k": 131,
+     "n": 2545,
+     "pct": 5.1,
+     "ci95": [
+      3.9,
+      6.5
+     ]
+    },
+    "lesion": {
+     "k": 912,
+     "n": 2794,
+     "pct": 32.6,
+     "ci95": [
+      29.2,
+      36.3
+     ]
+    },
+    "lesion_minus_normal_points": {
+     "value": 27.5,
+     "ci95": [
+      24.1,
+      31.1
+     ]
+    }
+   },
+   "any": {
+    "normal": {
+     "k": 402,
+     "n": 2545,
+     "pct": 15.8,
+     "ci95": [
+      13.5,
+      18.2
+     ]
+    },
+    "lesion": {
+     "k": 1539,
+     "n": 2794,
+     "pct": 55.1,
+     "ci95": [
+      51.8,
+      58.5
+     ]
+    },
+    "lesion_minus_normal_points": {
+     "value": 39.3,
+     "ci95": [
+      35.6,
+      43.0
+     ]
+    }
+   },
+   "voxels": {
+    "normal": {
+     "k": 14953,
+     "n": 151022,
+     "pct": 9.9,
+     "ci95": [
+      7.9,
+      11.9
+     ]
+    },
+    "lesion": {
+     "k": 102990,
+     "n": 222063,
+     "pct": 46.4,
+     "ci95": [
+      42.9,
+      49.9
+     ]
+    },
+    "lesion_minus_normal_points": {
+     "value": 36.5,
+     "ci95": [
+      33.2,
+      39.9
+     ]
+    }
+   },
+   "marks": {
+    "lesion": {
+     "k": 1384,
+     "n": 1464,
+     "pct": 94.5,
+     "ci95": [
+      93.2,
+      95.8
+     ]
+    },
+    "normal": {
+     "k": 72,
+     "n": 1464,
+     "pct": 4.9,
+     "ci95": [
+      3.7,
+      6.2
+     ]
+    },
+    "neither": {
+     "k": 8,
+     "n": 1464,
+     "pct": 0.5,
+     "ci95": [
+      0.2,
+      1.0
+     ]
+    }
+   },
+   "people_with_a_normal_region_marked": {
+    "k": 55,
+    "of_people_with_a_normal_region": 100
+   },
+   "read": "FLAMeS marked 5.1% (95% CI 3.9 to 6.5) of the regions that the experts had drawn as normal and 32.6% (29.2 to 36.3) of those they had drawn as MS lesion."
+  }
+ },
+ "per_person": {
+  "FLAMeS": {
+   "001": {
+    "normal": {
+     "half": [
+      0,
+      30
+     ],
+     "any": [
+      2,
+      30
+     ],
+     "voxels": [
+      39,
+      1373
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      24
+     ],
+     "any": [
+      12,
+      24
+     ],
+     "voxels": [
+      515,
+      973
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "002": {
+    "normal": {
+     "half": [
+      1,
+      30
+     ],
+     "any": [
+      1,
+      30
+     ],
+     "voxels": [
+      36,
+      1516
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      24
+     ],
+     "any": [
+      7,
+      24
+     ],
+     "voxels": [
+      150,
+      693
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "003": {
+    "normal": {
+     "half": [
+      2,
+      22
+     ],
+     "any": [
+      5,
+      22
+     ],
+     "voxels": [
+      441,
+      2084
+     ]
+    },
+    "lesion": {
+     "half": [
+      19,
+      38
+     ],
+     "any": [
+      27,
+      38
+     ],
+     "voxels": [
+      1208,
+      2138
+     ]
+    },
+    "marks": {
+     "lesion": 19,
+     "normal": 5,
+     "neither": 0
+    }
+   },
+   "004": {
+    "normal": {
+     "half": [
+      0,
+      24
+     ],
+     "any": [
+      2,
+      24
+     ],
+     "voxels": [
+      97,
+      1569
+     ]
+    },
+    "lesion": {
+     "half": [
+      10,
+      47
+     ],
+     "any": [
+      25,
+      47
+     ],
+     "voxels": [
+      1405,
+      3798
+     ]
+    },
+    "marks": {
+     "lesion": 24,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "005": {
+    "normal": {
+     "half": [
+      1,
+      22
+     ],
+     "any": [
+      8,
+      22
+     ],
+     "voxels": [
+      120,
+      1390
+     ]
+    },
+    "lesion": {
+     "half": [
+      11,
+      35
+     ],
+     "any": [
+      19,
+      35
+     ],
+     "voxels": [
+      649,
+      1437
+     ]
+    },
+    "marks": {
+     "lesion": 17,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "006": {
+    "normal": {
+     "half": [
+      0,
+      22
+     ],
+     "any": [
+      4,
+      22
+     ],
+     "voxels": [
+      90,
+      1042
+     ]
+    },
+    "lesion": {
+     "half": [
+      16,
+      29
+     ],
+     "any": [
+      22,
+      29
+     ],
+     "voxels": [
+      1609,
+      2567
+     ]
+    },
+    "marks": {
+     "lesion": 22,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "007": {
+    "normal": {
+     "half": [
+      0,
+      26
+     ],
+     "any": [
+      3,
+      26
+     ],
+     "voxels": [
+      24,
+      1865
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      10
+     ],
+     "any": [
+      7,
+      10
+     ],
+     "voxels": [
+      217,
+      407
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "008": {
+    "normal": {
+     "half": [
+      3,
+      24
+     ],
+     "any": [
+      6,
+      24
+     ],
+     "voxels": [
+      172,
+      924
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      35
+     ],
+     "any": [
+      15,
+      35
+     ],
+     "voxels": [
+      2135,
+      6311
+     ]
+    },
+    "marks": {
+     "lesion": 18,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "009": {
+    "normal": {
+     "half": [
+      1,
+      36
+     ],
+     "any": [
+      3,
+      36
+     ],
+     "voxels": [
+      107,
+      1238
+     ]
+    },
+    "lesion": {
+     "half": [
+      10,
+      24
+     ],
+     "any": [
+      16,
+      24
+     ],
+     "voxels": [
+      208,
+      434
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "010": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      0,
+      23
+     ],
+     "voxels": [
+      0,
+      1800
+     ]
+    },
+    "lesion": {
+     "half": [
+      1,
+      2
+     ],
+     "any": [
+      2,
+      2
+     ],
+     "voxels": [
+      40,
+      61
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "011": {
+    "normal": {
+     "half": [
+      2,
+      19
+     ],
+     "any": [
+      2,
+      19
+     ],
+     "voxels": [
+      31,
+      690
+     ]
+    },
+    "lesion": {
+     "half": [
+      1,
+      1
+     ],
+     "any": [
+      1,
+      1
+     ],
+     "voxels": [
+      28,
+      45
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 2,
+     "neither": 1
+    }
+   },
+   "012": {
+    "normal": {
+     "half": [
+      0,
+      18
+     ],
+     "any": [
+      3,
+      18
+     ],
+     "voxels": [
+      61,
+      1554
+     ]
+    },
+    "lesion": {
+     "half": [
+      7,
+      23
+     ],
+     "any": [
+      14,
+      23
+     ],
+     "voxels": [
+      623,
+      2942
+     ]
+    },
+    "marks": {
+     "lesion": 16,
+     "normal": 0,
+     "neither": 1
+    }
+   },
+   "013": {
+    "normal": {
+     "half": [
+      3,
+      27
+     ],
+     "any": [
+      6,
+      27
+     ],
+     "voxels": [
+      701,
+      3163
+     ]
+    },
+    "lesion": {
+     "half": [
+      13,
+      36
+     ],
+     "any": [
+      17,
+      36
+     ],
+     "voxels": [
+      3683,
+      5742
+     ]
+    },
+    "marks": {
+     "lesion": 15,
+     "normal": 0,
+     "neither": 2
+    }
+   },
+   "014": {
+    "normal": {
+     "half": [
+      1,
+      20
+     ],
+     "any": [
+      6,
+      20
+     ],
+     "voxels": [
+      420,
+      2192
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      30
+     ],
+     "any": [
+      14,
+      30
+     ],
+     "voxels": [
+      3150,
+      5636
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "015": {
+    "normal": {
+     "half": [
+      0,
+      27
+     ],
+     "any": [
+      0,
+      27
+     ],
+     "voxels": [
+      0,
+      568
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      10
+     ],
+     "any": [
+      5,
+      10
+     ],
+     "voxels": [
+      593,
+      2149
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "016": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      0,
+      23
+     ],
+     "voxels": [
+      0,
+      1749
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      16
+     ],
+     "any": [
+      7,
+      16
+     ],
+     "voxels": [
+      179,
+      530
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "017": {
+    "normal": {
+     "half": [
+      0,
+      24
+     ],
+     "any": [
+      4,
+      24
+     ],
+     "voxels": [
+      33,
+      1673
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      30
+     ],
+     "any": [
+      16,
+      30
+     ],
+     "voxels": [
+      2083,
+      4714
+     ]
+    },
+    "marks": {
+     "lesion": 25,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "018": {
+    "normal": {
+     "half": [
+      0,
+      32
+     ],
+     "any": [
+      4,
+      32
+     ],
+     "voxels": [
+      16,
+      1695
+     ]
+    },
+    "lesion": {
+     "half": [
+      22,
+      32
+     ],
+     "any": [
+      23,
+      32
+     ],
+     "voxels": [
+      723,
+      1102
+     ]
+    },
+    "marks": {
+     "lesion": 22,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "019": {
+    "normal": {
+     "half": [
+      3,
+      26
+     ],
+     "any": [
+      8,
+      26
+     ],
+     "voxels": [
+      80,
+      486
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      38
+     ],
+     "any": [
+      21,
+      38
+     ],
+     "voxels": [
+      953,
+      2316
+     ]
+    },
+    "marks": {
+     "lesion": 23,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "020": {
+    "normal": {
+     "half": [
+      1,
+      23
+     ],
+     "any": [
+      4,
+      23
+     ],
+     "voxels": [
+      26,
+      1294
+     ]
+    },
+    "lesion": {
+     "half": [
+      26,
+      44
+     ],
+     "any": [
+      35,
+      44
+     ],
+     "voxels": [
+      908,
+      1464
+     ]
+    },
+    "marks": {
+     "lesion": 25,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "021": {
+    "normal": {
+     "half": [
+      2,
+      33
+     ],
+     "any": [
+      9,
+      33
+     ],
+     "voxels": [
+      294,
+      1399
+     ]
+    },
+    "lesion": {
+     "half": [
+      15,
+      30
+     ],
+     "any": [
+      19,
+      30
+     ],
+     "voxels": [
+      1480,
+      2411
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 3,
+     "neither": 0
+    }
+   },
+   "022": {
+    "normal": {
+     "half": [
+      0,
+      34
+     ],
+     "any": [
+      4,
+      34
+     ],
+     "voxels": [
+      79,
+      1091
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      23
+     ],
+     "any": [
+      7,
+      23
+     ],
+     "voxels": [
+      161,
+      605
+     ]
+    },
+    "marks": {
+     "lesion": 5,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "023": {
+    "normal": {
+     "half": [
+      5,
+      20
+     ],
+     "any": [
+      11,
+      20
+     ],
+     "voxels": [
+      749,
+      1888
+     ]
+    },
+    "lesion": {
+     "half": [
+      26,
+      51
+     ],
+     "any": [
+      41,
+      51
+     ],
+     "voxels": [
+      2376,
+      4087
+     ]
+    },
+    "marks": {
+     "lesion": 42,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "024": {
+    "normal": {
+     "half": [
+      1,
+      37
+     ],
+     "any": [
+      3,
+      37
+     ],
+     "voxels": [
+      110,
+      2043
+     ]
+    },
+    "lesion": {
+     "half": [
+      18,
+      27
+     ],
+     "any": [
+      22,
+      27
+     ],
+     "voxels": [
+      505,
+      781
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "025": {
+    "normal": {
+     "half": [
+      0,
+      25
+     ],
+     "any": [
+      3,
+      25
+     ],
+     "voxels": [
+      22,
+      1613
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      19
+     ],
+     "any": [
+      10,
+      19
+     ],
+     "voxels": [
+      267,
+      783
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "026": {
+    "normal": {
+     "half": [
+      2,
+      27
+     ],
+     "any": [
+      4,
+      27
+     ],
+     "voxels": [
+      115,
+      1336
+     ]
+    },
+    "lesion": {
+     "half": [
+      10,
+      20
+     ],
+     "any": [
+      14,
+      20
+     ],
+     "voxels": [
+      626,
+      994
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "027": {
+    "normal": {
+     "half": [
+      0,
+      38
+     ],
+     "any": [
+      0,
+      38
+     ],
+     "voxels": [
+      0,
+      1371
+     ]
+    },
+    "lesion": {
+     "half": [
+      1,
+      11
+     ],
+     "any": [
+      3,
+      11
+     ],
+     "voxels": [
+      25,
+      312
+     ]
+    },
+    "marks": {
+     "lesion": 2,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "028": {
+    "normal": {
+     "half": [
+      2,
+      23
+     ],
+     "any": [
+      6,
+      23
+     ],
+     "voxels": [
+      316,
+      1856
+     ]
+    },
+    "lesion": {
+     "half": [
+      15,
+      32
+     ],
+     "any": [
+      22,
+      32
+     ],
+     "voxels": [
+      4696,
+      6797
+     ]
+    },
+    "marks": {
+     "lesion": 22,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "029": {
+    "normal": {
+     "half": [
+      1,
+      37
+     ],
+     "any": [
+      7,
+      37
+     ],
+     "voxels": [
+      442,
+      2372
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      39
+     ],
+     "any": [
+      14,
+      39
+     ],
+     "voxels": [
+      3051,
+      8732
+     ]
+    },
+    "marks": {
+     "lesion": 21,
+     "normal": 1,
+     "neither": 1
+    }
+   },
+   "030": {
+    "normal": {
+     "half": [
+      1,
+      20
+     ],
+     "any": [
+      1,
+      20
+     ],
+     "voxels": [
+      27,
+      1701
+     ]
+    },
+    "lesion": {
+     "half": [
+      0,
+      7
+     ],
+     "any": [
+      1,
+      7
+     ],
+     "voxels": [
+      8,
+      185
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "031": {
+    "normal": {
+     "half": [
+      0,
+      15
+     ],
+     "any": [
+      2,
+      15
+     ],
+     "voxels": [
+      19,
+      2685
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      23
+     ],
+     "any": [
+      5,
+      23
+     ],
+     "voxels": [
+      233,
+      870
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "032": {
+    "normal": {
+     "half": [
+      1,
+      26
+     ],
+     "any": [
+      2,
+      26
+     ],
+     "voxels": [
+      49,
+      1117
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      48
+     ],
+     "any": [
+      16,
+      48
+     ],
+     "voxels": [
+      276,
+      1391
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "033": {
+    "normal": {
+     "half": [
+      6,
+      34
+     ],
+     "any": [
+      11,
+      34
+     ],
+     "voxels": [
+      419,
+      1764
+     ]
+    },
+    "lesion": {
+     "half": [
+      7,
+      27
+     ],
+     "any": [
+      13,
+      27
+     ],
+     "voxels": [
+      1634,
+      3048
+     ]
+    },
+    "marks": {
+     "lesion": 9,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "034": {
+    "normal": {
+     "half": [
+      1,
+      22
+     ],
+     "any": [
+      2,
+      22
+     ],
+     "voxels": [
+      8,
+      739
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      19
+     ],
+     "any": [
+      11,
+      19
+     ],
+     "voxels": [
+      600,
+      1103
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "035": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      3,
+      23
+     ],
+     "voxels": [
+      12,
+      1145
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      18
+     ],
+     "any": [
+      12,
+      18
+     ],
+     "voxels": [
+      455,
+      870
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "036": {
+    "normal": {
+     "half": [
+      0,
+      22
+     ],
+     "any": [
+      1,
+      22
+     ],
+     "voxels": [
+      67,
+      1663
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      25
+     ],
+     "any": [
+      14,
+      25
+     ],
+     "voxels": [
+      222,
+      812
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "037": {
+    "normal": {
+     "half": [
+      6,
+      33
+     ],
+     "any": [
+      11,
+      33
+     ],
+     "voxels": [
+      453,
+      2082
+     ]
+    },
+    "lesion": {
+     "half": [
+      18,
+      25
+     ],
+     "any": [
+      22,
+      25
+     ],
+     "voxels": [
+      2575,
+      3721
+     ]
+    },
+    "marks": {
+     "lesion": 23,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "038": {
+    "normal": {
+     "half": [
+      0,
+      30
+     ],
+     "any": [
+      1,
+      30
+     ],
+     "voxels": [
+      11,
+      1120
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      24
+     ],
+     "any": [
+      14,
+      24
+     ],
+     "voxels": [
+      379,
+      1084
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "039": {
+    "normal": {
+     "half": [
+      2,
+      22
+     ],
+     "any": [
+      2,
+      22
+     ],
+     "voxels": [
+      31,
+      973
+     ]
+    },
+    "lesion": {
+     "half": [
+      0,
+      10
+     ],
+     "any": [
+      6,
+      10
+     ],
+     "voxels": [
+      76,
+      417
+     ]
+    },
+    "marks": {
+     "lesion": 4,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "040": {
+    "normal": {
+     "half": [
+      5,
+      23
+     ],
+     "any": [
+      10,
+      23
+     ],
+     "voxels": [
+      293,
+      1309
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      53
+     ],
+     "any": [
+      17,
+      53
+     ],
+     "voxels": [
+      1983,
+      6007
+     ]
+    },
+    "marks": {
+     "lesion": 26,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "041": {
+    "normal": {
+     "half": [
+      0,
+      18
+     ],
+     "any": [
+      4,
+      18
+     ],
+     "voxels": [
+      100,
+      1154
+     ]
+    },
+    "lesion": {
+     "half": [
+      12,
+      26
+     ],
+     "any": [
+      16,
+      26
+     ],
+     "voxels": [
+      734,
+      1261
+     ]
+    },
+    "marks": {
+     "lesion": 13,
+     "normal": 3,
+     "neither": 0
+    }
+   },
+   "042": {
+    "normal": {
+     "half": [
+      1,
+      32
+     ],
+     "any": [
+      3,
+      32
+     ],
+     "voxels": [
+      20,
+      1007
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      17
+     ],
+     "any": [
+      8,
+      17
+     ],
+     "voxels": [
+      415,
+      706
+     ]
+    },
+    "marks": {
+     "lesion": 7,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "043": {
+    "normal": {
+     "half": [
+      1,
+      24
+     ],
+     "any": [
+      3,
+      24
+     ],
+     "voxels": [
+      33,
+      1355
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      11
+     ],
+     "any": [
+      7,
+      11
+     ],
+     "voxels": [
+      88,
+      257
+     ]
+    },
+    "marks": {
+     "lesion": 3,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "044": {
+    "normal": {
+     "half": [
+      3,
+      19
+     ],
+     "any": [
+      6,
+      19
+     ],
+     "voxels": [
+      238,
+      904
+     ]
+    },
+    "lesion": {
+     "half": [
+      2,
+      16
+     ],
+     "any": [
+      7,
+      16
+     ],
+     "voxels": [
+      3919,
+      7670
+     ]
+    },
+    "marks": {
+     "lesion": 9,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "045": {
+    "normal": {
+     "half": [
+      1,
+      36
+     ],
+     "any": [
+      2,
+      36
+     ],
+     "voxels": [
+      43,
+      1881
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      20
+     ],
+     "any": [
+      12,
+      20
+     ],
+     "voxels": [
+      243,
+      578
+     ]
+    },
+    "marks": {
+     "lesion": 8,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "046": {
+    "normal": {
+     "half": [
+      5,
+      26
+     ],
+     "any": [
+      9,
+      26
+     ],
+     "voxels": [
+      291,
+      2525
+     ]
+    },
+    "lesion": {
+     "half": [
+      27,
+      52
+     ],
+     "any": [
+      45,
+      52
+     ],
+     "voxels": [
+      3047,
+      4604
+     ]
+    },
+    "marks": {
+     "lesion": 36,
+     "normal": 3,
+     "neither": 0
+    }
+   },
+   "047": {
+    "normal": {
+     "half": [
+      1,
+      29
+     ],
+     "any": [
+      5,
+      29
+     ],
+     "voxels": [
+      104,
+      1444
+     ]
+    },
+    "lesion": {
+     "half": [
+      18,
+      24
+     ],
+     "any": [
+      21,
+      24
+     ],
+     "voxels": [
+      1162,
+      1519
+     ]
+    },
+    "marks": {
+     "lesion": 17,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "048": {
+    "normal": {
+     "half": [
+      1,
+      27
+     ],
+     "any": [
+      3,
+      27
+     ],
+     "voxels": [
+      43,
+      1068
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      15
+     ],
+     "any": [
+      7,
+      15
+     ],
+     "voxels": [
+      512,
+      1162
+     ]
+    },
+    "marks": {
+     "lesion": 5,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "049": {
+    "normal": {
+     "half": [
+      1,
+      14
+     ],
+     "any": [
+      2,
+      14
+     ],
+     "voxels": [
+      83,
+      2815
+     ]
+    },
+    "lesion": {
+     "half": [
+      17,
+      66
+     ],
+     "any": [
+      35,
+      66
+     ],
+     "voxels": [
+      683,
+      2022
+     ]
+    },
+    "marks": {
+     "lesion": 24,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "050": {
+    "normal": {
+     "half": [
+      1,
+      29
+     ],
+     "any": [
+      3,
+      29
+     ],
+     "voxels": [
+      60,
+      1677
+     ]
+    },
+    "lesion": {
+     "half": [
+      2,
+      21
+     ],
+     "any": [
+      11,
+      21
+     ],
+     "voxels": [
+      288,
+      1062
+     ]
+    },
+    "marks": {
+     "lesion": 7,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "051": {
+    "normal": {
+     "half": [
+      2,
+      30
+     ],
+     "any": [
+      8,
+      30
+     ],
+     "voxels": [
+      247,
+      1902
+     ]
+    },
+    "lesion": {
+     "half": [
+      18,
+      59
+     ],
+     "any": [
+      34,
+      59
+     ],
+     "voxels": [
+      1599,
+      3614
+     ]
+    },
+    "marks": {
+     "lesion": 32,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "052": {
+    "normal": {
+     "half": [
+      1,
+      29
+     ],
+     "any": [
+      2,
+      29
+     ],
+     "voxels": [
+      32,
+      1279
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      22
+     ],
+     "any": [
+      12,
+      22
+     ],
+     "voxels": [
+      474,
+      1269
+     ]
+    },
+    "marks": {
+     "lesion": 11,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "053": {
+    "normal": {
+     "half": [
+      2,
+      35
+     ],
+     "any": [
+      4,
+      35
+     ],
+     "voxels": [
+      57,
+      1284
+     ]
+    },
+    "lesion": {
+     "half": [
+      13,
+      21
+     ],
+     "any": [
+      18,
+      21
+     ],
+     "voxels": [
+      905,
+      1865
+     ]
+    },
+    "marks": {
+     "lesion": 15,
+     "normal": 0,
+     "neither": 1
+    }
+   },
+   "054": {
+    "normal": {
+     "half": [
+      0,
+      34
+     ],
+     "any": [
+      1,
+      34
+     ],
+     "voxels": [
+      22,
+      1586
+     ]
+    },
+    "lesion": {
+     "half": [
+      0,
+      9
+     ],
+     "any": [
+      2,
+      9
+     ],
+     "voxels": [
+      21,
+      172
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "055": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      4,
+      23
+     ],
+     "voxels": [
+      51,
+      1461
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      17
+     ],
+     "any": [
+      8,
+      17
+     ],
+     "voxels": [
+      254,
+      546
+     ]
+    },
+    "marks": {
+     "lesion": 7,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "056": {
+    "normal": {
+     "half": [
+      0,
+      25
+     ],
+     "any": [
+      0,
+      25
+     ],
+     "voxels": [
+      0,
+      702
+     ]
+    },
+    "lesion": {
+     "half": [
+      0,
+      2
+     ],
+     "any": [
+      1,
+      2
+     ],
+     "voxels": [
+      74,
+      181
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "057": {
+    "normal": {
+     "half": [
+      0,
+      35
+     ],
+     "any": [
+      1,
+      35
+     ],
+     "voxels": [
+      1,
+      1116
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      33
+     ],
+     "any": [
+      13,
+      33
+     ],
+     "voxels": [
+      212,
+      896
+     ]
+    },
+    "marks": {
+     "lesion": 8,
+     "normal": 0,
+     "neither": 1
+    }
+   },
+   "058": {
+    "normal": {
+     "half": [
+      0,
+      15
+     ],
+     "any": [
+      1,
+      15
+     ],
+     "voxels": [
+      34,
+      1308
+     ]
+    },
+    "lesion": {
+     "half": [
+      16,
+      30
+     ],
+     "any": [
+      20,
+      30
+     ],
+     "voxels": [
+      784,
+      1309
+     ]
+    },
+    "marks": {
+     "lesion": 16,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "059": {
+    "normal": {
+     "half": [
+      0,
+      25
+     ],
+     "any": [
+      2,
+      25
+     ],
+     "voxels": [
+      83,
+      1563
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      29
+     ],
+     "any": [
+      20,
+      29
+     ],
+     "voxels": [
+      450,
+      1565
+     ]
+    },
+    "marks": {
+     "lesion": 15,
+     "normal": 0,
+     "neither": 1
+    }
+   },
+   "060": {
+    "normal": {
+     "half": [
+      0,
+      19
+     ],
+     "any": [
+      1,
+      19
+     ],
+     "voxels": [
+      4,
+      950
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      24
+     ],
+     "any": [
+      15,
+      24
+     ],
+     "voxels": [
+      320,
+      754
+     ]
+    },
+    "marks": {
+     "lesion": 13,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "061": {
+    "normal": {
+     "half": [
+      0,
+      30
+     ],
+     "any": [
+      4,
+      30
+     ],
+     "voxels": [
+      21,
+      1686
+     ]
+    },
+    "lesion": {
+     "half": [
+      11,
+      20
+     ],
+     "any": [
+      15,
+      20
+     ],
+     "voxels": [
+      462,
+      774
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "062": {
+    "normal": {
+     "half": [
+      6,
+      24
+     ],
+     "any": [
+      9,
+      24
+     ],
+     "voxels": [
+      357,
+      1045
+     ]
+    },
+    "lesion": {
+     "half": [
+      14,
+      20
+     ],
+     "any": [
+      16,
+      20
+     ],
+     "voxels": [
+      2372,
+      2988
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "063": {
+    "normal": {
+     "half": [
+      1,
+      25
+     ],
+     "any": [
+      4,
+      25
+     ],
+     "voxels": [
+      302,
+      2504
+     ]
+    },
+    "lesion": {
+     "half": [
+      19,
+      102
+     ],
+     "any": [
+      49,
+      102
+     ],
+     "voxels": [
+      1787,
+      5435
+     ]
+    },
+    "marks": {
+     "lesion": 39,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "064": {
+    "normal": {
+     "half": [
+      0,
+      35
+     ],
+     "any": [
+      1,
+      35
+     ],
+     "voxels": [
+      1,
+      1053
+     ]
+    },
+    "lesion": {
+     "half": [
+      7,
+      19
+     ],
+     "any": [
+      9,
+      19
+     ],
+     "voxels": [
+      289,
+      656
+     ]
+    },
+    "marks": {
+     "lesion": 8,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "065": {
+    "normal": {
+     "half": [
+      0,
+      17
+     ],
+     "any": [
+      4,
+      17
+     ],
+     "voxels": [
+      98,
+      1599
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      41
+     ],
+     "any": [
+      19,
+      41
+     ],
+     "voxels": [
+      537,
+      1754
+     ]
+    },
+    "marks": {
+     "lesion": 17,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "066": {
+    "normal": {
+     "half": [
+      0,
+      18
+     ],
+     "any": [
+      3,
+      18
+     ],
+     "voxels": [
+      159,
+      1778
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      45
+     ],
+     "any": [
+      21,
+      45
+     ],
+     "voxels": [
+      1255,
+      3643
+     ]
+    },
+    "marks": {
+     "lesion": 21,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "067": {
+    "normal": {
+     "half": [
+      0,
+      24
+     ],
+     "any": [
+      3,
+      24
+     ],
+     "voxels": [
+      22,
+      1213
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      17
+     ],
+     "any": [
+      12,
+      17
+     ],
+     "voxels": [
+      623,
+      1037
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "068": {
+    "normal": {
+     "half": [
+      1,
+      28
+     ],
+     "any": [
+      7,
+      28
+     ],
+     "voxels": [
+      180,
+      1689
+     ]
+    },
+    "lesion": {
+     "half": [
+      21,
+      41
+     ],
+     "any": [
+      26,
+      41
+     ],
+     "voxels": [
+      831,
+      1431
+     ]
+    },
+    "marks": {
+     "lesion": 21,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "069": {
+    "normal": {
+     "half": [
+      4,
+      20
+     ],
+     "any": [
+      6,
+      20
+     ],
+     "voxels": [
+      703,
+      2315
+     ]
+    },
+    "lesion": {
+     "half": [
+      10,
+      28
+     ],
+     "any": [
+      18,
+      28
+     ],
+     "voxels": [
+      2509,
+      4821
+     ]
+    },
+    "marks": {
+     "lesion": 16,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "070": {
+    "normal": {
+     "half": [
+      0,
+      12
+     ],
+     "any": [
+      3,
+      12
+     ],
+     "voxels": [
+      265,
+      2301
+     ]
+    },
+    "lesion": {
+     "half": [
+      12,
+      45
+     ],
+     "any": [
+      22,
+      45
+     ],
+     "voxels": [
+      2341,
+      6014
+     ]
+    },
+    "marks": {
+     "lesion": 24,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "071": {
+    "normal": {
+     "half": [
+      2,
+      28
+     ],
+     "any": [
+      5,
+      28
+     ],
+     "voxels": [
+      62,
+      1441
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      18
+     ],
+     "any": [
+      10,
+      18
+     ],
+     "voxels": [
+      225,
+      486
+     ]
+    },
+    "marks": {
+     "lesion": 8,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "072": {
+    "normal": {
+     "half": [
+      0,
+      24
+     ],
+     "any": [
+      0,
+      24
+     ],
+     "voxels": [
+      0,
+      701
+     ]
+    },
+    "lesion": {
+     "half": [
+      2,
+      6
+     ],
+     "any": [
+      4,
+      6
+     ],
+     "voxels": [
+      59,
+      259
+     ]
+    },
+    "marks": {
+     "lesion": 3,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "073": {
+    "normal": {
+     "half": [
+      3,
+      34
+     ],
+     "any": [
+      4,
+      34
+     ],
+     "voxels": [
+      35,
+      1701
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      16
+     ],
+     "any": [
+      12,
+      16
+     ],
+     "voxels": [
+      362,
+      880
+     ]
+    },
+    "marks": {
+     "lesion": 13,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "074": {
+    "normal": {
+     "half": [
+      0,
+      29
+     ],
+     "any": [
+      2,
+      29
+     ],
+     "voxels": [
+      19,
+      1122
+     ]
+    },
+    "lesion": {
+     "half": [
+      25,
+      50
+     ],
+     "any": [
+      34,
+      50
+     ],
+     "voxels": [
+      1671,
+      2812
+     ]
+    },
+    "marks": {
+     "lesion": 30,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "075": {
+    "normal": {
+     "half": [
+      3,
+      23
+     ],
+     "any": [
+      8,
+      23
+     ],
+     "voxels": [
+      342,
+      1798
+     ]
+    },
+    "lesion": {
+     "half": [
+      15,
+      46
+     ],
+     "any": [
+      26,
+      46
+     ],
+     "voxels": [
+      931,
+      2146
+     ]
+    },
+    "marks": {
+     "lesion": 19,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "076": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      4,
+      23
+     ],
+     "voxels": [
+      71,
+      1317
+     ]
+    },
+    "lesion": {
+     "half": [
+      7,
+      43
+     ],
+     "any": [
+      18,
+      43
+     ],
+     "voxels": [
+      1089,
+      3556
+     ]
+    },
+    "marks": {
+     "lesion": 23,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "077": {
+    "normal": {
+     "half": [
+      0,
+      18
+     ],
+     "any": [
+      3,
+      18
+     ],
+     "voxels": [
+      301,
+      2088
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      32
+     ],
+     "any": [
+      13,
+      32
+     ],
+     "voxels": [
+      624,
+      2049
+     ]
+    },
+    "marks": {
+     "lesion": 16,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "078": {
+    "normal": {
+     "half": [
+      4,
+      19
+     ],
+     "any": [
+      8,
+      19
+     ],
+     "voxels": [
+      130,
+      1183
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      27
+     ],
+     "any": [
+      11,
+      27
+     ],
+     "voxels": [
+      1093,
+      3832
+     ]
+    },
+    "marks": {
+     "lesion": 19,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "079": {
+    "normal": {
+     "half": [
+      0,
+      22
+     ],
+     "any": [
+      3,
+      22
+     ],
+     "voxels": [
+      32,
+      1627
+     ]
+    },
+    "lesion": {
+     "half": [
+      6,
+      25
+     ],
+     "any": [
+      9,
+      25
+     ],
+     "voxels": [
+      216,
+      1039
+     ]
+    },
+    "marks": {
+     "lesion": 9,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "080": {
+    "normal": {
+     "half": [
+      6,
+      27
+     ],
+     "any": [
+      11,
+      27
+     ],
+     "voxels": [
+      409,
+      1313
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      25
+     ],
+     "any": [
+      17,
+      25
+     ],
+     "voxels": [
+      1199,
+      2676
+     ]
+    },
+    "marks": {
+     "lesion": 13,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "081": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      2,
+      23
+     ],
+     "voxels": [
+      43,
+      1832
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      36
+     ],
+     "any": [
+      20,
+      36
+     ],
+     "voxels": [
+      645,
+      1738
+     ]
+    },
+    "marks": {
+     "lesion": 18,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "082": {
+    "normal": {
+     "half": [
+      3,
+      27
+     ],
+     "any": [
+      7,
+      27
+     ],
+     "voxels": [
+      537,
+      2148
+     ]
+    },
+    "lesion": {
+     "half": [
+      17,
+      30
+     ],
+     "any": [
+      22,
+      30
+     ],
+     "voxels": [
+      2527,
+      3603
+     ]
+    },
+    "marks": {
+     "lesion": 23,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "083": {
+    "normal": {
+     "half": [
+      0,
+      27
+     ],
+     "any": [
+      2,
+      27
+     ],
+     "voxels": [
+      5,
+      1000
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      22
+     ],
+     "any": [
+      7,
+      22
+     ],
+     "voxels": [
+      130,
+      509
+     ]
+    },
+    "marks": {
+     "lesion": 5,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "084": {
+    "normal": {
+     "half": [
+      0,
+      23
+     ],
+     "any": [
+      1,
+      23
+     ],
+     "voxels": [
+      8,
+      1402
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      9
+     ],
+     "any": [
+      5,
+      9
+     ],
+     "voxels": [
+      210,
+      534
+     ]
+    },
+    "marks": {
+     "lesion": 5,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "085": {
+    "normal": {
+     "half": [
+      3,
+      23
+     ],
+     "any": [
+      8,
+      23
+     ],
+     "voxels": [
+      75,
+      852
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      20
+     ],
+     "any": [
+      13,
+      20
+     ],
+     "voxels": [
+      566,
+      1330
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "086": {
+    "normal": {
+     "half": [
+      0,
+      21
+     ],
+     "any": [
+      0,
+      21
+     ],
+     "voxels": [
+      0,
+      985
+     ]
+    },
+    "lesion": {
+     "half": [
+      2,
+      4
+     ],
+     "any": [
+      2,
+      4
+     ],
+     "voxels": [
+      79,
+      155
+     ]
+    },
+    "marks": {
+     "lesion": 2,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "087": {
+    "normal": {
+     "half": [
+      0,
+      26
+     ],
+     "any": [
+      3,
+      26
+     ],
+     "voxels": [
+      279,
+      2225
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      27
+     ],
+     "any": [
+      13,
+      27
+     ],
+     "voxels": [
+      866,
+      3433
+     ]
+    },
+    "marks": {
+     "lesion": 14,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "088": {
+    "normal": {
+     "half": [
+      3,
+      25
+     ],
+     "any": [
+      6,
+      25
+     ],
+     "voxels": [
+      396,
+      1956
+     ]
+    },
+    "lesion": {
+     "half": [
+      14,
+      44
+     ],
+     "any": [
+      24,
+      44
+     ],
+     "voxels": [
+      721,
+      1867
+     ]
+    },
+    "marks": {
+     "lesion": 18,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "089": {
+    "normal": {
+     "half": [
+      4,
+      26
+     ],
+     "any": [
+      9,
+      26
+     ],
+     "voxels": [
+      350,
+      1389
+     ]
+    },
+    "lesion": {
+     "half": [
+      3,
+      18
+     ],
+     "any": [
+      6,
+      18
+     ],
+     "voxels": [
+      3937,
+      7623
+     ]
+    },
+    "marks": {
+     "lesion": 9,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "090": {
+    "normal": {
+     "half": [
+      4,
+      24
+     ],
+     "any": [
+      6,
+      24
+     ],
+     "voxels": [
+      419,
+      2014
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      32
+     ],
+     "any": [
+      13,
+      32
+     ],
+     "voxels": [
+      3234,
+      5769
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "091": {
+    "normal": {
+     "half": [
+      1,
+      26
+     ],
+     "any": [
+      7,
+      26
+     ],
+     "voxels": [
+      210,
+      1287
+     ]
+    },
+    "lesion": {
+     "half": [
+      7,
+      57
+     ],
+     "any": [
+      19,
+      57
+     ],
+     "voxels": [
+      2095,
+      5245
+     ]
+    },
+    "marks": {
+     "lesion": 24,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "092": {
+    "normal": {
+     "half": [
+      3,
+      20
+     ],
+     "any": [
+      6,
+      20
+     ],
+     "voxels": [
+      257,
+      874
+     ]
+    },
+    "lesion": {
+     "half": [
+      17,
+      28
+     ],
+     "any": [
+      23,
+      28
+     ],
+     "voxels": [
+      916,
+      1621
+     ]
+    },
+    "marks": {
+     "lesion": 20,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "093": {
+    "normal": {
+     "half": [
+      4,
+      26
+     ],
+     "any": [
+      8,
+      26
+     ],
+     "voxels": [
+      366,
+      1207
+     ]
+    },
+    "lesion": {
+     "half": [
+      9,
+      31
+     ],
+     "any": [
+      14,
+      31
+     ],
+     "voxels": [
+      3141,
+      5636
+     ]
+    },
+    "marks": {
+     "lesion": 12,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "094": {
+    "normal": {
+     "half": [
+      1,
+      24
+     ],
+     "any": [
+      4,
+      24
+     ],
+     "voxels": [
+      442,
+      2011
+     ]
+    },
+    "lesion": {
+     "half": [
+      12,
+      51
+     ],
+     "any": [
+      26,
+      51
+     ],
+     "voxels": [
+      929,
+      3029
+     ]
+    },
+    "marks": {
+     "lesion": 22,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "095": {
+    "normal": {
+     "half": [
+      1,
+      24
+     ],
+     "any": [
+      4,
+      24
+     ],
+     "voxels": [
+      90,
+      1132
+     ]
+    },
+    "lesion": {
+     "half": [
+      8,
+      10
+     ],
+     "any": [
+      8,
+      10
+     ],
+     "voxels": [
+      1250,
+      1722
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 2,
+     "neither": 0
+    }
+   },
+   "096": {
+    "normal": {
+     "half": [
+      0,
+      24
+     ],
+     "any": [
+      1,
+      24
+     ],
+     "voxels": [
+      21,
+      1090
+     ]
+    },
+    "lesion": {
+     "half": [
+      4,
+      19
+     ],
+     "any": [
+      10,
+      19
+     ],
+     "voxels": [
+      357,
+      1042
+     ]
+    },
+    "marks": {
+     "lesion": 9,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "097": {
+    "normal": {
+     "half": [
+      0,
+      28
+     ],
+     "any": [
+      2,
+      28
+     ],
+     "voxels": [
+      28,
+      1692
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      19
+     ],
+     "any": [
+      9,
+      19
+     ],
+     "voxels": [
+      312,
+      853
+     ]
+    },
+    "marks": {
+     "lesion": 6,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "098": {
+    "normal": {
+     "half": [
+      0,
+      28
+     ],
+     "any": [
+      0,
+      28
+     ],
+     "voxels": [
+      0,
+      841
+     ]
+    },
+    "lesion": {
+     "half": [
+      1,
+      8
+     ],
+     "any": [
+      1,
+      8
+     ],
+     "voxels": [
+      58,
+      251
+     ]
+    },
+    "marks": {
+     "lesion": 1,
+     "normal": 0,
+     "neither": 0
+    }
+   },
+   "099": {
+    "normal": {
+     "half": [
+      1,
+      26
+     ],
+     "any": [
+      6,
+      26
+     ],
+     "voxels": [
+      362,
+      2291
+     ]
+    },
+    "lesion": {
+     "half": [
+      14,
+      45
+     ],
+     "any": [
+      29,
+      45
+     ],
+     "voxels": [
+      1493,
+      3228
+     ]
+    },
+    "marks": {
+     "lesion": 25,
+     "normal": 1,
+     "neither": 0
+    }
+   },
+   "100": {
+    "normal": {
+     "half": [
+      0,
+      28
+     ],
+     "any": [
+      0,
+      28
+     ],
+     "voxels": [
+      0,
+      1207
+     ]
+    },
+    "lesion": {
+     "half": [
+      5,
+      45
+     ],
+     "any": [
+      14,
+      45
+     ],
+     "voxels": [
+      178,
+      1106
+     ]
+    },
+    "marks": {
+     "lesion": 10,
+     "normal": 0,
+     "neither": 0
+    }
+   }
+  }
+ }
+}
