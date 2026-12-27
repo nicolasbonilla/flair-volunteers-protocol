@@ -1,0 +1,227 @@
+{
+ "failed": {
+  "FLAMeS": 12
+ },
+ "pairs": {
+  "FLAMeS": {
+   "eight_scanners": {
+    "two_scanners": {
+     "people": 19,
+     "pairs": 469,
+     "pairs_that_differ": 55,
+     "mean_pct": 16.2,
+     "ci95": [
+      6.4,
+      27.1
+     ]
+    },
+    "one_scanner": {
+     "people": 9,
+     "pairs": 135,
+     "pairs_that_differ": 5,
+     "mean_pct": 3.7,
+     "ci95": [
+      0.0,
+      11.1
+     ]
+    }
+   },
+   "without_the_GE_MR750": {
+    "two_scanners": {
+     "people": 19,
+     "pairs": 406,
+     "pairs_that_differ": 44,
+     "mean_pct": 15.1,
+     "ci95": [
+      5.1,
+      26.3
+     ]
+    },
+    "one_scanner": {
+     "people": 9,
+     "pairs": 135,
+     "pairs_that_differ": 5,
+     "mean_pct": 3.7,
+     "ci95": [
+      0.0,
+      11.1
+     ]
+    }
+   }
+  }
+ },
+ "lst_ai_first_sessions": {
+  "NOT1ACH": {
+   "k": 1,
+   "n": 20,
+   "pct": 5.0,
+   "ci95": [
+    0.1,
+    24.9
+   ]
+  },
+  "NOT2ING": {
+   "k": 4,
+   "n": 19,
+   "pct": 21.1,
+   "ci95": [
+    6.1,
+    45.6
+   ]
+  },
+  "OXF1PRI": {
+   "k": 4,
+   "n": 15,
+   "pct": 26.7,
+   "ci95": [
+    7.8,
+    55.1
+   ]
+  },
+  "OXF2PRI": {
+   "k": 4,
+   "n": 17,
+   "pct": 23.5,
+   "ci95": [
+    6.8,
+    49.9
+   ]
+  }
+ },
+ "contrast": {
+  "NOT1ACH": {
+   "scans_with_contrast": 20,
+   "cortex_to_white_matter": 1.134,
+   "ventricles_to_white_matter": 0.436,
+   "pattern": {
+    "FLAMeS": {
+     "k": 4,
+     "n": 20,
+     "pct": 20.0,
+     "ci95": [
+      5.7,
+      43.7
+     ]
+    }
+   }
+  },
+  "NOT2ING": {
+   "scans_with_contrast": 20,
+   "cortex_to_white_matter": 1.153,
+   "ventricles_to_white_matter": 0.467,
+   "pattern": {
+    "FLAMeS": {
+     "k": 7,
+     "n": 19,
+     "pct": 36.8,
+     "ci95": [
+      16.3,
+      61.6
+     ]
+    }
+   }
+  },
+  "NOT3GEM": {
+   "scans_with_contrast": 9,
+   "cortex_to_white_matter": 1.099,
+   "ventricles_to_white_matter": 0.311,
+   "pattern": {
+    "FLAMeS": {
+     "k": 0,
+     "n": 9,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      33.6
+     ]
+    }
+   }
+  },
+  "NOT4GEP": {
+   "scans_with_contrast": 10,
+   "cortex_to_white_matter": 1.288,
+   "ventricles_to_white_matter": 0.509,
+   "pattern": {
+    "FLAMeS": {
+     "k": 3,
+     "n": 9,
+     "pct": 33.3,
+     "ci95": [
+      7.5,
+      70.1
+     ]
+    }
+   }
+  },
+  "OXF1PRI": {
+   "scans_with_contrast": 20,
+   "cortex_to_white_matter": 1.24,
+   "ventricles_to_white_matter": 0.622,
+   "pattern": {
+    "FLAMeS": {
+     "k": 5,
+     "n": 15,
+     "pct": 33.3,
+     "ci95": [
+      11.8,
+      61.6
+     ]
+    }
+   }
+  },
+  "OXF2PRI": {
+   "scans_with_contrast": 20,
+   "cortex_to_white_matter": 1.239,
+   "ventricles_to_white_matter": 0.595,
+   "pattern": {
+    "FLAMeS": {
+     "k": 5,
+     "n": 17,
+     "pct": 29.4,
+     "ci95": [
+      10.3,
+      56.0
+     ]
+    }
+   }
+  },
+  "OXF3TRI": {
+   "scans_with_contrast": 10,
+   "cortex_to_white_matter": 1.07,
+   "ventricles_to_white_matter": 0.581,
+   "pattern": {
+    "FLAMeS": {
+     "k": 2,
+     "n": 10,
+     "pct": 20.0,
+     "ci95": [
+      2.5,
+      55.6
+     ]
+    }
+   }
+  },
+  "OXF4GEP": {
+   "scans_with_contrast": 10,
+   "cortex_to_white_matter": 1.245,
+   "ventricles_to_white_matter": 0.601,
+   "pattern": {
+    "FLAMeS": {
+     "k": 3,
+     "n": 8,
+     "pct": 37.5,
+     "ci95": [
+      8.5,
+      75.5
+     ]
+    }
+   }
+  }
+ },
+ "tools_run_only_on_the_primary_set": [
+  "LST-AI",
+  "MindGlide",
+  "WMH-SynthSeg",
+  "SAMSEG"
+ ]
+}

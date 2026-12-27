@@ -1,0 +1,1409 @@
+{
+ "plan": "SCANNER_PLAN.md",
+ "scans_listed": 80,
+ "primary_set_only": true,
+ "tools_not_run": [],
+ "ways": {
+  "FLAMeS, as produced": {
+   "changed_on_the_four_scanners": {
+    "k": 3,
+    "n": 15,
+    "pct": 20.0,
+    "ci95": [
+     4.3,
+     48.1
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     5,
+     8
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     9,
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "exchange_test": {
+    "Q": 0.82,
+    "P": 1.0,
+    "people": 15,
+    "read": "no: too few people changed",
+    "failed_scans_counted_as_met": {
+     "Q": 8.77,
+     "P": 0.0323,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 3.35,
+     "P": 0.45243,
+     "people": 20
+    }
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 4,
+     "n": 20,
+     "pct": 20.0,
+     "ci95": [
+      5.7,
+      43.7
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 7,
+     "n": 19,
+     "pct": 36.8,
+     "ci95": [
+      16.3,
+      61.6
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 5,
+     "n": 15,
+     "pct": 33.3,
+     "ci95": [
+      11.8,
+      61.6
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 5,
+     "n": 17,
+     "pct": 29.4,
+     "ci95": [
+      10.3,
+      56.0
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "LST-AI, as produced": {
+   "changed_on_the_four_scanners": {
+    "k": 4,
+    "n": 15,
+    "pct": 26.7,
+    "ci95": [
+     7.8,
+     55.1
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     5,
+     9
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     10,
+     2,
+     0,
+     2,
+     1
+    ]
+   },
+   "exchange_test": {
+    "Q": 6.0,
+    "P": 0.23417,
+    "people": 15,
+    "read": "yes",
+    "failed_scans_counted_as_met": {
+     "Q": 15.0,
+     "P": 0.00053,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 5.4,
+     "P": 0.19683,
+     "people": 20
+    },
+    "P_holm_four_other_tools": 0.41038
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 1,
+     "n": 20,
+     "pct": 5.0,
+     "ci95": [
+      0.1,
+      24.9
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 4,
+     "n": 19,
+     "pct": 21.1,
+     "ci95": [
+      6.1,
+      45.6
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 4,
+     "n": 15,
+     "pct": 26.7,
+     "ci95": [
+      7.8,
+      55.1
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 4,
+     "n": 17,
+     "pct": 23.5,
+     "ci95": [
+      6.8,
+      49.9
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "MindGlide, as produced": {
+   "changed_on_the_four_scanners": {
+    "k": 11,
+    "n": 15,
+    "pct": 73.3,
+    "ci95": [
+     44.9,
+     92.2
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     13,
+     16
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     0,
+     6,
+     2,
+     3,
+     4
+    ]
+   },
+   "exchange_test": {
+    "Q": 18.77,
+    "P": 6e-05,
+    "people": 15,
+    "read": "yes",
+    "failed_scans_counted_as_met": {
+     "Q": 16.0,
+     "P": 0.00045,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 26.06,
+     "P": 1e-05,
+     "people": 20
+    },
+    "P_holm_four_other_tools": 0.00024
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 13,
+     "n": 20,
+     "pct": 65.0,
+     "ci95": [
+      40.8,
+      84.6
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 18,
+     "n": 19,
+     "pct": 94.7,
+     "ci95": [
+      74.0,
+      99.9
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 4,
+     "n": 15,
+     "pct": 26.7,
+     "ci95": [
+      7.8,
+      55.1
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 8,
+     "n": 17,
+     "pct": 47.1,
+     "ci95": [
+      23.0,
+      72.2
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "WMH-SynthSeg, as produced": {
+   "changed_on_the_four_scanners": {
+    "k": 4,
+    "n": 15,
+    "pct": 26.7,
+    "ci95": [
+     7.8,
+     55.1
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     5,
+     9
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     0,
+     0,
+     0,
+     4,
+     11
+    ]
+   },
+   "exchange_test": {
+    "Q": 6.0,
+    "P": 0.20519,
+    "people": 15,
+    "read": "yes",
+    "failed_scans_counted_as_met": {
+     "Q": 8.25,
+     "P": 0.03866,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 11.07,
+     "P": 0.00913,
+     "people": 20
+    },
+    "P_holm_four_other_tools": 0.41038
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 20,
+     "n": 20,
+     "pct": 100.0,
+     "ci95": [
+      83.2,
+      100.0
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 17,
+     "n": 19,
+     "pct": 89.5,
+     "ci95": [
+      66.9,
+      98.7
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 15,
+     "n": 15,
+     "pct": 100.0,
+     "ci95": [
+      78.2,
+      100.0
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 13,
+     "n": 17,
+     "pct": 76.5,
+     "ci95": [
+      50.1,
+      93.2
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "SAMSEG, as produced": {
+   "changed_on_the_four_scanners": {
+    "k": 9,
+    "n": 15,
+    "pct": 60.0,
+    "ci95": [
+     32.3,
+     83.7
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     10,
+     14
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   },
+   "exchange_test": {
+    "Q": 16.0,
+    "P": 0.00037,
+    "people": 15,
+    "read": "yes",
+    "failed_scans_counted_as_met": {
+     "Q": 6.32,
+     "P": 0.10878,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 18.71,
+     "P": 5e-05,
+     "people": 20
+    },
+    "P_holm_four_other_tools": 0.00111
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 8,
+     "n": 20,
+     "pct": 40.0,
+     "ci95": [
+      19.1,
+      63.9
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 10,
+     "n": 19,
+     "pct": 52.6,
+     "ci95": [
+      28.9,
+      75.6
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 3,
+     "n": 15,
+     "pct": 20.0,
+     "ci95": [
+      4.3,
+      48.1
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 1,
+     "n": 17,
+     "pct": 5.9,
+     "ci95": [
+      0.1,
+      28.7
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "FLAMeS, each component in one region": {
+   "changed_on_the_four_scanners": {
+    "k": 1,
+    "n": 15,
+    "pct": 6.7,
+    "ci95": [
+     0.2,
+     31.9
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     2,
+     6
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     11,
+     0,
+     1,
+     0,
+     3
+    ]
+   },
+   "exchange_test": {
+    "Q": 3.0,
+    "P": 1.0,
+    "people": 15,
+    "read": "no: too few people changed",
+    "failed_scans_counted_as_met": {
+     "Q": 10.8,
+     "P": 0.01042,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 4.71,
+     "P": 0.49961,
+     "people": 20
+    }
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 3,
+     "n": 20,
+     "pct": 15.0,
+     "ci95": [
+      3.2,
+      37.9
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 5,
+     "n": 19,
+     "pct": 26.3,
+     "ci95": [
+      9.1,
+      51.2
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 4,
+     "n": 15,
+     "pct": 26.7,
+     "ci95": [
+      7.8,
+      55.1
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 3,
+     "n": 17,
+     "pct": 17.6,
+     "ci95": [
+      3.8,
+      43.4
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "FLAMeS, zone rule": {
+   "changed_on_the_four_scanners": {
+    "k": 1,
+    "n": 15,
+    "pct": 6.7,
+    "ci95": [
+     0.2,
+     31.9
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     1,
+     6
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     14,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "exchange_test": {
+    "Q": 3.0,
+    "P": 1.0,
+    "people": 15,
+    "read": "no: too few people changed",
+    "failed_scans_counted_as_met": {
+     "Q": 10.71,
+     "P": 0.00837,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 3.0,
+     "P": 1.0,
+     "people": 20
+    }
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 0,
+     "n": 20,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      16.8
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 1,
+     "n": 19,
+     "pct": 5.3,
+     "ci95": [
+      0.1,
+      26.0
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 1,
+     "n": 15,
+     "pct": 6.7,
+     "ci95": [
+      0.2,
+      31.9
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 0,
+     "n": 17,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      19.5
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  },
+  "FLAMeS, 15-mm minimum lesion size": {
+   "changed_on_the_four_scanners": {
+    "k": 0,
+    "n": 15,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     21.8
+    ],
+    "people_with_a_failed_scan": 5,
+    "bounds": [
+     0,
+     5
+    ],
+    "of": 20,
+    "people_by_number_of_scanners_with_the_pattern": [
+     15,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "exchange_test": {
+    "Q": 0.0,
+    "P": 1.0,
+    "people": 15,
+    "read": "no: too few people changed",
+    "failed_scans_counted_as_met": {
+     "Q": 10.41,
+     "P": 0.01022,
+     "people": 20
+    },
+    "failed_scans_counted_as_not_met": {
+     "Q": 0.0,
+     "P": 1.0,
+     "people": 20
+    }
+   },
+   "by_scanner": {
+    "NOT1ACH": {
+     "k": 0,
+     "n": 20,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      16.8
+     ],
+     "failed": 0
+    },
+    "NOT2ING": {
+     "k": 0,
+     "n": 19,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      17.6
+     ],
+     "failed": 1
+    },
+    "OXF1PRI": {
+     "k": 0,
+     "n": 15,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      21.8
+     ],
+     "failed": 5
+    },
+    "OXF2PRI": {
+     "k": 0,
+     "n": 17,
+     "pct": 0.0,
+     "ci95": [
+      0.0,
+      19.5
+     ],
+     "failed": 3
+    }
+   },
+   "GE_minus_Siemens": {},
+   "repeats": {
+    "people": [],
+    "people_compared": 0,
+    "four_sessions_on_one_scanner_pct": null,
+    "the_four_scanners_pct": null
+   }
+  }
+ },
+ "empty_maps_first_sessions": {
+  "FLAMeS": {
+   "NOT1ACH": 6,
+   "NOT2ING": 4,
+   "OXF1PRI": 4,
+   "OXF2PRI": 5
+  },
+  "LST-AI": {
+   "NOT1ACH": 8,
+   "NOT2ING": 8,
+   "OXF1PRI": 4,
+   "OXF2PRI": 4
+  },
+  "MindGlide": {
+   "NOT1ACH": 0,
+   "NOT2ING": 0,
+   "OXF1PRI": 0,
+   "OXF2PRI": 0
+  },
+  "WMH-SynthSeg": {
+   "NOT1ACH": 0,
+   "NOT2ING": 0,
+   "OXF1PRI": 0,
+   "OXF2PRI": 0
+  },
+  "SAMSEG": {
+   "NOT1ACH": 2,
+   "NOT2ING": 4,
+   "OXF1PRI": 2,
+   "OXF2PRI": 3
+  }
+ },
+ "failed": [
+  "NOT2ING FLAMeS SC_NOT2ING_sub-16981_s1",
+  "NOT2ING LST-AI SC_NOT2ING_sub-16981_s1",
+  "NOT2ING MindGlide SC_NOT2ING_sub-16981_s1",
+  "NOT2ING SAMSEG SC_NOT2ING_sub-16981_s1",
+  "NOT2ING WMH-SynthSeg SC_NOT2ING_sub-16981_s1",
+  "OXF1PRI FLAMeS SC_OXF1PRI_sub-13305_s1",
+  "OXF1PRI FLAMeS SC_OXF1PRI_sub-14230_s1",
+  "OXF1PRI FLAMeS SC_OXF1PRI_sub-16793_s1",
+  "OXF1PRI FLAMeS SC_OXF1PRI_sub-16841_s1",
+  "OXF1PRI FLAMeS SC_OXF1PRI_sub-16981_s1",
+  "OXF1PRI LST-AI SC_OXF1PRI_sub-13305_s1",
+  "OXF1PRI LST-AI SC_OXF1PRI_sub-14230_s1",
+  "OXF1PRI LST-AI SC_OXF1PRI_sub-16793_s1",
+  "OXF1PRI LST-AI SC_OXF1PRI_sub-16841_s1",
+  "OXF1PRI LST-AI SC_OXF1PRI_sub-16981_s1",
+  "OXF1PRI MindGlide SC_OXF1PRI_sub-13305_s1",
+  "OXF1PRI MindGlide SC_OXF1PRI_sub-14230_s1",
+  "OXF1PRI MindGlide SC_OXF1PRI_sub-16793_s1",
+  "OXF1PRI MindGlide SC_OXF1PRI_sub-16841_s1",
+  "OXF1PRI MindGlide SC_OXF1PRI_sub-16981_s1",
+  "OXF1PRI SAMSEG SC_OXF1PRI_sub-13305_s1",
+  "OXF1PRI SAMSEG SC_OXF1PRI_sub-14230_s1",
+  "OXF1PRI SAMSEG SC_OXF1PRI_sub-16793_s1",
+  "OXF1PRI SAMSEG SC_OXF1PRI_sub-16841_s1",
+  "OXF1PRI SAMSEG SC_OXF1PRI_sub-16981_s1",
+  "OXF1PRI WMH-SynthSeg SC_OXF1PRI_sub-13305_s1",
+  "OXF1PRI WMH-SynthSeg SC_OXF1PRI_sub-14230_s1",
+  "OXF1PRI WMH-SynthSeg SC_OXF1PRI_sub-16793_s1",
+  "OXF1PRI WMH-SynthSeg SC_OXF1PRI_sub-16841_s1",
+  "OXF1PRI WMH-SynthSeg SC_OXF1PRI_sub-16981_s1",
+  "OXF2PRI FLAMeS SC_OXF2PRI_sub-16793_s1",
+  "OXF2PRI FLAMeS SC_OXF2PRI_sub-16841_s1",
+  "OXF2PRI FLAMeS SC_OXF2PRI_sub-16981_s1",
+  "OXF2PRI LST-AI SC_OXF2PRI_sub-16793_s1",
+  "OXF2PRI LST-AI SC_OXF2PRI_sub-16841_s1",
+  "OXF2PRI LST-AI SC_OXF2PRI_sub-16981_s1",
+  "OXF2PRI MindGlide SC_OXF2PRI_sub-16793_s1",
+  "OXF2PRI MindGlide SC_OXF2PRI_sub-16841_s1",
+  "OXF2PRI MindGlide SC_OXF2PRI_sub-16981_s1",
+  "OXF2PRI SAMSEG SC_OXF2PRI_sub-16793_s1",
+  "OXF2PRI SAMSEG SC_OXF2PRI_sub-16841_s1",
+  "OXF2PRI SAMSEG SC_OXF2PRI_sub-16981_s1",
+  "OXF2PRI WMH-SynthSeg SC_OXF2PRI_sub-16793_s1",
+  "OXF2PRI WMH-SynthSeg SC_OXF2PRI_sub-16841_s1",
+  "OXF2PRI WMH-SynthSeg SC_OXF2PRI_sub-16981_s1"
+ ],
+ "spread_of_log_1_plus_components_of_at_least_3_mm": {
+  "people_used": 15,
+  "people": 0.43,
+  "scanners": 0.028,
+  "rest": 0.086,
+  "sessions_on_one_scanner": null
+ },
+ "spread_of_log_1_plus_volume_microliters": {
+  "people_used": 15,
+  "people": 4.443,
+  "scanners": 0.053,
+  "rest": 0.276,
+  "sessions_on_one_scanner": null
+ },
+ "decisions": {
+  "FLAMeS, as produced": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 1,
+   "sub-03286|OXF1PRI|1": 1,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 0,
+   "sub-13192|OXF1PRI|1": 0,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 0,
+   "sub-13305|NOT2ING|1": 0,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 0,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 0,
+   "sub-14229|NOT2ING|1": 0,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 1,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 1,
+   "sub-14482|OXF2PRI|1": 1,
+   "sub-15320|NOT1ACH|1": 1,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 1,
+   "sub-15320|OXF2PRI|1": 1,
+   "sub-16745|NOT1ACH|1": 0,
+   "sub-16745|NOT2ING|1": 0,
+   "sub-16745|OXF1PRI|1": 1,
+   "sub-16745|OXF2PRI|1": 1,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 1,
+   "sub-16794|NOT1ACH|1": 1,
+   "sub-16794|NOT2ING|1": 1,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 1,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 1,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 0,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 1,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 0
+  },
+  "LST-AI, as produced": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 0,
+   "sub-03286|OXF1PRI|1": 0,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 0,
+   "sub-13192|OXF1PRI|1": 1,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 0,
+   "sub-13305|NOT2ING|1": 0,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 0,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 0,
+   "sub-14229|NOT2ING|1": 0,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 1,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 1,
+   "sub-14482|OXF2PRI|1": 1,
+   "sub-15320|NOT1ACH|1": 0,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 1,
+   "sub-15320|OXF2PRI|1": 1,
+   "sub-16745|NOT1ACH|1": 0,
+   "sub-16745|NOT2ING|1": 0,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 0,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 1,
+   "sub-16794|NOT1ACH|1": 0,
+   "sub-16794|NOT2ING|1": 0,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 1,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 0,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 0,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 0,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 0
+  },
+  "MindGlide, as produced": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 1,
+   "sub-03286|OXF1PRI|1": 0,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 1,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 1,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 1,
+   "sub-12813|NOT2ING|1": 1,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 1,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 1,
+   "sub-13192|OXF1PRI|1": 0,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 1,
+   "sub-13305|NOT2ING|1": 1,
+   "sub-13305|OXF2PRI|1": 1,
+   "sub-14221|NOT1ACH|1": 1,
+   "sub-14221|NOT2ING|1": 1,
+   "sub-14221|OXF1PRI|1": 1,
+   "sub-14221|OXF2PRI|1": 1,
+   "sub-14229|NOT1ACH|1": 1,
+   "sub-14229|NOT2ING|1": 1,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 1,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 0,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 0,
+   "sub-14482|OXF2PRI|1": 0,
+   "sub-15320|NOT1ACH|1": 1,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 1,
+   "sub-15320|OXF2PRI|1": 1,
+   "sub-16745|NOT1ACH|1": 1,
+   "sub-16745|NOT2ING|1": 1,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 1,
+   "sub-16766|NOT1ACH|1": 1,
+   "sub-16766|NOT2ING|1": 1,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 1,
+   "sub-16794|NOT1ACH|1": 1,
+   "sub-16794|NOT2ING|1": 1,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 1,
+   "sub-16841|NOT1ACH|1": 1,
+   "sub-16841|NOT2ING|1": 1,
+   "sub-16842|NOT1ACH|1": 1,
+   "sub-16842|NOT2ING|1": 1,
+   "sub-16842|OXF1PRI|1": 1,
+   "sub-16842|OXF2PRI|1": 1,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 1,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 1,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 1
+  },
+  "WMH-SynthSeg, as produced": {
+   "sub-03286|NOT1ACH|1": 1,
+   "sub-03286|NOT2ING|1": 1,
+   "sub-03286|OXF1PRI|1": 1,
+   "sub-03286|OXF2PRI|1": 1,
+   "sub-03997|NOT1ACH|1": 1,
+   "sub-03997|NOT2ING|1": 1,
+   "sub-03997|OXF1PRI|1": 1,
+   "sub-03997|OXF2PRI|1": 1,
+   "sub-10975|NOT1ACH|1": 1,
+   "sub-10975|NOT2ING|1": 1,
+   "sub-10975|OXF1PRI|1": 1,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 1,
+   "sub-12813|NOT2ING|1": 1,
+   "sub-12813|OXF1PRI|1": 1,
+   "sub-12813|OXF2PRI|1": 1,
+   "sub-13192|NOT1ACH|1": 1,
+   "sub-13192|NOT2ING|1": 1,
+   "sub-13192|OXF1PRI|1": 1,
+   "sub-13192|OXF2PRI|1": 1,
+   "sub-13305|NOT1ACH|1": 1,
+   "sub-13305|NOT2ING|1": 1,
+   "sub-13305|OXF2PRI|1": 1,
+   "sub-14221|NOT1ACH|1": 1,
+   "sub-14221|NOT2ING|1": 1,
+   "sub-14221|OXF1PRI|1": 1,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 1,
+   "sub-14229|NOT2ING|1": 1,
+   "sub-14229|OXF1PRI|1": 1,
+   "sub-14229|OXF2PRI|1": 1,
+   "sub-14230|NOT1ACH|1": 1,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 1,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 1,
+   "sub-14482|OXF2PRI|1": 1,
+   "sub-15320|NOT1ACH|1": 1,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 1,
+   "sub-15320|OXF2PRI|1": 1,
+   "sub-16745|NOT1ACH|1": 1,
+   "sub-16745|NOT2ING|1": 1,
+   "sub-16745|OXF1PRI|1": 1,
+   "sub-16745|OXF2PRI|1": 1,
+   "sub-16766|NOT1ACH|1": 1,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 1,
+   "sub-16766|OXF2PRI|1": 1,
+   "sub-16793|NOT1ACH|1": 1,
+   "sub-16793|NOT2ING|1": 1,
+   "sub-16794|NOT1ACH|1": 1,
+   "sub-16794|NOT2ING|1": 1,
+   "sub-16794|OXF1PRI|1": 1,
+   "sub-16794|OXF2PRI|1": 1,
+   "sub-16841|NOT1ACH|1": 1,
+   "sub-16841|NOT2ING|1": 1,
+   "sub-16842|NOT1ACH|1": 1,
+   "sub-16842|NOT2ING|1": 1,
+   "sub-16842|OXF1PRI|1": 1,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 1,
+   "sub-16974|NOT2ING|1": 1,
+   "sub-16974|OXF1PRI|1": 1,
+   "sub-16974|OXF2PRI|1": 1,
+   "sub-16975|NOT1ACH|1": 1,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 1
+  },
+  "SAMSEG, as produced": {
+   "sub-03286|NOT1ACH|1": 1,
+   "sub-03286|NOT2ING|1": 0,
+   "sub-03286|OXF1PRI|1": 0,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 1,
+   "sub-13192|NOT2ING|1": 1,
+   "sub-13192|OXF1PRI|1": 1,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 1,
+   "sub-13305|NOT2ING|1": 1,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 1,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 1,
+   "sub-14229|NOT2ING|1": 1,
+   "sub-14229|OXF1PRI|1": 1,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 0,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 0,
+   "sub-14482|OXF2PRI|1": 0,
+   "sub-15320|NOT1ACH|1": 0,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 0,
+   "sub-15320|OXF2PRI|1": 0,
+   "sub-16745|NOT1ACH|1": 1,
+   "sub-16745|NOT2ING|1": 1,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 0,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 0,
+   "sub-16794|NOT1ACH|1": 1,
+   "sub-16794|NOT2ING|1": 1,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 0,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 0,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 1,
+   "sub-16974|NOT2ING|1": 1,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 1,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 0
+  },
+  "FLAMeS, each component in one region": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 1,
+   "sub-03286|OXF1PRI|1": 1,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 0,
+   "sub-13192|OXF1PRI|1": 0,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 0,
+   "sub-13305|NOT2ING|1": 0,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 0,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 0,
+   "sub-14229|NOT2ING|1": 0,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 1,
+   "sub-14482|NOT2ING|1": 1,
+   "sub-14482|OXF1PRI|1": 1,
+   "sub-14482|OXF2PRI|1": 1,
+   "sub-15320|NOT1ACH|1": 1,
+   "sub-15320|NOT2ING|1": 1,
+   "sub-15320|OXF1PRI|1": 1,
+   "sub-15320|OXF2PRI|1": 1,
+   "sub-16745|NOT1ACH|1": 0,
+   "sub-16745|NOT2ING|1": 0,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 0,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 0,
+   "sub-16794|NOT1ACH|1": 0,
+   "sub-16794|NOT2ING|1": 0,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 0,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 1,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 0,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 1,
+   "sub-16975|NOT2ING|1": 1,
+   "sub-16975|OXF1PRI|1": 1,
+   "sub-16975|OXF2PRI|1": 1,
+   "sub-16981|NOT1ACH|1": 0
+  },
+  "FLAMeS, zone rule": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 1,
+   "sub-03286|OXF1PRI|1": 1,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 0,
+   "sub-13192|OXF1PRI|1": 0,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 0,
+   "sub-13305|NOT2ING|1": 0,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 0,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 0,
+   "sub-14229|NOT2ING|1": 0,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 0,
+   "sub-14482|NOT2ING|1": 0,
+   "sub-14482|OXF1PRI|1": 0,
+   "sub-14482|OXF2PRI|1": 0,
+   "sub-15320|NOT1ACH|1": 0,
+   "sub-15320|NOT2ING|1": 0,
+   "sub-15320|OXF1PRI|1": 0,
+   "sub-15320|OXF2PRI|1": 0,
+   "sub-16745|NOT1ACH|1": 0,
+   "sub-16745|NOT2ING|1": 0,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 0,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 0,
+   "sub-16794|NOT1ACH|1": 0,
+   "sub-16794|NOT2ING|1": 0,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 0,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 0,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 0,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 0,
+   "sub-16975|NOT2ING|1": 0,
+   "sub-16975|OXF1PRI|1": 0,
+   "sub-16975|OXF2PRI|1": 0,
+   "sub-16981|NOT1ACH|1": 0
+  },
+  "FLAMeS, 15-mm minimum lesion size": {
+   "sub-03286|NOT1ACH|1": 0,
+   "sub-03286|NOT2ING|1": 0,
+   "sub-03286|OXF1PRI|1": 0,
+   "sub-03286|OXF2PRI|1": 0,
+   "sub-03997|NOT1ACH|1": 0,
+   "sub-03997|NOT2ING|1": 0,
+   "sub-03997|OXF1PRI|1": 0,
+   "sub-03997|OXF2PRI|1": 0,
+   "sub-10975|NOT1ACH|1": 0,
+   "sub-10975|NOT2ING|1": 0,
+   "sub-10975|OXF1PRI|1": 0,
+   "sub-10975|OXF2PRI|1": 0,
+   "sub-12813|NOT1ACH|1": 0,
+   "sub-12813|NOT2ING|1": 0,
+   "sub-12813|OXF1PRI|1": 0,
+   "sub-12813|OXF2PRI|1": 0,
+   "sub-13192|NOT1ACH|1": 0,
+   "sub-13192|NOT2ING|1": 0,
+   "sub-13192|OXF1PRI|1": 0,
+   "sub-13192|OXF2PRI|1": 0,
+   "sub-13305|NOT1ACH|1": 0,
+   "sub-13305|NOT2ING|1": 0,
+   "sub-13305|OXF2PRI|1": 0,
+   "sub-14221|NOT1ACH|1": 0,
+   "sub-14221|NOT2ING|1": 0,
+   "sub-14221|OXF1PRI|1": 0,
+   "sub-14221|OXF2PRI|1": 0,
+   "sub-14229|NOT1ACH|1": 0,
+   "sub-14229|NOT2ING|1": 0,
+   "sub-14229|OXF1PRI|1": 0,
+   "sub-14229|OXF2PRI|1": 0,
+   "sub-14230|NOT1ACH|1": 0,
+   "sub-14230|NOT2ING|1": 0,
+   "sub-14230|OXF2PRI|1": 0,
+   "sub-14482|NOT1ACH|1": 0,
+   "sub-14482|NOT2ING|1": 0,
+   "sub-14482|OXF1PRI|1": 0,
+   "sub-14482|OXF2PRI|1": 0,
+   "sub-15320|NOT1ACH|1": 0,
+   "sub-15320|NOT2ING|1": 0,
+   "sub-15320|OXF1PRI|1": 0,
+   "sub-15320|OXF2PRI|1": 0,
+   "sub-16745|NOT1ACH|1": 0,
+   "sub-16745|NOT2ING|1": 0,
+   "sub-16745|OXF1PRI|1": 0,
+   "sub-16745|OXF2PRI|1": 0,
+   "sub-16766|NOT1ACH|1": 0,
+   "sub-16766|NOT2ING|1": 0,
+   "sub-16766|OXF1PRI|1": 0,
+   "sub-16766|OXF2PRI|1": 0,
+   "sub-16793|NOT1ACH|1": 0,
+   "sub-16793|NOT2ING|1": 0,
+   "sub-16794|NOT1ACH|1": 0,
+   "sub-16794|NOT2ING|1": 0,
+   "sub-16794|OXF1PRI|1": 0,
+   "sub-16794|OXF2PRI|1": 0,
+   "sub-16841|NOT1ACH|1": 0,
+   "sub-16841|NOT2ING|1": 0,
+   "sub-16842|NOT1ACH|1": 0,
+   "sub-16842|NOT2ING|1": 0,
+   "sub-16842|OXF1PRI|1": 0,
+   "sub-16842|OXF2PRI|1": 0,
+   "sub-16974|NOT1ACH|1": 0,
+   "sub-16974|NOT2ING|1": 0,
+   "sub-16974|OXF1PRI|1": 0,
+   "sub-16974|OXF2PRI|1": 0,
+   "sub-16975|NOT1ACH|1": 0,
+   "sub-16975|NOT2ING|1": 0,
+   "sub-16975|OXF1PRI|1": 0,
+   "sub-16975|OXF2PRI|1": 0,
+   "sub-16981|NOT1ACH|1": 0
+  }
+ },
+ "inputs_sha256": {
+  "scanners_people.csv": "e39de22dba2afc93d8cbf36b622a6c7ed3afa9aa7953da0991c1e06d80d0747a",
+  "rows_scanners.jsonl": "6068b5e4678750cefb24b138291225dc64f94ffddea193e4aee47f2c8d57cb05",
+  "zones_scanners.jsonl": "5916f6ccb6387bfb3b6cb5c62d1627320c4ed96663cfab09ad1324365a7b8af2",
+  "e1_scanners.jsonl": "ffddc5a59ec6c56f8ed5394e65a9f15fb01c21544ad8a46b23408808ad5c9823"
+ }
+}

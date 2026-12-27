@@ -16,6 +16,8 @@ STEPS = {
     "results/brightness.json": "code/brightness.py {out}",
     "results/confirmation_two_runs.json": "posthoc/compare_runs.py posthoc/conf2_run1 posthoc/conf2 {out}",
     "posthoc/scanners_primary/scanners_primary.json": "posthoc/scanners.py worklists/scanners_people.csv posthoc/scanners_primary {out} --primary --not-run LST-AI,MindGlide,WMH-SynthSeg,SAMSEG",
+    "posthoc/scanners/scanners.json": "posthoc/scanners.py worklists/scanners_people.csv posthoc/scanners {out} --not-run LST-AI,MindGlide,WMH-SynthSeg,SAMSEG",
+    "posthoc/scanners/scanners_five.json": "posthoc/scanners.py worklists/scanners_people.csv posthoc/scanners {out} --primary",
     "posthoc/scanners_primary/beside_primary.json": "posthoc/beside.py scanners worklists/scanners_people.csv posthoc/scanners_primary {out} --primary",
     "posthoc/scanners/beside.json": "posthoc/beside.py scanners worklists/scanners_people.csv posthoc/scanners {out}",
     "posthoc/scanners/places.json": "posthoc/marks.py places worklists/scanners_people.csv posthoc/scanners/marks_scanners.jsonl posthoc/scanners/zones_scanners.jsonl posthoc/scanners/rows_scanners.jsonl {out}",
@@ -26,9 +28,12 @@ STEPS = {
     "results/deep_gray.json": "posthoc/deep_gray_summary.py . {out}",
     "results/marks_known.json": "posthoc/marks_known_data.py posthoc/marks_confirm.jsonl.gz posthoc/marks_pan.jsonl.gz posthoc {out}",
     "posthoc/scanners_primary/students.json": "posthoc/scanners_students.py worklists/scanners_people.csv posthoc/scanners_primary/rows_scanners.jsonl {out}",
+    "posthoc/scanners/students.json": "posthoc/scanners_students.py worklists/scanners_people.csv posthoc/scanners/rows_scanners.jsonl {out}",
+    "posthoc/scanners/pairs.json": "posthoc/scanners_pairs_change.py worklists/scanners_people.csv posthoc/scanners {out}",
     "posthoc/groups/groups.json": "posthoc/groups.py worklists/groups_people.csv posthoc/groups/planned {out} --not-run LST-AI:posthoc/PLANS_CHANGE.md MindGlide:posthoc/PLANS_CHANGE.md WMH-SynthSeg:posthoc/PLANS_CHANGE.md SAMSEG:posthoc/PLANS_CHANGE.md",
     "posthoc/groups/site_prediction_nine.json": "posthoc/site_prediction_nine.py posthoc/groups/groups.json {out}",
     "posthoc/groups/newer_tool.json": "posthoc/newer_tool.py count worklists/newer_tool.csv posthoc/groups/scanners_people_primary.csv worklists/groups_people.csv posthoc/groups/rows_newer_tool.jsonl {out}",
+    "posthoc/groups/own_settings.json": "posthoc/own_settings.py count results/decisions.csv worklists/mirroring.tsv posthoc/groups/rows_mirroring.jsonl worklists/newer_tool.csv posthoc/groups/rows_lst_own.jsonl posthoc/groups/rows_lst_regions.jsonl {out}",
     "results/prespecified_extra.json": "code/prespecified_extra.py",                # writes in place: run on a copy
 }
 

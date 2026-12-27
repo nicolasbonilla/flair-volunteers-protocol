@@ -1,0 +1,39 @@
+{
+ "OXF2PRI": {
+  "k": 3,
+  "n": 10,
+  "pct": 30.0,
+  "ci95": [
+   6.7,
+   65.2
+  ],
+  "failed": [
+   "sub-16793",
+   "sub-16841"
+  ]
+ },
+ "OXF1PRI": {
+  "k": 2,
+  "n": 9,
+  "pct": 22.2,
+  "ci95": [
+   2.8,
+   60.0
+  ],
+  "failed": [
+   "sub-14230",
+   "sub-16793",
+   "sub-16841"
+  ]
+ },
+ "with_the_three_sites": {
+  "k": 36,
+  "n": 131,
+  "pct": 27.5,
+  "ci95": [
+   20.0,
+   36.0
+  ]
+ },
+ "sentence": "On the scanner model and head coil used for the students, a count fixed before those images were downloaded, the maps of 3 of 10 other participants of these ages met it (2 failed), which gives 36 of 131 (27.5%; 95% CI 20.0–36.0) with the three sites; on the second Siemens Prisma, the maps of the same people met it in 2 of 9."
+}

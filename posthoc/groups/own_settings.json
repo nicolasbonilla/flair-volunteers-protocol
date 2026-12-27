@@ -1,0 +1,112 @@
+{
+ "FLAMeS_with_its_default_mirroring": {
+  "scans": 30,
+  "failed": 0,
+  "stored": {
+   "k": 16,
+   "n": 30,
+   "pct": 53.3,
+   "ci95": [
+    34.3,
+    71.7
+   ]
+  },
+  "now": {
+   "k": 16,
+   "n": 30,
+   "pct": 53.3,
+   "ci95": [
+    34.3,
+    71.7
+   ]
+  },
+  "changed": {
+   "k": 0,
+   "n": 30,
+   "pct": 0.0,
+   "ci95": [
+    0.0,
+    11.6
+   ],
+   "from_met_to_not": 0,
+   "from_not_to_met": 0
+  }
+ },
+ "LST_AI_with_its_own_regions": {
+  "k": 65,
+  "n": 147,
+  "pct": 44.2,
+  "ci95": [
+   36.0,
+   52.6
+  ],
+  "failed": 0,
+  "reading": "above the margin",
+  "same_map_with_the_regions_of_the_study": {
+   "scans": 147,
+   "failed": 0,
+   "stored": {
+    "k": 68,
+    "n": 147,
+    "pct": 46.3,
+    "ci95": [
+     38.0,
+     54.7
+    ]
+   },
+   "now": {
+    "k": 65,
+    "n": 147,
+    "pct": 44.2,
+    "ci95": [
+     36.0,
+     52.6
+    ]
+   },
+   "changed": {
+    "k": 19,
+    "n": 147,
+    "pct": 12.9,
+    "ci95": [
+     8.0,
+     19.4
+    ],
+    "from_met_to_not": 11,
+    "from_not_to_met": 8
+   }
+  }
+ },
+ "LST_AI_from_one_run_to_the_next": {
+  "scans": 147,
+  "failed": 0,
+  "stored": {
+   "k": 67,
+   "n": 147,
+   "pct": 45.6,
+   "ci95": [
+    37.4,
+    54.0
+   ]
+  },
+  "now": {
+   "k": 68,
+   "n": 147,
+   "pct": 46.3,
+   "ci95": [
+    38.0,
+    54.7
+   ]
+  },
+  "changed": {
+   "k": 7,
+   "n": 147,
+   "pct": 4.8,
+   "ci95": [
+    1.9,
+    9.6
+   ],
+   "from_met_to_not": 3,
+   "from_not_to_met": 4
+  }
+ }
+}
